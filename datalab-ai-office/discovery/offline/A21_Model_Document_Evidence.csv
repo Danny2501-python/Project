@@ -1,0 +1,290 @@
+﻿member,sheet,row,table,field,datatype,mapping_logic
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,9,dim_branch,brnch_sk,bigint,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,10,dim_branch,cob_dt,date,Lấy từ `utblbrcd.cob_dt`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,11,dim_branch,etl_updtd_by,varchar,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,12,dim_branch,etl_updtd_dtm,timestamp,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,13,dim_branch,eff_start_dt,date,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,14,dim_branch,eff_end_dt,date,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,15,dim_branch,is_curr,boolean,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,16,dim_branch,hash_value,bigint,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,17,dim_branch,org_unit_cd,varchar,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,18,dim_branch,brnch_cd,varchar,Lấy từ `utblbrcd.BRCD`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,19,dim_branch,brnch_desc,varchar,Lấy từ `utblbrcd.desc`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,20,dim_branch,brnch_loc_type_cd,integer,Lấy từ `utblbrcd.ZLOCTYP`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,21,dim_branch,brnch_zip_cd,varchar,Lấy từ `utblbrcd.BRZIP`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,22,dim_branch,brnch_phone_nbr,varchar,Lấy từ `utblbrcd.BRTEL`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,23,dim_branch,hrm_dept_cd,varchar,Lấy từ `exl_glob_brnch_ref.HRMS_BRNCH_DEPT_CD`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,24,dim_branch,parent_dept_cd,varchar,Lấy từ `exl_glob_brnch_ref.PARNT_BRNCH_CD`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,25,dim_branch,prov_cd,varchar,"Lấy từ `exl_glob_brnch_ref.TRAN_OFF_PRVNCE_CD`.
+Logic bổ sung: lấy giá trị đầu tiên có dữ liệu từ (exl_glob_brnch_ref.prvnce_cd, exl_glob_brnch_ref.prov_cd."
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,26,dim_branch,prov_nm,varchar,"Lấy từ `exl_glob_brnch_ref.TRAN_OFF_PRVNCE_NM`.
+Logic bổ sung: lấy giá trị đầu tiên có dữ liệu từ (exl_glob_brnch_ref.prvnce_dsc, exl_glob_brnch_ref.prov_desc."
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,27,dim_branch,area_cd,varchar,"Lấy từ `exl_glob_brnch_ref.TRAN_OFF_AREA_CD`.
+Logic bổ sung: lấy giá trị đầu tiên có dữ liệu từ (exl_glob_brnch_ref.area_cd, exl_glob_brnch_ref.area_cd."
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,28,dim_branch,area_nm,varchar,"Lấy từ `exl_glob_brnch_ref.TRAN_OFF_AREA_NM`.
+Logic bổ sung: lấy giá trị đầu tiên có dữ liệu từ (exl_glob_brnch_ref.area_dsc, exl_glob_brnch_ref.area_desc."
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,29,dim_branch,region_cd,varchar,"Lấy từ `exl_glob_brnch_ref.TRAN_OFF_RGN_CD`.
+Logic bổ sung: lấy giá trị đầu tiên có dữ liệu từ (exl_glob_brnch_ref.rgn_cd, exl_glob_brnch_ref.region_cd."
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,30,dim_branch,region_nm,varchar,"Lấy từ `exl_glob_brnch_ref.TRAN_OFF_RGN_NM`.
+Logic bổ sung: lấy giá trị đầu tiên có dữ liệu từ (exl_glob_brnch_ref.rgn_dsc, exl_glob_brnch_ref.region_desc."
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,31,dim_branch,cntry_cd,varchar,Hằng số `'VN'`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,32,dim_branch,cntry_nm,varchar,Lấy từ `stblcntry.DESC`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,33,dim_branch,brnch_limit,"decimal(18,2)",Lấy từ `utblbrcd.ZLIMIT`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,34,dim_branch,brnch_nm,varchar,"lấy giá trị đầu tiên có dữ liệu từ (utblbrcd.nguồn dữ liệu_nm, exl_glob_brnch_ref.TRAN_OFF_NM)"
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,35,dim_branch,brnch_addr_1,varchar,Lấy từ `utblbrcd.BRAD1`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,36,dim_branch,brnch_addr_2,varchar,Lấy từ `utblbrcd.BRAD2`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,37,dim_branch,hrms_brnch_dept_cd,varchar,Lấy từ `exl_glob_brnch_ref.HRMS_BRNCH_DEPT_CD`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,38,dim_branch,olg_brnch_segmnt_1_cd,varchar,Lấy từ `exl_glob_brnch_ref.OGL_BRNCH_SGMNT_1_CD`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,39,dim_branch,parent_brnch_cd,varchar,Lấy từ `exl_glob_brnch_ref.PARNT_BRNCH_CD`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,40,dim_branch,brnch_hier_cd,varchar,Lấy từ `exl_glob_brnch_ref.BRNCH_HIER_CD`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,41,dim_branch,brnch_hier_desc,varchar,Lấy từ `exl_glob_brnch_ref.BRNCH_HIER_DSC`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,42,dim_branch,city_cd,varchar,Lấy từ `utblbrcd.BRCITY`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,43,dim_branch,state_cd,varchar,Lấy từ `utblbrcd.BRSTATE`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,44,dim_branch,pri_brnch_cd,varchar,"COALESCE logic: lấy giá trị đầu tiên có dữ liệu từ (pri_brnch_cd, substring(brnch_cd, 1, 3)); giá trị thay thế/Công thức tính: SUBSTRING(exl_glob_brnch_ref.GLOB_BRNCH_CD, 1, 3."
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,45,dim_branch,pri_brnch_nm,varchar,Lấy từ `utblbrcd.pri_brnch_nm` sau khi áp dụng các quy tắc tiền xử lý của bảng.
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,46,dim_branch,area_cd_2,varchar,Lấy từ `exl_area_for_report.area_cd_2`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_branch.xlsx,in,47,dim_branch,area_desc_2,varchar,Lấy từ `exl_area_for_report.area_desc_2`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,9,dim_loan_account,loan_act_sk,bigint,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,10,dim_loan_account,cob_dt,date,Lấy từ `ln.cob_dt`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,11,dim_loan_account,etl_updtd_by,varchar,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,12,dim_loan_account,etl_updtd_dtm,timestamp,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,13,dim_loan_account,eff_start_dt,date,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,14,dim_loan_account,eff_end_dt,date,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,15,dim_loan_account,is_curr,boolean,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,16,dim_loan_account,hash_value,bigint,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,17,dim_loan_account,cus_sk,bigint,Lấy từ `dim_customer.cus_sk`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,18,dim_loan_account,brnch_sk,bigint,Lấy từ `dim_nguồn dữ liệu.brnch_sk`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,19,dim_loan_account,ccy_cd,varchar,Lấy từ `ln.crcd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,20,dim_loan_account,chnl_id,varchar,Lấy từ `ln.zchanid`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,21,dim_loan_account,act_nbr,varchar,"Lấy từ `relcif.cid`.
+Logic bổ sung: Lấy từ `ln.cid`.."
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,22,dim_loan_account,parent_cmmt_nbr,bigint,Logic điều kiện: nếu ln.ccl không có dữ liệu thì ln.cid ngược lại ln.ccl kết thúc điều kiện là parent_contract
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,23,dim_loan_account,main_contract_nbr,bigint,Lấy từ `loan_commitment.main_cid`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,24,dim_loan_account,contract_level,integer,Lấy từ `loan_commitment.contract_level`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,25,dim_loan_account,cif_nbr,bigint,"lấy giá trị đầu tiên có dữ liệu từ (relcif.acn, lấy giá trị đầu tiên có dữ liệu từ (acn, ln.acn))"
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,26,dim_loan_account,act_status,varchar,Lấy từ `ln.stat`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,27,dim_loan_account,act_nm,varchar,Lấy từ `ln.acctname`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,28,dim_loan_account,act_title_1,varchar,Lấy từ `ln.title1`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,29,dim_loan_account,act_title_2,varchar,Lấy từ `ln.title2`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,30,dim_loan_account,act_title_3,varchar,Lấy từ `ln.title3`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,31,dim_loan_account,act_title_4,varchar,Lấy từ `ln.title4`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,32,dim_loan_account,ref_act_nbr,varchar,Lấy từ `ln.refnum`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,33,dim_loan_account,prod_cls,varchar,Lấy từ `ln.cls`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,34,dim_loan_account,prod_grp,varchar,Lấy từ `ln.grp`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,35,dim_loan_account,prod_type,varchar,Lấy từ `ln.type`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,36,dim_loan_account,act_sub_type,varchar,Lấy từ `ln.subt`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,37,dim_loan_account,act_term,varchar,Lấy từ `ln.trm`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,38,dim_loan_account,act_term_mths,"decimal(6,2)","Logic điều kiện: nếu substr(trm, -1) = 'Y' thì chuyển đổi kiểu dữ liệu (substr(trm, 1, length(trm)-1) là INTEGER) * 365 / 30.5 nếu substr(trm, -1) = 'M' và instr(trm, 'Y') = 0 thì chuyển đổi kiểu dữ liệu (substr(trm, 1, length(trm)-1) là INTEGER) nếu substr(trm, -1) = 'W' thì chuyển đổi kiểu dữ liệu (substr(trm, 1, length(trm)-1) là INTEGER) * 7 / 30.5 nếu substr(trm, -1) = 'D' và (instr(trm, 'M') = 0 và instr(trm, 'Y') = 0) thì chuyển đổi kiểu dữ liệu (substr(trm, 1, length(trm)-1) là INTEGER) / 30.5 ngược lại trmd / 30.5 kết thúc điều kiện là act_term_months"
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,39,dim_loan_account,act_term_days,integer,Lấy từ `ln.trmd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,40,dim_loan_account,act_term_period,integer,Logic điều kiện: nếu ln.act_term_months <= 12 thì 1 nếu ln.act_term_months > 12 và ln.act_term_months <= 60 thì 2 nếu ln.act_term_months > 60 thì 3 kết thúc điều kiện là act_term_period
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,41,dim_loan_account,act_rela_cd,varchar,Lấy từ `ln.acnrelc`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,42,dim_loan_account,act_cost_center_rela_cd,integer,Lấy từ `ln.zccrel`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,43,dim_loan_account,rvg_flag,integer,Lấy từ `ln.revf`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,44,dim_loan_account,refin_flag,integer,Lấy từ `ln.refflg`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,45,dim_loan_account,prtnt_act_flag,integer,Lấy từ `ln.pflg`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,46,dim_loan_account,spcl_offer_cd,varchar,Lấy từ `ln.sofcode`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,47,dim_loan_account,subs_plan,varchar,Lấy từ `ln.subpln`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,48,dim_loan_account,credit_orient_cd,integer,Lấy từ `ln.zcredorient`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,49,dim_loan_account,brnch_cd,varchar,Lấy từ `ln.boo`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,50,dim_loan_account,cost_center,integer,Lấy từ `ln.cc`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,51,dim_loan_account,pri_act_offcr_cd,varchar,Lấy từ `ln.off`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,52,dim_loan_account,loan_mgr,varchar,Lấy từ `ln.zmgr`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,53,dim_loan_account,loc_cd,varchar,Lấy từ `ln.zlcode`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,54,dim_loan_account,aprv_brnch_cd,varchar,Lấy từ `ln.zlnapbrcd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,55,dim_loan_account,aprv_user_id,varchar,Lấy từ `ln.zlnapuid`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,56,dim_loan_account,curr_credit_limit,"decimal(18,2)",Lấy từ `ln.crlmt`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,57,dim_loan_account,orig_credit_limit,"decimal(18,2)",Lấy từ `ln.zorilim`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,58,dim_loan_account,orig_loan_amt,"decimal(18,2)",Lấy từ `ln.org`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,59,dim_loan_account,req_amt,"decimal(18,2)",Lấy từ `ln.amtreq`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,60,dim_loan_account,min_intrst_rate,"decimal(18,8)",Lấy từ `ln.intmn`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,61,dim_loan_account,max_intrst_rate,"decimal(18,8)",Lấy từ `ln.intmx`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,62,dim_loan_account,orig_intrst_rate,"decimal(18,8)",Lấy từ `ln.irn`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,63,dim_loan_account,actual_intrst_rate,"decimal(18,8)","chuyển đổi kiểu dữ liệu (Logic điều kiện: nếu ln.trexd >= ln.cob_dt thì ln.trate ngược lại ln.irn kết thúc điều kiện là DECIMAL(8, 5))"
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,64,dim_loan_account,act_open_dt,date,Lấy từ `ln.odt`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,65,dim_loan_account,orig_dsbr_dt,date,Lấy từ `ln.odd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,66,dim_loan_account,contract_sign_dt,date,Lấy từ `ln.dtnt`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,67,dim_loan_account,pmt_first_dt,date,Lấy từ `ln.dfp`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,68,dim_loan_account,mat_dt,date,Lấy từ `ln.mdt`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,69,dim_loan_account,orig_mat_dt,date,Lấy từ `ln.zomdt`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,70,dim_loan_account,last_extn_dt,date,Lấy từ `ln.extldt`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,71,dim_loan_account,write_off_dt,date,Lấy từ `ln.zwodt`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,72,dim_loan_account,pmt_first_start_dt,date,Lấy từ `ln.sffpp`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,73,dim_loan_account,orig_pmt_count,integer,Lấy từ `ln.onp`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,74,dim_loan_account,pmt_term,varchar,Lấy từ `ln.ptrm`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,75,dim_loan_account,sch_pmt_nbr,integer,Lấy từ `ln.schnum`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,76,dim_loan_account,total_nbr_extn_pmt,integer,Lấy từ `ln.exttot`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,77,dim_loan_account,sch_extn_count,integer,Lấy từ `ln.exttotsc`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,78,dim_loan_account,pmt_sch_adj_cntr,integer,Lấy từ `ln.zptac1`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,79,dim_loan_account,pmt_calc_type,varchar,Lấy từ `ln.pcm`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,80,dim_loan_account,late_charge_calc_method,varchar,Lấy từ `ln.popt`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,81,dim_loan_account,pmt_grace_period,varchar,Lấy từ `ln.pmtgrc`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,82,dim_loan_account,od_type,integer,Lấy từ `ln.odo`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,83,dim_loan_account,od_rpay_flag,integer,Lấy từ `ln.zodsf`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,84,dim_loan_account,spcl_debt_flag,integer,Lấy từ `ln.zfrzflg`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,85,dim_loan_account,spcl_debt_status,integer,Lấy từ `ln.zfrzstat`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,86,dim_loan_account,asset_class,integer,Lấy từ `ln.zdarcupd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,87,dim_loan_account,asset_class_updtd_reason_cd,integer,Lấy từ `ln.zrcode`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,88,dim_loan_account,reason,varchar,Lấy từ `ln.znsubre`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,89,dim_loan_account,prior_fin_year_charge_off_amt,"decimal(18,2)",Lấy từ `ln.copy`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,90,dim_loan_account,ytd_fin_year_charge_off_amt,"decimal(18,2)",Lấy từ `ln.coytd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,91,dim_loan_account,write_off_flag,integer,Lấy từ `ln.woff`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,92,dim_loan_account,ytd_over_10d_late_pmt_count,integer,Lấy từ `ln.z10dytd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,93,dim_loan_account,over_10d_ovrdue_flag,integer,Lấy từ `ln.zdel10f`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,94,dim_loan_account,purp_cd,varchar,Lấy từ `ln.purcd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,95,dim_loan_account,loan_purp_cd_2,varchar,Lấy từ `ln.zpurcd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,96,dim_loan_account,sub_indus_cd,varchar,Lấy từ `ln.zsicsub`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,97,dim_loan_account,chnl_user_id,varchar,Lấy từ `ln.zchuid`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,98,dim_loan_account,txn_id,varchar,Lấy từ `ln.ztrid`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,99,dim_loan_account,entrst_prod_flag,integer,Lấy từ `ln.zentrust`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,100,dim_loan_account,trust_1_flag,integer,Lấy từ `ln.ztrust1`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,101,dim_loan_account,trust_2_flag,integer,Lấy từ `ln.ztrust2`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,102,dim_loan_account,synd_loan_flag,integer,Lấy từ `ln.zsyndflg`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,103,dim_loan_account,share_cmmt_flag,integer,Lấy từ `ln.zcomsha`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,104,dim_loan_account,secrd_flag,integer,Lấy từ `ln.zsecured`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,105,dim_loan_account,auto_pmt_type,integer,Lấy từ `ln.alpdue`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,106,dim_loan_account,auto_pmt_retry_flag,integer,Lấy từ `ln.alprty`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,107,dim_loan_account,auto_loan_pmt_act,bigint,Lấy từ `ln.auptcid`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,108,dim_loan_account,neg_prncpl_updtd_amt,"decimal(18,2)",Lấy từ `ln.zfact`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,109,dim_loan_account,auto_pmt_retry_day,integer,Lấy từ `ln.alprtyd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,110,dim_loan_account,pkg_nm,varchar,Lấy từ `ln.package`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,111,dim_loan_account,prod_term_cd,varchar,Lấy từ `ln.glcat1`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,112,dim_loan_account,gl_cat_2,varchar,Lấy từ `ln.glcat2`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,113,dim_loan_account,gl_cat_3,varchar,Lấy từ `ln.glcat3`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,114,dim_loan_account,gl_cat_4,varchar,Lấy từ `ln.glcat4`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,115,dim_loan_account,gl_cat_5,varchar,Lấy từ `ln.glcat5`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,116,dim_loan_account,gl_cat_6,varchar,Lấy từ `ln.glcat6`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,117,dim_loan_account,gl_cat_7,varchar,Lấy từ `ln.glcat7`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,118,dim_loan_account,gl_cat_8,varchar,Lấy từ `ln.glcat8`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,119,dim_loan_account,gl_cat_9,varchar,Lấy từ `ln.glcat9`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,120,dim_loan_account,gl_cat_10,varchar,Lấy từ `ln.glcat10`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,121,dim_loan_account,gl_cat_11,varchar,Lấy từ `ln.glcat11`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,122,dim_loan_account,contract_flag,integer,Lấy từ `ln.cpf`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,123,dim_loan_account,act_close_dt,date,Lấy từ `ln.dtc`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,124,dim_loan_account,period_expire_dt,date,Lấy từ `ln.darcexpd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,125,dim_loan_account,waiver_expire_dt,date,Lấy từ `ln.zwavexd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,126,dim_loan_account,expire_dt,date,Lấy từ `ln.zsubexpdt`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,127,dim_loan_account,loan_wthdrw_period,date,Lấy từ `ln.clmd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,128,dim_loan_account,cmmt_dt,date,Lấy từ `ln.cmtdate`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_account.xlsx,in,129,dim_loan_account,credit_limit_mat_dt,date,Lấy từ `ln.clmd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,9,dim_loan_contract,loan_contract_sk,bigint,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,10,dim_loan_contract,cob_dt,date,Lấy từ `ln.cob_dt`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,11,dim_loan_contract,etl_updtd_by,varchar,Lấy từ `lnls4.etl_updtd_by`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,12,dim_loan_contract,etl_updtd_dtm,timestamp,Lấy từ `lnls4.etl_updtd_dtm`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,13,dim_loan_contract,eff_start_dt,date,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,14,dim_loan_contract,eff_end_dt,date,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,15,dim_loan_contract,is_curr,boolean,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,16,dim_loan_contract,hash_value,bigint,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,17,dim_loan_contract,cus_sk,bigint,Lấy từ `dim_customer.cus_sk`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,18,dim_loan_contract,brnch_sk,bigint,Lấy từ `dim_nguồn dữ liệu.brnch_sk`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,19,dim_loan_contract,chnl_id,varchar,Lấy từ `ln.zchanid`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,20,dim_loan_contract,contract_nbr,bigint,Lấy từ `ln.cid`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,21,dim_loan_contract,ccy_cd,varchar,Lấy từ `ln.crcd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,22,dim_loan_contract,contract_level,integer,Lấy từ `loan_commitment.contract_level`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,23,dim_loan_contract,parent_contract,bigint,Logic điều kiện: nếu ln.ccl không có dữ liệu thì ln.cid ngược lại ln.ccl kết thúc điều kiện là parent_contract
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,24,dim_loan_contract,main_contract_nbr,bigint,Lấy từ `loan_commitment.main_cid`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,25,dim_loan_contract,cif_nbr,bigint,"lấy giá trị đầu tiên có dữ liệu từ (ln.acn, ln.acn)"
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,26,dim_loan_contract,act_status,varchar,Lấy từ `ln.stat`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,27,dim_loan_contract,act_nm,varchar,Lấy từ `ln.acctname`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,28,dim_loan_contract,act_title_1,varchar,Lấy từ `ln.title1`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,29,dim_loan_contract,act_title_2,varchar,Lấy từ `ln.title2`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,30,dim_loan_contract,act_title_3,varchar,Lấy từ `ln.title3`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,31,dim_loan_contract,act_title_4,varchar,Lấy từ `ln.title4`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,32,dim_loan_contract,ref_act_nbr,varchar,Lấy từ `ln.refnum`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,33,dim_loan_contract,conv_act_nbr,varchar,Lấy từ `ln.convacn`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,34,dim_loan_contract,act_sub_type,varchar,Lấy từ `ln.subt`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,35,dim_loan_contract,act_rela_cd,varchar,Lấy từ `ln.acnrelc`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,36,dim_loan_contract,act_cost_center_rela_cd,integer,Lấy từ `ln.zccrel`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,37,dim_loan_contract,prod_cls,varchar,Lấy từ `ln.cls`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,38,dim_loan_contract,prod_grp,varchar,Lấy từ `ln.grp`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,39,dim_loan_contract,prod_type,varchar,Lấy từ `ln.type`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,40,dim_loan_contract,pkg_nm,varchar,Lấy từ `ln.package`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,41,dim_loan_contract,rvg_flag,integer,Lấy từ `ln.revf`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,42,dim_loan_contract,refin_flag,integer,Lấy từ `ln.refflg`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,43,dim_loan_contract,credit_orient_cd,integer,Lấy từ `ln.zcredorient`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,44,dim_loan_contract,brnch_cd,varchar,Lấy từ `ln.boo`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,45,dim_loan_contract,cost_center,integer,Lấy từ `ln.cc`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,46,dim_loan_contract,pri_act_offcr_cd,varchar,Lấy từ `ln.off`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,47,dim_loan_contract,loan_mgr,varchar,Lấy từ `ln.zmgr`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,48,dim_loan_contract,loc_cd,varchar,Lấy từ `ln.zlcode`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,49,dim_loan_contract,aprv_brnch_cd,varchar,Lấy từ `ln.zlnapbrcd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,50,dim_loan_contract,checker_user_id,varchar,Lấy từ `ln.zlnapuid`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,51,dim_loan_contract,curr_credit_limit,"decimal(18,2)",Lấy từ `ln.crlmt`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,52,dim_loan_contract,orig_credit_limit,"decimal(18,2)",Lấy từ `ln.zorilim`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,53,dim_loan_contract,orig_intrst_rate,"decimal(18,8)",Lấy từ `ln.iro`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,54,dim_loan_contract,intrst_accr_method_cd,varchar,Lấy từ `ln.iacm`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,55,dim_loan_contract,act_open_dt,date,Lấy từ `ln.odt`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,56,dim_loan_contract,orig_dsbr_dt,date,Lấy từ `ln.odd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,57,dim_loan_contract,contract_sign_dt,date,Lấy từ `ln.dtnt`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,58,dim_loan_contract,pmt_first_dt,date,Lấy từ `ln.dfp`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,59,dim_loan_contract,mat_dt,date,Lấy từ `ln.mdt`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,60,dim_loan_contract,orig_mat_dt,date,Lấy từ `ln.zomdt`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,61,dim_loan_contract,act_close_dt,date,Lấy từ `ln.dtc`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,62,dim_loan_contract,first_pmt_start_dt,date,Lấy từ `ln.sffpp`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,63,dim_loan_contract,orig_pmt_count,integer,Lấy từ `ln.onp`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,64,dim_loan_contract,pmt_term,varchar,Lấy từ `ln.ptrm`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,65,dim_loan_contract,sch_pmt_nbr,integer,Lấy từ `ln.schnum`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,66,dim_loan_contract,sch_extn_count,integer,Lấy từ `ln.exttotsc`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,67,dim_loan_contract,pmt_sch_adj_cntr,integer,Lấy từ `ln.zptac1`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,68,dim_loan_contract,pmt_calc_type,varchar,Lấy từ `ln.pcm`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,69,dim_loan_contract,late_charge_calc_method,varchar,Lấy từ `ln.popt`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,70,dim_loan_contract,orig_loan_amt,"decimal(18,2)",Lấy từ `ln.org`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,71,dim_loan_contract,req_amt,"decimal(18,2)",Lấy từ `ln.amtreq`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,72,dim_loan_contract,sec_flag,integer,Lấy từ `ln.zsecured`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,73,dim_loan_contract,col_type,varchar,Lấy từ `ln.colcd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,74,dim_loan_contract,col_nbr,bigint,Lấy từ `ln.coll`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,75,dim_loan_contract,col_limit_procss_flag,integer,Lấy từ `ln.collimpr`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,76,dim_loan_contract,od_type,integer,Lấy từ `ln.odo`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,77,dim_loan_contract,od_rpay_flag,integer,Lấy từ `ln.zodsf`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,78,dim_loan_contract,spcl_debt_status,integer,Lấy từ `ln.zfrzstat`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,79,dim_loan_contract,asset_class,integer,Lấy từ `ln.zdarcupd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,80,dim_loan_contract,asset_class_updtd_reason_cd,integer,Lấy từ `ln.zrcode`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,81,dim_loan_contract,reason,varchar,Lấy từ `ln.znsubre`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,82,dim_loan_contract,chnl_user_id,varchar,Lấy từ `ln.zchuid`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,83,dim_loan_contract,txn_id,varchar,Lấy từ `ln.ztrid`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,84,dim_loan_contract,purp_cd,varchar,Lấy từ `ln.purcd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,85,dim_loan_contract,loan_purp_cd_2,varchar,Lấy từ `ln.zpurcd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,86,dim_loan_contract,sub_indus_cd,varchar,Lấy từ `ln.zsicsub`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,87,dim_loan_contract,entrst_prod_flag,integer,Lấy từ `ln.zentrust`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,88,dim_loan_contract,trust_1_flag,integer,Lấy từ `ln.ztrust1`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,89,dim_loan_contract,trust_2_flag,integer,Lấy từ `ln.ztrust2`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,90,dim_loan_contract,synd_loan_flag,integer,Lấy từ `ln.zsyndflg`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,91,dim_loan_contract,share_cmmt_flag,integer,Lấy từ `ln.zcomsha`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,92,dim_loan_contract,tf_sub_cmmt_flag,integer,Lấy từ `ln.ztfsubcom`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,93,dim_loan_contract,prod_term_cd,varchar,Lấy từ `ln.glcat1`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,94,dim_loan_contract,over_10d_ovrdue_flag,integer,Lấy từ `ln.zdel10f`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,95,dim_loan_contract,contract_flag,integer,Lấy từ `ln.cpf`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,96,dim_loan_contract,period_expire_dt,date,Lấy từ `ln.darcexpd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,97,dim_loan_contract,loan_wthdrw_period,date,Lấy từ `ln.clmd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,98,dim_loan_contract,waiver_expire_dt,date,Lấy từ `ln.zwavexd`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,99,dim_loan_contract,expire_dt,date,Lấy từ `ln.zsubexpdt`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,100,dim_loan_contract,cmmt_dt,date,Lấy từ `ln.cmtdate`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,101,dim_loan_contract,loan_clsfy,varchar,Lấy từ `ln.darcovr`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,102,dim_loan_contract,nom_intrst_rate,"decimal(18,6)",Lấy từ `ln.irn`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,103,dim_loan_contract,total_col_held_agnst_loan,"decimal(18,2)",Lấy từ `ln.coltot`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_loan_contract.xlsx,in,104,dim_loan_contract,total_col_value_loan_ccy,"decimal(19,2)",Lấy từ `ln.totcol`
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_product_master.xlsx,in,9,dim_product_master,cob_dt,date,"Xác định từ ngày dữ liệu nguồn cho từng sản phẩm master nguồn: `proddftl.cob_dt`, `proddftd.cob_dt`, `mvl_contract_product_cat.cob_dt`, `treferencecardproduct.cob_dt`, `gdv_prd_dim.cob_dt`, `zutblprdspv.cob_dt`."
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_product_master.xlsx,in,10,dim_product_master,etl_updtd_by,varchar,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_product_master.xlsx,in,11,dim_product_master,etl_updtd_dtm,timestamp,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_product_master.xlsx,in,12,dim_product_master,hash_value,bigint,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_product_master.xlsx,in,13,dim_product_master,prod_cd,varchar,"Xác định từ phân cấp sản phẩm sau khi hợp nhất sản phẩm nguồn: `proddftl.prod_level_5`, `proddftd.prod_level_5`, `mvl_contract_product_cat.prod_level_5`, `treferencecardproduct.prod_level_5`, `gdv_prd_dim.prod_level_5`, và `zutblprdspv.prod_level_5`. If level 5 is trống, sử dụng cấp phân cấp cao hơn gần nhất có dữ liệu theo thứ tự: level 4, level 3, thì lấy level 2."
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_product_master.xlsx,in,14,dim_product_master,data_src,varchar,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_product_master.xlsx,in,15,dim_product_master,prod_level_1,varchar,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_product_master.xlsx,in,16,dim_product_master,prod_level_2,varchar,"Xác định theo nguồn sản phẩm:
+- Core Loan/Core Deposit: lấy từ proddftl/proddftd.cls.
+- MVL: lấy từ mvl_contract_product_cat.product_code.
+- Card: lấy từ treferencecardproduct.code.
+- BDS: lấy từ gdv_prd_dim.prd_grp1.
+- Core Services: lấy từ zutblprdspv.prdcdspv."
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_product_master.xlsx,in,17,dim_product_master,prod_level_3,varchar,"Xác định theo nguồn sản phẩm:
+- Core Loan/Core Deposit: lấy từ proddftl/proddftd.grp.
+- BDS: lấy từ gdv_prd_dim.gdv_prd_cd."
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_product_master.xlsx,in,18,dim_product_master,prod_level_4,varchar,Nguồn Core Loan/Core Deposit: lấy từ proddftl/proddftd.type.
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_product_master.xlsx,in,19,dim_product_master,prod_level_5,varchar,Derived
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_product_master.xlsx,in,20,dim_product_master,cur_cd,varchar,Core Loan/Core Deposit: `TRIM(UPPER(crcd))`; other nguồn dữ liệu are NULL.
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_product_master.xlsx,in,21,dim_product_master,prod_nm,varchar,"Xác định theo nguồn sản phẩm:
+- Core Loan/Core Deposit: lấy từ proddftl/proddftd.acctname.
+- MVL: lấy từ mvl_contract_product_cat.product_name.
+- Card: lấy từ treferencecardproduct.tên.
+- BDS: lấy từ gdv_prd_dim.prd_grp2.
+- Core Services: lấy từ zutblprdspv.prdnam."
+Data Model Mapping_20260909/Data Model Update/Silver/silver.base/dim_product_master.xlsx,in,22,dim_product_master,prod_desc,varchar,Core Loan/Core Deposit: Lấy từ `des`; other nguồn dữ liệu are NULL.

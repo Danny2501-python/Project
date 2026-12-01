@@ -1,0 +1,3 @@
+# Project context
+
+Banking C360 governance resides one directory above this file. The existing dbt project and related artifacts remain in their current paths. Confirm project identity against workspace root and the folder mapping before each new orchestration session. A00 should load [the orchestration policy](ORCHESTRATION_POLICY.md), then task-specific records. Data and model claims require approved evidence. The root AGENTS.md remains in effect. Do not include banking metadata, business source, credentials or raw output in shared agent state. Local tool routing follows the root AGENTS.md. Custom files inherit the runtime permission profile and task path controls are procedural.

@@ -1,0 +1,1 @@
+select * from "new_product"."public"."hr_department" where brand_etl = 1

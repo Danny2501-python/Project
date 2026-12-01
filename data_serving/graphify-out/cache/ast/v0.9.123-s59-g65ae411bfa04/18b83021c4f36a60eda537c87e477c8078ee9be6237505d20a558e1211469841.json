@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_models_erp_staging_payment_transfer_mart_stag_payment_transfer_sql", "label": "stag_payment_transfer.sql", "file_type": "code", "source_file": "models/erp_staging/payment_transfer/mart/stag_payment_transfer.sql", "source_location": null}], "edges": []}

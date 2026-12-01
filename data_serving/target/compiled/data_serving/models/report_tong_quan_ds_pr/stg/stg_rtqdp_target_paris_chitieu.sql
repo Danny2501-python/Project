@@ -1,0 +1,1 @@
+select * from "new_product"."public"."target_paris_chitieu"

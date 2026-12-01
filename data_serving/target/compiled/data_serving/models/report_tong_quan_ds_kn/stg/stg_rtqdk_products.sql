@@ -1,0 +1,1 @@
+select * from "new_product"."public"."view_stag_products"

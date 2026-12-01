@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_models_erp_staging_payment_transfer_int_int_sptr_fix_product_id_sql", "label": "int_sptr_fix_product_id.sql", "file_type": "code", "source_file": "models/erp_staging/payment_transfer/int/int_sptr_fix_product_id.sql", "source_location": null}], "edges": []}

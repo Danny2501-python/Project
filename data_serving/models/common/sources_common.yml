@@ -1,0 +1,32 @@
+version: 2
+
+sources:
+  - name: crm_base
+    schema: public
+    tables:
+      - name: crm_lead
+      - name: crm_line
+      - name: crm_line_product
+      - name: dm_convert_case_when
+      - name: view_stag_products
+      - name: crm_information_consultant
+      - name: view_stag_employees_user
+      - name: res_country_state
+      - name: res_brand
+      - name: m_res_company
+      - name: stag_products
+      - name: stag_payment_transfer
+      - name: account_payment
+      - name: stag_employees
+      - name: crm_stage
+      - name: crm_type
+      - name: stag_sources
+      - name: stag_crm_booking_arrival_company
+      - name: crm_lead_product_category_rel
+      - name: product_category
+      - name: cs_deal_detail_api_v2
+      - name: cs_custom_fields
+      - name: stag_products_dbt
+      - name: sh_medical_appointment_register_walkin
+      - name: sh_walkin_service_rel
+      - name: res_partner

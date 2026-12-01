@@ -1,0 +1,2874 @@
+{
+  "communities": {
+    "0": [
+      "dbt_project_data_serving_report_convert_kangnam",
+      "dbt_project_data_serving_report_hh_revenue",
+      "dbt_project_data_serving_report_hh_sale_online",
+      "dbt_project_data_serving_report_kn_tele_transfer",
+      "dbt_project_data_serving_report_pr_daily_chinhanh",
+      "dbt_project_data_serving_report_pr_trust_360_tg",
+      "dbt_project_data_serving_report_thv_convert",
+      "dbt_project_data_serving_report_thv_revenue",
+      "dbt_project_data_serving_report_thv_sale_online",
+      "dbt_project_report_convert_kangnam_int",
+      "dbt_project_report_convert_kangnam_mart",
+      "dbt_project_report_convert_kangnam_stag",
+      "dbt_project_report_convert_kangnam_tags",
+      "dbt_project_report_hh_revenue_int",
+      "dbt_project_report_hh_revenue_mart",
+      "dbt_project_report_hh_revenue_stag",
+      "dbt_project_report_hh_revenue_tags",
+      "dbt_project_report_hh_sale_online_int",
+      "dbt_project_report_hh_sale_online_mart",
+      "dbt_project_report_hh_sale_online_stag",
+      "dbt_project_report_hh_sale_online_tags",
+      "dbt_project_report_kn_tele_transfer_int",
+      "dbt_project_report_kn_tele_transfer_mart",
+      "dbt_project_report_kn_tele_transfer_stag",
+      "dbt_project_report_kn_tele_transfer_tags",
+      "dbt_project_report_pr_daily_chinhanh_mart",
+      "dbt_project_report_pr_daily_chinhanh_stag",
+      "dbt_project_report_pr_daily_chinhanh_tags",
+      "dbt_project_report_pr_trust_360_tg_int",
+      "dbt_project_report_pr_trust_360_tg_mart",
+      "dbt_project_report_pr_trust_360_tg_stag",
+      "dbt_project_report_pr_trust_360_tg_tags",
+      "dbt_project_report_thv_convert_int",
+      "dbt_project_report_thv_convert_mart",
+      "dbt_project_report_thv_convert_stag",
+      "dbt_project_report_thv_convert_tags",
+      "dbt_project_report_thv_revenue_int",
+      "dbt_project_report_thv_revenue_mart",
+      "dbt_project_report_thv_revenue_stag",
+      "dbt_project_report_thv_revenue_tags",
+      "dbt_project_report_thv_sale_online_int",
+      "dbt_project_report_thv_sale_online_mart",
+      "dbt_project_report_thv_sale_online_stag",
+      "dbt_project_report_thv_sale_online_tags",
+      "dbt_project_stag_materialized"
+    ],
+    "1": [
+      "dbt_project_column_types_active",
+      "dbt_project_column_types_chi_tieu",
+      "dbt_project_column_types_column_name",
+      "dbt_project_column_types_description",
+      "dbt_project_column_types_ngay_cap_nhat",
+      "dbt_project_column_types_ngay_dau_thang",
+      "dbt_project_column_types_schema_name",
+      "dbt_project_column_types_table_name",
+      "dbt_project_column_types_target",
+      "dbt_project_data_serving_report_column_definitions",
+      "dbt_project_data_serving_report_table_definitions",
+      "dbt_project_data_serving_rtr_target",
+      "dbt_project_report_column_definitions_column_types",
+      "dbt_project_report_table_definitions_column_types",
+      "dbt_project_rtr_target_column_types",
+      "dbt_project_seeds",
+      "dbt_project_seeds_data_serving"
+    ],
+    "2": [
+      "dbt_project",
+      "dbt_project_analysis_paths",
+      "dbt_project_clean_targets",
+      "dbt_project_macro_paths",
+      "dbt_project_model_paths",
+      "dbt_project_models",
+      "dbt_project_name",
+      "dbt_project_profile",
+      "dbt_project_seed_paths",
+      "dbt_project_snapshot_paths",
+      "dbt_project_test_paths",
+      "dbt_project_vars",
+      "dbt_project_vars_all_brand_etl",
+      "dbt_project_vars_all_brand_mkt_camp",
+      "dbt_project_vars_start_date",
+      "dbt_project_version"
+    ],
+    "3": [
+      "dbt_project_data_serving_erp_staging",
+      "dbt_project_employees_int",
+      "dbt_project_employees_mart",
+      "dbt_project_employees_stg",
+      "dbt_project_erp_staging_employees",
+      "dbt_project_erp_staging_payment_transfer",
+      "dbt_project_erp_staging_products",
+      "dbt_project_erp_staging_tags",
+      "dbt_project_payment_transfer_mart",
+      "dbt_project_payment_transfer_stg",
+      "dbt_project_products_int",
+      "dbt_project_products_mart",
+      "dbt_project_products_stg",
+      "dbt_project_stg_materialized"
+    ],
+    "4": [
+      "gitea_workflows_deploy",
+      "gitea_workflows_deploy_deploy_runs_on",
+      "gitea_workflows_deploy_deploy_steps",
+      "gitea_workflows_deploy_jobs",
+      "gitea_workflows_deploy_jobs_deploy",
+      "gitea_workflows_deploy_name",
+      "gitea_workflows_deploy_on",
+      "gitea_workflows_deploy_on_push",
+      "gitea_workflows_deploy_push_branches",
+      "gitea_workflows_deploy_steps_name",
+      "gitea_workflows_deploy_steps_run",
+      "gitea_workflows_deploy_steps_uses"
+    ],
+    "5": [
+      "dbt_project_data_serving_import_dichvu_sci",
+      "dbt_project_data_serving_master_data",
+      "dbt_project_data_serving_report_tester",
+      "dbt_project_import_dichvu_sci_int",
+      "dbt_project_import_dichvu_sci_mart",
+      "dbt_project_import_dichvu_sci_stg",
+      "dbt_project_import_dichvu_sci_tags",
+      "dbt_project_master_data_tags",
+      "dbt_project_models_data_serving",
+      "dbt_project_report_tester_enabled"
+    ],
+    "6": [
+      "completedprocess",
+      "datetime",
+      "git_sync",
+      "git_sync_main",
+      "git_sync_rationale_2",
+      "git_sync_rationale_24",
+      "git_sync_run",
+      "subprocess",
+      "sys"
+    ],
+    "7": [
+      "models_func_bc_sales_paris_mart_schema",
+      "models_func_bc_sales_paris_mart_schema_columns_description",
+      "models_func_bc_sales_paris_mart_schema_columns_name",
+      "models_func_bc_sales_paris_mart_schema_models",
+      "models_func_bc_sales_paris_mart_schema_models_columns",
+      "models_func_bc_sales_paris_mart_schema_models_description",
+      "models_func_bc_sales_paris_mart_schema_models_name",
+      "models_func_bc_sales_paris_mart_schema_version"
+    ],
+    "8": [
+      "models_func_report_marketing_ad_cost_kn_mart_schema",
+      "models_func_report_marketing_ad_cost_kn_mart_schema_columns_description",
+      "models_func_report_marketing_ad_cost_kn_mart_schema_columns_name",
+      "models_func_report_marketing_ad_cost_kn_mart_schema_models",
+      "models_func_report_marketing_ad_cost_kn_mart_schema_models_columns",
+      "models_func_report_marketing_ad_cost_kn_mart_schema_models_description",
+      "models_func_report_marketing_ad_cost_kn_mart_schema_models_name",
+      "models_func_report_marketing_ad_cost_kn_mart_schema_version"
+    ],
+    "9": [
+      "models_func_report_marketing_ad_cost_pr_mart_schema",
+      "models_func_report_marketing_ad_cost_pr_mart_schema_columns_description",
+      "models_func_report_marketing_ad_cost_pr_mart_schema_columns_name",
+      "models_func_report_marketing_ad_cost_pr_mart_schema_models",
+      "models_func_report_marketing_ad_cost_pr_mart_schema_models_columns",
+      "models_func_report_marketing_ad_cost_pr_mart_schema_models_description",
+      "models_func_report_marketing_ad_cost_pr_mart_schema_models_name",
+      "models_func_report_marketing_ad_cost_pr_mart_schema_version"
+    ],
+    "10": [
+      "models_master_data_schema",
+      "models_master_data_schema_columns_description",
+      "models_master_data_schema_columns_name",
+      "models_master_data_schema_models",
+      "models_master_data_schema_models_columns",
+      "models_master_data_schema_models_description",
+      "models_master_data_schema_models_name",
+      "models_master_data_schema_version"
+    ],
+    "11": [
+      "models_report_bc_chi_phi_vtth_mart_schema",
+      "models_report_bc_chi_phi_vtth_mart_schema_columns_description",
+      "models_report_bc_chi_phi_vtth_mart_schema_columns_name",
+      "models_report_bc_chi_phi_vtth_mart_schema_models",
+      "models_report_bc_chi_phi_vtth_mart_schema_models_columns",
+      "models_report_bc_chi_phi_vtth_mart_schema_models_description",
+      "models_report_bc_chi_phi_vtth_mart_schema_models_name",
+      "models_report_bc_chi_phi_vtth_mart_schema_version"
+    ],
+    "12": [
+      "models_report_phone_call_after_service_mart_schema",
+      "models_report_phone_call_after_service_mart_schema_columns_description",
+      "models_report_phone_call_after_service_mart_schema_columns_name",
+      "models_report_phone_call_after_service_mart_schema_models",
+      "models_report_phone_call_after_service_mart_schema_models_columns",
+      "models_report_phone_call_after_service_mart_schema_models_description",
+      "models_report_phone_call_after_service_mart_schema_models_name",
+      "models_report_phone_call_after_service_mart_schema_version"
+    ],
+    "13": [
+      "dbt_project_data_serving_old_view_store",
+      "dbt_project_data_serving_report_marketing_kn_dvda_tq",
+      "dbt_project_mart_materialized",
+      "dbt_project_old_view_store_mart",
+      "dbt_project_old_view_store_tags",
+      "dbt_project_report_marketing_kn_dvda_tq_mart",
+      "dbt_project_report_marketing_kn_dvda_tq_tags"
+    ],
+    "14": [
+      "dbt_project_data_serving_report_pr_consultant",
+      "dbt_project_int_materialized",
+      "dbt_project_payment_transfer_int",
+      "dbt_project_report_pr_consultant_int",
+      "dbt_project_report_pr_consultant_mart",
+      "dbt_project_report_pr_consultant_stg",
+      "dbt_project_report_pr_consultant_tags"
+    ],
+    "15": [
+      "models_common_sources_common",
+      "models_common_sources_common_sources",
+      "models_common_sources_common_sources_name",
+      "models_common_sources_common_sources_schema",
+      "models_common_sources_common_sources_tables",
+      "models_common_sources_common_tables_name",
+      "models_common_sources_common_version"
+    ],
+    "16": [
+      "models_erp_staging_employees_stg_sources",
+      "models_erp_staging_employees_stg_sources_sources",
+      "models_erp_staging_employees_stg_sources_sources_name",
+      "models_erp_staging_employees_stg_sources_sources_schema",
+      "models_erp_staging_employees_stg_sources_sources_tables",
+      "models_erp_staging_employees_stg_sources_tables_name",
+      "models_erp_staging_employees_stg_sources_version"
+    ],
+    "17": [
+      "models_erp_staging_payment_transfer_stg_sources",
+      "models_erp_staging_payment_transfer_stg_sources_sources",
+      "models_erp_staging_payment_transfer_stg_sources_sources_name",
+      "models_erp_staging_payment_transfer_stg_sources_sources_schema",
+      "models_erp_staging_payment_transfer_stg_sources_sources_tables",
+      "models_erp_staging_payment_transfer_stg_sources_tables_name",
+      "models_erp_staging_payment_transfer_stg_sources_version"
+    ],
+    "18": [
+      "models_erp_staging_products_stg_sources",
+      "models_erp_staging_products_stg_sources_sources",
+      "models_erp_staging_products_stg_sources_sources_name",
+      "models_erp_staging_products_stg_sources_sources_schema",
+      "models_erp_staging_products_stg_sources_sources_tables",
+      "models_erp_staging_products_stg_sources_tables_name",
+      "models_erp_staging_products_stg_sources_version"
+    ],
+    "19": [
+      "models_func_bc_sales_paris_stg_sources",
+      "models_func_bc_sales_paris_stg_sources_sources",
+      "models_func_bc_sales_paris_stg_sources_sources_name",
+      "models_func_bc_sales_paris_stg_sources_sources_schema",
+      "models_func_bc_sales_paris_stg_sources_sources_tables",
+      "models_func_bc_sales_paris_stg_sources_tables_name",
+      "models_func_bc_sales_paris_stg_sources_version"
+    ],
+    "20": [
+      "models_func_report_marketing_ad_cost_kn_stg_sources",
+      "models_func_report_marketing_ad_cost_kn_stg_sources_sources",
+      "models_func_report_marketing_ad_cost_kn_stg_sources_sources_name",
+      "models_func_report_marketing_ad_cost_kn_stg_sources_sources_schema",
+      "models_func_report_marketing_ad_cost_kn_stg_sources_sources_tables",
+      "models_func_report_marketing_ad_cost_kn_stg_sources_tables_name",
+      "models_func_report_marketing_ad_cost_kn_stg_sources_version"
+    ],
+    "21": [
+      "models_func_report_marketing_ad_cost_pr_stg_sources",
+      "models_func_report_marketing_ad_cost_pr_stg_sources_sources",
+      "models_func_report_marketing_ad_cost_pr_stg_sources_sources_name",
+      "models_func_report_marketing_ad_cost_pr_stg_sources_sources_schema",
+      "models_func_report_marketing_ad_cost_pr_stg_sources_sources_tables",
+      "models_func_report_marketing_ad_cost_pr_stg_sources_tables_name",
+      "models_func_report_marketing_ad_cost_pr_stg_sources_version"
+    ],
+    "22": [
+      "models_func_report_operation_team_seeding_stg_sources",
+      "models_func_report_operation_team_seeding_stg_sources_sources",
+      "models_func_report_operation_team_seeding_stg_sources_sources_name",
+      "models_func_report_operation_team_seeding_stg_sources_sources_schema",
+      "models_func_report_operation_team_seeding_stg_sources_sources_tables",
+      "models_func_report_operation_team_seeding_stg_sources_tables_name",
+      "models_func_report_operation_team_seeding_stg_sources_version"
+    ],
+    "23": [
+      "models_import_banggia_sci_stg_sources",
+      "models_import_banggia_sci_stg_sources_sources",
+      "models_import_banggia_sci_stg_sources_sources_name",
+      "models_import_banggia_sci_stg_sources_sources_schema",
+      "models_import_banggia_sci_stg_sources_sources_tables",
+      "models_import_banggia_sci_stg_sources_tables_name",
+      "models_import_banggia_sci_stg_sources_version"
+    ],
+    "24": [
+      "models_import_dichvu_sci_stg_sources",
+      "models_import_dichvu_sci_stg_sources_sources",
+      "models_import_dichvu_sci_stg_sources_sources_name",
+      "models_import_dichvu_sci_stg_sources_sources_schema",
+      "models_import_dichvu_sci_stg_sources_sources_tables",
+      "models_import_dichvu_sci_stg_sources_tables_name",
+      "models_import_dichvu_sci_stg_sources_version"
+    ],
+    "25": [
+      "models_import_nhomdichvu_sci_stg_sources",
+      "models_import_nhomdichvu_sci_stg_sources_sources",
+      "models_import_nhomdichvu_sci_stg_sources_sources_name",
+      "models_import_nhomdichvu_sci_stg_sources_sources_schema",
+      "models_import_nhomdichvu_sci_stg_sources_sources_tables",
+      "models_import_nhomdichvu_sci_stg_sources_tables_name",
+      "models_import_nhomdichvu_sci_stg_sources_version"
+    ],
+    "26": [
+      "models_old_view_store_stg_sources",
+      "models_old_view_store_stg_sources_sources",
+      "models_old_view_store_stg_sources_sources_name",
+      "models_old_view_store_stg_sources_sources_schema",
+      "models_old_view_store_stg_sources_sources_tables",
+      "models_old_view_store_stg_sources_tables_name",
+      "models_old_view_store_stg_sources_version"
+    ],
+    "27": [
+      "models_report_bc_chi_phi_vtth_stg_sources",
+      "models_report_bc_chi_phi_vtth_stg_sources_sources",
+      "models_report_bc_chi_phi_vtth_stg_sources_sources_name",
+      "models_report_bc_chi_phi_vtth_stg_sources_sources_schema",
+      "models_report_bc_chi_phi_vtth_stg_sources_sources_tables",
+      "models_report_bc_chi_phi_vtth_stg_sources_tables_name",
+      "models_report_bc_chi_phi_vtth_stg_sources_version"
+    ],
+    "28": [
+      "models_report_convert_kangnam_int_source",
+      "models_report_convert_kangnam_int_source_sources",
+      "models_report_convert_kangnam_int_source_sources_name",
+      "models_report_convert_kangnam_int_source_sources_schema",
+      "models_report_convert_kangnam_int_source_sources_tables",
+      "models_report_convert_kangnam_int_source_tables_name",
+      "models_report_convert_kangnam_int_source_version"
+    ],
+    "29": [
+      "models_report_deposit_meta_source",
+      "models_report_deposit_meta_source_sources",
+      "models_report_deposit_meta_source_sources_name",
+      "models_report_deposit_meta_source_sources_schema",
+      "models_report_deposit_meta_source_sources_tables",
+      "models_report_deposit_meta_source_tables_name",
+      "models_report_deposit_meta_source_version"
+    ],
+    "30": [
+      "models_report_erp_source_change_stg_sources",
+      "models_report_erp_source_change_stg_sources_sources",
+      "models_report_erp_source_change_stg_sources_sources_name",
+      "models_report_erp_source_change_stg_sources_sources_schema",
+      "models_report_erp_source_change_stg_sources_sources_tables",
+      "models_report_erp_source_change_stg_sources_tables_name",
+      "models_report_erp_source_change_stg_sources_version"
+    ],
+    "31": [
+      "models_report_hh_revenue_int_source",
+      "models_report_hh_revenue_int_source_sources",
+      "models_report_hh_revenue_int_source_sources_name",
+      "models_report_hh_revenue_int_source_sources_schema",
+      "models_report_hh_revenue_int_source_sources_tables",
+      "models_report_hh_revenue_int_source_tables_name",
+      "models_report_hh_revenue_int_source_version"
+    ],
+    "32": [
+      "models_report_hh_sale_online_int_source",
+      "models_report_hh_sale_online_int_source_sources",
+      "models_report_hh_sale_online_int_source_sources_name",
+      "models_report_hh_sale_online_int_source_sources_schema",
+      "models_report_hh_sale_online_int_source_sources_tables",
+      "models_report_hh_sale_online_int_source_tables_name",
+      "models_report_hh_sale_online_int_source_version"
+    ],
+    "33": [
+      "models_report_hqcd_page_stg_sources",
+      "models_report_hqcd_page_stg_sources_sources",
+      "models_report_hqcd_page_stg_sources_sources_name",
+      "models_report_hqcd_page_stg_sources_sources_schema",
+      "models_report_hqcd_page_stg_sources_sources_tables",
+      "models_report_hqcd_page_stg_sources_tables_name",
+      "models_report_hqcd_page_stg_sources_version"
+    ],
+    "34": [
+      "models_report_kn_sale_online_int_kn_sale_online_source",
+      "models_report_kn_sale_online_int_kn_sale_online_source_sources",
+      "models_report_kn_sale_online_int_kn_sale_online_source_sources_name",
+      "models_report_kn_sale_online_int_kn_sale_online_source_sources_schema",
+      "models_report_kn_sale_online_int_kn_sale_online_source_sources_tables",
+      "models_report_kn_sale_online_int_kn_sale_online_source_tables_name",
+      "models_report_kn_sale_online_int_kn_sale_online_source_version"
+    ],
+    "35": [
+      "models_report_kn_tele_transfer_int_source",
+      "models_report_kn_tele_transfer_int_source_sources",
+      "models_report_kn_tele_transfer_int_source_sources_name",
+      "models_report_kn_tele_transfer_int_source_sources_schema",
+      "models_report_kn_tele_transfer_int_source_sources_tables",
+      "models_report_kn_tele_transfer_int_source_tables_name",
+      "models_report_kn_tele_transfer_int_source_version"
+    ],
+    "36": [
+      "models_report_marketing_kn_dvda_stg_sources",
+      "models_report_marketing_kn_dvda_stg_sources_sources",
+      "models_report_marketing_kn_dvda_stg_sources_sources_name",
+      "models_report_marketing_kn_dvda_stg_sources_sources_schema",
+      "models_report_marketing_kn_dvda_stg_sources_sources_tables",
+      "models_report_marketing_kn_dvda_stg_sources_tables_name",
+      "models_report_marketing_kn_dvda_stg_sources_version"
+    ],
+    "37": [
+      "models_report_marketing_kn_dvda_tq_sources",
+      "models_report_marketing_kn_dvda_tq_sources_sources",
+      "models_report_marketing_kn_dvda_tq_sources_sources_name",
+      "models_report_marketing_kn_dvda_tq_sources_sources_schema",
+      "models_report_marketing_kn_dvda_tq_sources_sources_tables",
+      "models_report_marketing_kn_dvda_tq_sources_tables_name",
+      "models_report_marketing_kn_dvda_tq_sources_version"
+    ],
+    "38": [
+      "models_report_phone_call_after_service_stg_sources",
+      "models_report_phone_call_after_service_stg_sources_sources",
+      "models_report_phone_call_after_service_stg_sources_sources_name",
+      "models_report_phone_call_after_service_stg_sources_sources_schema",
+      "models_report_phone_call_after_service_stg_sources_sources_tables",
+      "models_report_phone_call_after_service_stg_sources_tables_name",
+      "models_report_phone_call_after_service_stg_sources_version"
+    ],
+    "39": [
+      "models_report_portal_usage_stg_sources",
+      "models_report_portal_usage_stg_sources_sources",
+      "models_report_portal_usage_stg_sources_sources_name",
+      "models_report_portal_usage_stg_sources_sources_schema",
+      "models_report_portal_usage_stg_sources_sources_tables",
+      "models_report_portal_usage_stg_sources_tables_name",
+      "models_report_portal_usage_stg_sources_version"
+    ],
+    "40": [
+      "models_report_pr_consultant_int_pr_consultant_source",
+      "models_report_pr_consultant_int_pr_consultant_source_sources",
+      "models_report_pr_consultant_int_pr_consultant_source_sources_name",
+      "models_report_pr_consultant_int_pr_consultant_source_sources_schema",
+      "models_report_pr_consultant_int_pr_consultant_source_sources_tables",
+      "models_report_pr_consultant_int_pr_consultant_source_tables_name",
+      "models_report_pr_consultant_int_pr_consultant_source_version"
+    ],
+    "41": [
+      "models_report_pr_daily_chinhanh_stag_sources",
+      "models_report_pr_daily_chinhanh_stag_sources_sources",
+      "models_report_pr_daily_chinhanh_stag_sources_sources_name",
+      "models_report_pr_daily_chinhanh_stag_sources_sources_schema",
+      "models_report_pr_daily_chinhanh_stag_sources_sources_tables",
+      "models_report_pr_daily_chinhanh_stag_sources_tables_name",
+      "models_report_pr_daily_chinhanh_stag_sources_version"
+    ],
+    "42": [
+      "models_report_pr_trust_360_tg_stg_source",
+      "models_report_pr_trust_360_tg_stg_source_sources",
+      "models_report_pr_trust_360_tg_stg_source_sources_name",
+      "models_report_pr_trust_360_tg_stg_source_sources_schema",
+      "models_report_pr_trust_360_tg_stg_source_sources_tables",
+      "models_report_pr_trust_360_tg_stg_source_tables_name",
+      "models_report_pr_trust_360_tg_stg_source_version"
+    ],
+    "43": [
+      "models_report_pt_dbds_paris_chinhanh_stg_sources",
+      "models_report_pt_dbds_paris_chinhanh_stg_sources_sources",
+      "models_report_pt_dbds_paris_chinhanh_stg_sources_sources_name",
+      "models_report_pt_dbds_paris_chinhanh_stg_sources_sources_schema",
+      "models_report_pt_dbds_paris_chinhanh_stg_sources_sources_tables",
+      "models_report_pt_dbds_paris_chinhanh_stg_sources_tables_name",
+      "models_report_pt_dbds_paris_chinhanh_stg_sources_version"
+    ],
+    "44": [
+      "models_report_pt_dbds_paris_stg_sources",
+      "models_report_pt_dbds_paris_stg_sources_sources",
+      "models_report_pt_dbds_paris_stg_sources_sources_name",
+      "models_report_pt_dbds_paris_stg_sources_sources_schema",
+      "models_report_pt_dbds_paris_stg_sources_sources_tables",
+      "models_report_pt_dbds_paris_stg_sources_tables_name",
+      "models_report_pt_dbds_paris_stg_sources_version"
+    ],
+    "45": [
+      "models_report_thv_convert_int_source",
+      "models_report_thv_convert_int_source_sources",
+      "models_report_thv_convert_int_source_sources_name",
+      "models_report_thv_convert_int_source_sources_schema",
+      "models_report_thv_convert_int_source_sources_tables",
+      "models_report_thv_convert_int_source_tables_name",
+      "models_report_thv_convert_int_source_version"
+    ],
+    "46": [
+      "models_report_thv_revenue_int_source",
+      "models_report_thv_revenue_int_source_sources",
+      "models_report_thv_revenue_int_source_sources_name",
+      "models_report_thv_revenue_int_source_sources_schema",
+      "models_report_thv_revenue_int_source_sources_tables",
+      "models_report_thv_revenue_int_source_tables_name",
+      "models_report_thv_revenue_int_source_version"
+    ],
+    "47": [
+      "models_report_thv_sale_online_int_source",
+      "models_report_thv_sale_online_int_source_sources",
+      "models_report_thv_sale_online_int_source_sources_name",
+      "models_report_thv_sale_online_int_source_sources_schema",
+      "models_report_thv_sale_online_int_source_sources_tables",
+      "models_report_thv_sale_online_int_source_tables_name",
+      "models_report_thv_sale_online_int_source_version"
+    ],
+    "48": [
+      "models_report_tong_quan_ds_kn_stg_sources",
+      "models_report_tong_quan_ds_kn_stg_sources_sources",
+      "models_report_tong_quan_ds_kn_stg_sources_sources_name",
+      "models_report_tong_quan_ds_kn_stg_sources_sources_schema",
+      "models_report_tong_quan_ds_kn_stg_sources_sources_tables",
+      "models_report_tong_quan_ds_kn_stg_sources_tables_name",
+      "models_report_tong_quan_ds_kn_stg_sources_version"
+    ],
+    "49": [
+      "models_report_tong_quan_ds_pr_stg_sources",
+      "models_report_tong_quan_ds_pr_stg_sources_sources",
+      "models_report_tong_quan_ds_pr_stg_sources_sources_name",
+      "models_report_tong_quan_ds_pr_stg_sources_sources_schema",
+      "models_report_tong_quan_ds_pr_stg_sources_sources_tables",
+      "models_report_tong_quan_ds_pr_stg_sources_tables_name",
+      "models_report_tong_quan_ds_pr_stg_sources_version"
+    ],
+    "50": [
+      "models_report_vong_doi_kh_kn_stg_sources",
+      "models_report_vong_doi_kh_kn_stg_sources_sources",
+      "models_report_vong_doi_kh_kn_stg_sources_sources_name",
+      "models_report_vong_doi_kh_kn_stg_sources_sources_schema",
+      "models_report_vong_doi_kh_kn_stg_sources_sources_tables",
+      "models_report_vong_doi_kh_kn_stg_sources_tables_name",
+      "models_report_vong_doi_kh_kn_stg_sources_version"
+    ],
+    "51": [
+      "models_stag_his_supply_stg_sources",
+      "models_stag_his_supply_stg_sources_sources",
+      "models_stag_his_supply_stg_sources_sources_name",
+      "models_stag_his_supply_stg_sources_sources_schema",
+      "models_stag_his_supply_stg_sources_sources_tables",
+      "models_stag_his_supply_stg_sources_tables_name",
+      "models_stag_his_supply_stg_sources_version"
+    ],
+    "52": [
+      "models_master_data_sources",
+      "models_master_data_sources_sources",
+      "models_master_data_sources_sources_name",
+      "models_master_data_sources_sources_tables",
+      "models_master_data_sources_tables_name",
+      "models_master_data_sources_version"
+    ],
+    "53": [
+      "dbt_project_data_serving_func_bc_sales_paris",
+      "dbt_project_func_bc_sales_paris_int",
+      "dbt_project_func_bc_sales_paris_mart",
+      "dbt_project_func_bc_sales_paris_stg",
+      "dbt_project_func_bc_sales_paris_tags"
+    ],
+    "54": [
+      "dbt_project_data_serving_func_report_marketing_ad_cost_kn",
+      "dbt_project_func_report_marketing_ad_cost_kn_int",
+      "dbt_project_func_report_marketing_ad_cost_kn_mart",
+      "dbt_project_func_report_marketing_ad_cost_kn_stg",
+      "dbt_project_func_report_marketing_ad_cost_kn_tags"
+    ],
+    "55": [
+      "dbt_project_data_serving_func_report_marketing_ad_cost_pr",
+      "dbt_project_func_report_marketing_ad_cost_pr_int",
+      "dbt_project_func_report_marketing_ad_cost_pr_mart",
+      "dbt_project_func_report_marketing_ad_cost_pr_stg",
+      "dbt_project_func_report_marketing_ad_cost_pr_tags"
+    ],
+    "56": [
+      "dbt_project_data_serving_func_report_operation_team_seeding",
+      "dbt_project_func_report_operation_team_seeding_int",
+      "dbt_project_func_report_operation_team_seeding_mart",
+      "dbt_project_func_report_operation_team_seeding_stg",
+      "dbt_project_func_report_operation_team_seeding_tags"
+    ],
+    "57": [
+      "dbt_project_data_serving_import_banggia_sci",
+      "dbt_project_import_banggia_sci_int",
+      "dbt_project_import_banggia_sci_mart",
+      "dbt_project_import_banggia_sci_stg",
+      "dbt_project_import_banggia_sci_tags"
+    ],
+    "58": [
+      "dbt_project_data_serving_report_deposit",
+      "dbt_project_report_deposit_int",
+      "dbt_project_report_deposit_mart",
+      "dbt_project_report_deposit_stg",
+      "dbt_project_report_deposit_tags"
+    ],
+    "59": [
+      "dbt_project_data_serving_report_erp_source_change",
+      "dbt_project_report_erp_source_change_int",
+      "dbt_project_report_erp_source_change_mart",
+      "dbt_project_report_erp_source_change_stg",
+      "dbt_project_report_erp_source_change_tags"
+    ],
+    "60": [
+      "dbt_project_data_serving_report_his_supply",
+      "dbt_project_report_his_supply_int",
+      "dbt_project_report_his_supply_mart",
+      "dbt_project_report_his_supply_stg",
+      "dbt_project_report_his_supply_tags"
+    ],
+    "61": [
+      "dbt_project_data_serving_report_hqcd_page",
+      "dbt_project_report_hqcd_page_int",
+      "dbt_project_report_hqcd_page_mart",
+      "dbt_project_report_hqcd_page_stg",
+      "dbt_project_report_hqcd_page_tags"
+    ],
+    "62": [
+      "dbt_project_data_serving_report_kn_sale_online",
+      "dbt_project_report_kn_sale_online_int",
+      "dbt_project_report_kn_sale_online_mart",
+      "dbt_project_report_kn_sale_online_stg",
+      "dbt_project_report_kn_sale_online_tags"
+    ],
+    "63": [
+      "dbt_project_data_serving_report_marketing_kn_dvda",
+      "dbt_project_report_marketing_kn_dvda_int",
+      "dbt_project_report_marketing_kn_dvda_mart",
+      "dbt_project_report_marketing_kn_dvda_stg",
+      "dbt_project_report_marketing_kn_dvda_tags"
+    ],
+    "64": [
+      "dbt_project_data_serving_report_phone_call_after_service",
+      "dbt_project_report_phone_call_after_service_int",
+      "dbt_project_report_phone_call_after_service_mart",
+      "dbt_project_report_phone_call_after_service_stg",
+      "dbt_project_report_phone_call_after_service_tags"
+    ],
+    "65": [
+      "dbt_project_data_serving_report_portal_usage",
+      "dbt_project_report_portal_usage_int",
+      "dbt_project_report_portal_usage_mart",
+      "dbt_project_report_portal_usage_stg",
+      "dbt_project_report_portal_usage_tags"
+    ],
+    "66": [
+      "dbt_project_data_serving_report_pt_dbds_paris",
+      "dbt_project_report_pt_dbds_paris_int",
+      "dbt_project_report_pt_dbds_paris_mart",
+      "dbt_project_report_pt_dbds_paris_stg",
+      "dbt_project_report_pt_dbds_paris_tags"
+    ],
+    "67": [
+      "dbt_project_data_serving_report_pt_dbds_paris_chinhanh",
+      "dbt_project_report_pt_dbds_paris_chinhanh_int",
+      "dbt_project_report_pt_dbds_paris_chinhanh_mart",
+      "dbt_project_report_pt_dbds_paris_chinhanh_stg",
+      "dbt_project_report_pt_dbds_paris_chinhanh_tags"
+    ],
+    "68": [
+      "dbt_project_data_serving_report_tong_quan_ds_kn",
+      "dbt_project_report_tong_quan_ds_kn_int",
+      "dbt_project_report_tong_quan_ds_kn_mart",
+      "dbt_project_report_tong_quan_ds_kn_stg",
+      "dbt_project_report_tong_quan_ds_kn_tags"
+    ],
+    "69": [
+      "dbt_project_data_serving_report_tong_quan_ds_pr",
+      "dbt_project_report_tong_quan_ds_pr_int",
+      "dbt_project_report_tong_quan_ds_pr_mart",
+      "dbt_project_report_tong_quan_ds_pr_stg",
+      "dbt_project_report_tong_quan_ds_pr_tags"
+    ],
+    "70": [
+      "dbt_project_data_serving_report_vong_doi_kh_kn",
+      "dbt_project_report_vong_doi_kh_kn_int",
+      "dbt_project_report_vong_doi_kh_kn_mart",
+      "dbt_project_report_vong_doi_kh_kn_stg",
+      "dbt_project_report_vong_doi_kh_kn_tags"
+    ],
+    "71": [
+      "dbt_project_data_serving_stag_his_supply",
+      "dbt_project_stag_his_supply_int",
+      "dbt_project_stag_his_supply_mart",
+      "dbt_project_stag_his_supply_stg",
+      "dbt_project_stag_his_supply_tags"
+    ],
+    "72": [
+      "dbt_project_common_materialized",
+      "dbt_project_common_stg_common_tongquan_khachhang_sm_pr",
+      "dbt_project_data_serving_common",
+      "dbt_project_stg_common_tongquan_khachhang_sm_pr_tags"
+    ],
+    "73": [
+      "analyses_func_report_marketing_ad_cost_kn_stg_frmack_fb_insight_v1_backup"
+    ],
+    "74": [
+      "analyses_func_report_marketing_ad_cost_pr_stg_frmacpr_fb_insight_v1_backup"
+    ],
+    "75": [
+      "analyses_report_marketing_kn_dvda_stg_rmkd_fb_insight_v1_backup"
+    ],
+    "76": [
+      "analyses_report_pt_dbds_paris_chinhanh_int_ptdbdspc_facebook_ads_v1_backup"
+    ],
+    "77": [
+      "analyses_report_pt_dbds_paris_int_ptdbdsp_facebook_ads_v1_backup"
+    ],
+    "78": [
+      "models_common_stg_booking_id_co_tien_tc"
+    ],
+    "79": [
+      "models_common_stg_booking_nhom_dich_vu_chinh"
+    ],
+    "80": [
+      "models_common_stg_booking_nhom_dich_vu_chinh_paris"
+    ],
+    "81": [
+      "models_common_stg_common_tongquan_khachhang"
+    ],
+    "82": [
+      "models_common_stg_common_tongquan_khachhang_sm_pr"
+    ],
+    "83": [
+      "models_common_stg_crm_line_ecosystem"
+    ],
+    "84": [
+      "models_common_stg_dv_khach_hang_quan_tam"
+    ],
+    "85": [
+      "models_common_stg_dv_khach_hang_quan_tam_paris"
+    ],
+    "86": [
+      "models_erp_staging_employees_int_int_stem_base"
+    ],
+    "87": [
+      "models_erp_staging_employees_int_int_stem_processed"
+    ],
+    "88": [
+      "models_erp_staging_employees_mart_stag_employees"
+    ],
+    "89": [
+      "models_erp_staging_employees_mart_view_stag_employees_user"
+    ],
+    "90": [
+      "models_erp_staging_employees_stg_stg_stem_hr_department"
+    ],
+    "91": [
+      "models_erp_staging_employees_stg_stg_stem_hr_department_sector"
+    ],
+    "92": [
+      "models_erp_staging_employees_stg_stg_stem_hr_employee"
+    ],
+    "93": [
+      "models_erp_staging_employees_stg_stg_stem_hr_group_job"
+    ],
+    "94": [
+      "models_erp_staging_employees_stg_stg_stem_hr_job"
+    ],
+    "95": [
+      "models_erp_staging_employees_stg_stg_stem_hr_team"
+    ],
+    "96": [
+      "models_erp_staging_employees_stg_stg_stem_m_res_company"
+    ],
+    "97": [
+      "models_erp_staging_employees_stg_stg_stem_res_brand"
+    ],
+    "98": [
+      "models_erp_staging_employees_stg_stg_stem_stag_phongbanphanquyen_id"
+    ],
+    "99": [
+      "models_erp_staging_payment_transfer_int_int_sptr_cold_brand134"
+    ],
+    "100": [
+      "models_erp_staging_payment_transfer_int_int_sptr_fdate"
+    ],
+    "101": [
+      "models_erp_staging_payment_transfer_int_int_sptr_final_calc"
+    ],
+    "102": [
+      "models_erp_staging_payment_transfer_int_int_sptr_fix_product_id"
+    ],
+    "103": [
+      "models_erp_staging_payment_transfer_int_int_sptr_new_transaction"
+    ],
+    "104": [
+      "models_erp_staging_payment_transfer_int_int_sptr_payment_cosmetic"
+    ],
+    "105": [
+      "models_erp_staging_payment_transfer_int_int_sptr_payment_service"
+    ],
+    "106": [
+      "models_erp_staging_payment_transfer_int_int_sptr_ranked"
+    ],
+    "107": [
+      "models_erp_staging_payment_transfer_int_int_sptr_recent_crm_scope"
+    ],
+    "108": [
+      "models_erp_staging_payment_transfer_int_int_sptr_transfer_base"
+    ],
+    "109": [
+      "models_erp_staging_payment_transfer_int_int_sptr_transfer_inbound"
+    ],
+    "110": [
+      "models_erp_staging_payment_transfer_int_int_sptr_transfer_outbound"
+    ],
+    "111": [
+      "models_erp_staging_payment_transfer_int_int_sptr_union"
+    ],
+    "112": [
+      "models_erp_staging_payment_transfer_mart_stag_payment_transfer"
+    ],
+    "113": [
+      "models_erp_staging_payment_transfer_stg_stg_sptr_account_payment"
+    ],
+    "114": [
+      "models_erp_staging_payment_transfer_stg_stg_sptr_crm_account_payment_detail"
+    ],
+    "115": [
+      "models_erp_staging_payment_transfer_stg_stg_sptr_crm_account_payment_product_detail"
+    ],
+    "116": [
+      "models_erp_staging_payment_transfer_stg_stg_sptr_crm_line"
+    ],
+    "117": [
+      "models_erp_staging_payment_transfer_stg_stg_sptr_crm_line_product"
+    ],
+    "118": [
+      "models_erp_staging_payment_transfer_stg_stg_sptr_crm_transfer_payment"
+    ],
+    "119": [
+      "models_erp_staging_payment_transfer_stg_stg_sptr_crm_transfer_payment_line"
+    ],
+    "120": [
+      "models_erp_staging_payment_transfer_stg_stg_sptr_legacy_brand0"
+    ],
+    "121": [
+      "models_erp_staging_payment_transfer_stg_stg_sptr_legacy_brand134"
+    ],
+    "122": [
+      "models_erp_staging_payment_transfer_stg_stg_sptr_legacy_grby_date_brand0"
+    ],
+    "123": [
+      "models_erp_staging_payment_transfer_stg_stg_sptr_legacy_grby_date_brand134"
+    ],
+    "124": [
+      "models_erp_staging_products_int_int_stps_base"
+    ],
+    "125": [
+      "models_erp_staging_products_int_int_stps_flags"
+    ],
+    "126": [
+      "models_erp_staging_products_int_int_stps_product_map"
+    ],
+    "127": [
+      "models_erp_staging_products_mart_stag_products"
+    ],
+    "128": [
+      "models_erp_staging_products_mart_view_stag_products"
+    ],
+    "129": [
+      "models_erp_staging_products_stg_stg_stps_import_product_service_analyst"
+    ],
+    "130": [
+      "models_erp_staging_products_stg_stg_stps_product_category"
+    ],
+    "131": [
+      "models_erp_staging_products_stg_stg_stps_product_product"
+    ],
+    "132": [
+      "models_erp_staging_products_stg_stg_stps_product_template"
+    ],
+    "133": [
+      "models_erp_staging_products_stg_stg_stps_sh_medical_health_center_service"
+    ],
+    "134": [
+      "models_erp_staging_products_stg_stg_stps_sh_medical_health_center_service_category"
+    ],
+    "135": [
+      "models_erp_staging_products_stg_stg_stps_uom_uom"
+    ],
+    "136": [
+      "models_func_bc_sales_paris_int_int_bsp_crm_union"
+    ],
+    "137": [
+      "models_func_bc_sales_paris_int_int_bsp_fb_cost"
+    ],
+    "138": [
+      "models_func_bc_sales_paris_int_int_bsp_inbox"
+    ],
+    "139": [
+      "models_func_bc_sales_paris_mart_mart_bc_sales_paris"
+    ],
+    "140": [
+      "models_func_bc_sales_paris_stg_stg_bsp_crm_base"
+    ],
+    "141": [
+      "models_func_bc_sales_paris_stg_stg_bsp_cs_company"
+    ],
+    "142": [
+      "models_func_bc_sales_paris_stg_stg_bsp_cs_service_category"
+    ],
+    "143": [
+      "models_func_bc_sales_paris_stg_stg_bsp_ranked_contacts"
+    ],
+    "144": [
+      "models_func_report_marketing_ad_cost_kn_int_int_frmack_fb_cost"
+    ],
+    "145": [
+      "models_func_report_marketing_ad_cost_kn_int_int_frmack_region"
+    ],
+    "146": [
+      "models_func_report_marketing_ad_cost_kn_int_int_frmack_union"
+    ],
+    "147": [
+      "models_func_report_marketing_ad_cost_kn_mart_mart_report_marketing_ad_cost_kn"
+    ],
+    "148": [
+      "models_func_report_marketing_ad_cost_kn_stg_stg_frmack_crm_base"
+    ],
+    "149": [
+      "models_func_report_marketing_ad_cost_kn_stg_stg_frmack_cs_services"
+    ],
+    "150": [
+      "models_func_report_marketing_ad_cost_kn_stg_stg_frmack_cs_tickets"
+    ],
+    "151": [
+      "models_func_report_marketing_ad_cost_kn_stg_stg_frmack_deal"
+    ],
+    "152": [
+      "models_func_report_marketing_ad_cost_kn_stg_stg_frmack_doanh_so"
+    ],
+    "153": [
+      "models_func_report_marketing_ad_cost_kn_stg_stg_frmack_fb_insight_v1"
+    ],
+    "154": [
+      "models_func_report_marketing_ad_cost_kn_stg_stg_frmack_fb_insight_v2"
+    ],
+    "155": [
+      "models_func_report_marketing_ad_cost_kn_stg_stg_frmack_fb_insight_v3"
+    ],
+    "156": [
+      "models_func_report_marketing_ad_cost_kn_stg_stg_frmack_google"
+    ],
+    "157": [
+      "models_func_report_marketing_ad_cost_kn_stg_stg_frmack_inbox"
+    ],
+    "158": [
+      "models_func_report_marketing_ad_cost_pr_int_int_frmacpr_erp_conv"
+    ],
+    "159": [
+      "models_func_report_marketing_ad_cost_pr_int_int_frmacpr_union"
+    ],
+    "160": [
+      "models_func_report_marketing_ad_cost_pr_mart_mart_report_marketing_ad_cost_pr"
+    ],
+    "161": [
+      "models_func_report_marketing_ad_cost_pr_stg_stg_frmacpr_deal_cs"
+    ],
+    "162": [
+      "models_func_report_marketing_ad_cost_pr_stg_stg_frmacpr_doanh_so"
+    ],
+    "163": [
+      "models_func_report_marketing_ad_cost_pr_stg_stg_frmacpr_fb_insight_v1"
+    ],
+    "164": [
+      "models_func_report_marketing_ad_cost_pr_stg_stg_frmacpr_fb_insight_v2"
+    ],
+    "165": [
+      "models_func_report_marketing_ad_cost_pr_stg_stg_frmacpr_fb_insight_v3"
+    ],
+    "166": [
+      "models_func_report_marketing_ad_cost_pr_stg_stg_frmacpr_google"
+    ],
+    "167": [
+      "models_func_report_marketing_ad_cost_pr_stg_stg_frmacpr_inbox"
+    ],
+    "168": [
+      "models_func_report_marketing_ad_cost_pr_stg_stg_frmacpr_leads_lines"
+    ],
+    "169": [
+      "models_func_report_marketing_ad_cost_pr_stg_stg_frmacpr_target_daily_view"
+    ],
+    "170": [
+      "models_func_report_marketing_ad_cost_pr_stg_stg_frmacpr_targets"
+    ],
+    "171": [
+      "models_func_report_marketing_ad_cost_pr_stg_stg_frmacpr_tiktok"
+    ],
+    "172": [
+      "models_func_report_operation_team_seeding_int_int_frots_component_1_3_form_cs"
+    ],
+    "173": [
+      "models_func_report_operation_team_seeding_int_int_frots_component_2_form_odoo"
+    ],
+    "174": [
+      "models_func_report_operation_team_seeding_int_int_frots_component_3_lead"
+    ],
+    "175": [
+      "models_func_report_operation_team_seeding_int_int_frots_component_4_booking"
+    ],
+    "176": [
+      "models_func_report_operation_team_seeding_int_int_frots_component_5_booking_date"
+    ],
+    "177": [
+      "models_func_report_operation_team_seeding_int_int_frots_component_6_arrival"
+    ],
+    "178": [
+      "models_func_report_operation_team_seeding_int_int_frots_component_7_success"
+    ],
+    "179": [
+      "models_func_report_operation_team_seeding_int_int_frots_component_8_sales_erp"
+    ],
+    "180": [
+      "models_func_report_operation_team_seeding_mart_mart_frots_operation_team_seeding"
+    ],
+    "181": [
+      "models_func_report_operation_team_seeding_mart_mart_frots_operation_team_seeding_final"
+    ],
+    "182": [
+      "models_func_report_operation_team_seeding_stg_stg_frots_caresoft_tickets"
+    ],
+    "183": [
+      "models_func_report_operation_team_seeding_stg_stg_frots_seeding_form"
+    ],
+    "184": [
+      "models_import_banggia_sci_int_int_ibgs_a"
+    ],
+    "185": [
+      "models_import_banggia_sci_int_int_ibgs_d"
+    ],
+    "186": [
+      "models_import_banggia_sci_int_int_ibgs_duplicate_products"
+    ],
+    "187": [
+      "models_import_banggia_sci_int_int_ibgs_extenal_data"
+    ],
+    "188": [
+      "models_import_banggia_sci_int_int_ibgs_g"
+    ],
+    "189": [
+      "models_import_banggia_sci_int_int_ibgs_input_data"
+    ],
+    "190": [
+      "models_import_banggia_sci_int_int_ibgs_ir_model_data_data"
+    ],
+    "191": [
+      "models_import_banggia_sci_int_int_ibgs_k"
+    ],
+    "192": [
+      "models_import_banggia_sci_int_int_ibgs_p"
+    ],
+    "193": [
+      "models_import_banggia_sci_int_int_ibgs_pp"
+    ],
+    "194": [
+      "models_import_banggia_sci_mart_output_import_banggia"
+    ],
+    "195": [
+      "models_import_banggia_sci_stg_stg_ibgs_import_bang_gia_chi_tiet_sci"
+    ],
+    "196": [
+      "models_import_banggia_sci_stg_stg_ibgs_ir_model_data"
+    ],
+    "197": [
+      "models_import_banggia_sci_stg_stg_ibgs_product_pricelist"
+    ],
+    "198": [
+      "models_import_banggia_sci_stg_stg_ibgs_product_pricelist_item"
+    ],
+    "199": [
+      "models_import_banggia_sci_stg_stg_ibgs_product_product"
+    ],
+    "200": [
+      "models_import_dichvu_sci_int_int_idvs_data_after_update"
+    ],
+    "201": [
+      "models_import_dichvu_sci_int_int_idvs_data_processing"
+    ],
+    "202": [
+      "models_import_dichvu_sci_int_int_idvs_input_data"
+    ],
+    "203": [
+      "models_import_dichvu_sci_int_int_idvs_note_data"
+    ],
+    "204": [
+      "models_import_dichvu_sci_int_int_idvs_system_data"
+    ],
+    "205": [
+      "models_import_dichvu_sci_int_int_idvs_update_id_new_code"
+    ],
+    "206": [
+      "models_import_dichvu_sci_int_int_idvs_update_id_old_code"
+    ],
+    "207": [
+      "models_import_dichvu_sci_mart_output_import_dichvu"
+    ],
+    "208": [
+      "models_import_dichvu_sci_stg_stg_idvs_exam_rooms_rel"
+    ],
+    "209": [
+      "models_import_dichvu_sci_stg_stg_idvs_import_danhmuc_dichvu_sci"
+    ],
+    "210": [
+      "models_import_dichvu_sci_stg_stg_idvs_import_service_brand_rh"
+    ],
+    "211": [
+      "models_import_dichvu_sci_stg_stg_idvs_ir_model_data"
+    ],
+    "212": [
+      "models_import_dichvu_sci_stg_stg_idvs_product_category"
+    ],
+    "213": [
+      "models_import_dichvu_sci_stg_stg_idvs_product_product"
+    ],
+    "214": [
+      "models_import_dichvu_sci_stg_stg_idvs_product_template"
+    ],
+    "215": [
+      "models_import_dichvu_sci_stg_stg_idvs_res_brand"
+    ],
+    "216": [
+      "models_import_dichvu_sci_stg_stg_idvs_res_currency"
+    ],
+    "217": [
+      "models_import_dichvu_sci_stg_stg_idvs_service_departments_rel"
+    ],
+    "218": [
+      "models_import_dichvu_sci_stg_stg_idvs_service_rooms_rel"
+    ],
+    "219": [
+      "models_import_dichvu_sci_stg_stg_idvs_sh_medical_health_center"
+    ],
+    "220": [
+      "models_import_dichvu_sci_stg_stg_idvs_sh_medical_health_center_ot"
+    ],
+    "221": [
+      "models_import_dichvu_sci_stg_stg_idvs_sh_medical_health_center_service"
+    ],
+    "222": [
+      "models_import_dichvu_sci_stg_stg_idvs_sh_medical_health_center_service_category"
+    ],
+    "223": [
+      "models_import_dichvu_sci_stg_stg_idvs_sh_medical_health_center_uom_guarantee"
+    ],
+    "224": [
+      "models_import_dichvu_sci_stg_stg_idvs_sh_medical_health_center_ward"
+    ],
+    "225": [
+      "models_import_dichvu_sci_stg_stg_idvs_sh_medical_imaging_test_type"
+    ],
+    "226": [
+      "models_import_dichvu_sci_stg_stg_idvs_sh_medical_labtest_types"
+    ],
+    "227": [
+      "models_import_dichvu_sci_stg_stg_idvs_sh_medical_services_imaging_test_types_rel"
+    ],
+    "228": [
+      "models_import_dichvu_sci_stg_stg_idvs_sh_medical_services_labtest_types_rel"
+    ],
+    "229": [
+      "models_import_dichvu_sci_stg_stg_idvs_smhc_service_rel"
+    ],
+    "230": [
+      "models_import_dichvu_sci_stg_stg_idvs_uom_uom"
+    ],
+    "231": [
+      "models_import_nhomdichvu_sci_int_int_indvs_data_nhomdichvu"
+    ],
+    "232": [
+      "models_import_nhomdichvu_sci_int_int_indvs_nhom_dichvu"
+    ],
+    "233": [
+      "models_import_nhomdichvu_sci_int_int_indvs_note_data"
+    ],
+    "234": [
+      "models_import_nhomdichvu_sci_int_int_indvs_output_data"
+    ],
+    "235": [
+      "models_import_nhomdichvu_sci_int_int_indvs_type_data_nhomdichvu"
+    ],
+    "236": [
+      "models_import_nhomdichvu_sci_mart_output_import_nhomdichvu"
+    ],
+    "237": [
+      "models_import_nhomdichvu_sci_stg_stg_indvs_import_danhmuc_nhomdichvu_sci"
+    ],
+    "238": [
+      "models_import_nhomdichvu_sci_stg_stg_indvs_ir_model_data"
+    ],
+    "239": [
+      "models_import_nhomdichvu_sci_stg_stg_indvs_product_category"
+    ],
+    "240": [
+      "models_import_nhomdichvu_sci_stg_stg_indvs_res_brand"
+    ],
+    "241": [
+      "models_import_nhomdichvu_sci_stg_stg_indvs_sh_medical_health_center_service_category"
+    ],
+    "242": [
+      "models_master_data_dim_account"
+    ],
+    "243": [
+      "models_master_data_dim_ad"
+    ],
+    "244": [
+      "models_master_data_dim_adset"
+    ],
+    "245": [
+      "models_master_data_dim_camp_adset_ad"
+    ],
+    "246": [
+      "models_master_data_dim_campaign"
+    ],
+    "247": [
+      "models_master_data_dim_page"
+    ],
+    "248": [
+      "models_master_data_dim_page_ad"
+    ],
+    "249": [
+      "models_master_data_dim_region"
+    ],
+    "250": [
+      "models_master_data_m_inbox_kangnam_map_qg"
+    ],
+    "251": [
+      "models_master_data_m_utm_source_old_new_map"
+    ],
+    "252": [
+      "models_old_view_store_mart_mv_dc_mb_from_t8_2025"
+    ],
+    "253": [
+      "models_old_view_store_mart_mv_dc_mb_from_t8_2025_fix_dc"
+    ],
+    "254": [
+      "models_old_view_store_mart_mv_lead_mb_from_t8_2025_fix"
+    ],
+    "255": [
+      "models_old_view_store_mart_report_bao_cao_mua_ban_data"
+    ],
+    "256": [
+      "models_old_view_store_mart_view_crm_line_cancel_upsell"
+    ],
+    "257": [
+      "models_old_view_store_mart_view_crm_line_old"
+    ],
+    "258": [
+      "models_old_view_store_mart_view_crm_line_old_pr"
+    ],
+    "259": [
+      "models_old_view_store_mart_view_crm_old"
+    ],
+    "260": [
+      "models_old_view_store_mart_view_crm_old_pr"
+    ],
+    "261": [
+      "models_old_view_store_mart_view_his_evaluation_doctor_surgery"
+    ],
+    "262": [
+      "models_old_view_store_mart_view_his_evaluation_survey"
+    ],
+    "263": [
+      "models_old_view_store_mart_view_his_team_service_guarantee_erp"
+    ],
+    "264": [
+      "models_old_view_store_mart_view_kangnam_mua_ban_data_202508_fix"
+    ],
+    "265": [
+      "models_old_view_store_mart_view_kn_change_source"
+    ],
+    "266": [
+      "models_old_view_store_mart_view_ks_crm_line_and_product_trans_field"
+    ],
+    "267": [
+      "models_old_view_store_mart_view_stag_crm_line_cross_sale"
+    ],
+    "268": [
+      "models_old_view_store_mart_view_stag_discount"
+    ],
+    "269": [
+      "models_old_view_store_mart_view_stag_tongquan_khachhang_sm1"
+    ],
+    "270": [
+      "models_old_view_store_mart_view_stag_tongquan_khachhang_sm_pr"
+    ],
+    "271": [
+      "models_old_view_store_mart_view_tracking_change_source"
+    ],
+    "272": [
+      "models_report_bc_chi_phi_vtth_int_int_bcvtth_doctor_rate"
+    ],
+    "273": [
+      "models_report_bc_chi_phi_vtth_int_int_bcvtth_service_rate"
+    ],
+    "274": [
+      "models_report_bc_chi_phi_vtth_int_int_bcvtth_supply_with_cost"
+    ],
+    "275": [
+      "models_report_bc_chi_phi_vtth_mart_mart_report_bc_chi_phi_vtth"
+    ],
+    "276": [
+      "models_report_bc_chi_phi_vtth_stg_stg_bcvtth_bom"
+    ],
+    "277": [
+      "models_report_bc_chi_phi_vtth_stg_stg_bcvtth_form_supply"
+    ],
+    "278": [
+      "models_report_bc_chi_phi_vtth_stg_stg_bcvtth_supply_cost"
+    ],
+    "279": [
+      "models_report_bc_chi_phi_vtth_stg_stg_bcvtth_team_service"
+    ],
+    "280": [
+      "models_report_convert_kangnam_int_rck_chat"
+    ],
+    "281": [
+      "models_report_convert_kangnam_int_rck_crm_lead"
+    ],
+    "282": [
+      "models_report_convert_kangnam_int_rck_custom_fields"
+    ],
+    "283": [
+      "models_report_convert_kangnam_int_rck_deal"
+    ],
+    "284": [
+      "models_report_convert_kangnam_int_rck_dv_moi"
+    ],
+    "285": [
+      "models_report_convert_kangnam_int_rck_inbox_all"
+    ],
+    "286": [
+      "models_report_convert_kangnam_int_rck_new_cus"
+    ],
+    "287": [
+      "models_report_convert_kangnam_int_rck_page"
+    ],
+    "288": [
+      "models_report_convert_kangnam_mart_report_convert_kangnam"
+    ],
+    "289": [
+      "models_report_convert_kangnam_stag_rck_combine"
+    ],
+    "290": [
+      "models_report_convert_kangnam_stag_rck_v_dv_moi"
+    ],
+    "291": [
+      "models_report_convert_kangnam_stag_rck_v_inbox_all"
+    ],
+    "292": [
+      "models_report_convert_kangnam_stag_rck_v_new_customer"
+    ],
+    "293": [
+      "models_report_deposit_int_deposit_dps_ap"
+    ],
+    "294": [
+      "models_report_deposit_int_deposit_dps_capd"
+    ],
+    "295": [
+      "models_report_deposit_int_deposit_dps_cic"
+    ],
+    "296": [
+      "models_report_deposit_int_deposit_dps_cline"
+    ],
+    "297": [
+      "models_report_deposit_int_deposit_dps_crm_lead"
+    ],
+    "298": [
+      "models_report_deposit_int_deposit_dps_payment"
+    ],
+    "299": [
+      "models_report_deposit_int_deposit_dps_smarw"
+    ],
+    "300": [
+      "models_report_deposit_int_deposit_dps_source"
+    ],
+    "301": [
+      "models_report_deposit_int_deposit_dps_tv"
+    ],
+    "302": [
+      "models_report_deposit_mart_deposit_report_dps_deposit"
+    ],
+    "303": [
+      "models_report_deposit_mart_deposit_report_dps_revenue_after_service"
+    ],
+    "304": [
+      "models_report_deposit_mart_deposit_report_dps_revenue_before_service"
+    ],
+    "305": [
+      "models_report_deposit_stg_deposit_stag_dps_combine_payment_and_transfer"
+    ],
+    "306": [
+      "models_report_deposit_stg_deposit_stag_dps_combine_walkin"
+    ],
+    "307": [
+      "models_report_deposit_stg_deposit_stag_dps_mapping"
+    ],
+    "308": [
+      "models_report_deposit_stg_deposit_stag_dps_transfer_revenue_service"
+    ],
+    "309": [
+      "models_report_erp_source_change_int_int_resc_employees_matched"
+    ],
+    "310": [
+      "models_report_erp_source_change_int_int_resc_first_payment"
+    ],
+    "311": [
+      "models_report_erp_source_change_int_int_resc_leads_filtered"
+    ],
+    "312": [
+      "models_report_erp_source_change_int_int_resc_payment_transfer_base"
+    ],
+    "313": [
+      "models_report_erp_source_change_int_int_resc_source_changes"
+    ],
+    "314": [
+      "models_report_erp_source_change_int_int_resc_trans_fields"
+    ],
+    "315": [
+      "models_report_erp_source_change_mart_mart_resc_report"
+    ],
+    "316": [
+      "models_report_erp_source_change_stg_stg_resc_crm_lead"
+    ],
+    "317": [
+      "models_report_erp_source_change_stg_stg_resc_employees"
+    ],
+    "318": [
+      "models_report_erp_source_change_stg_stg_resc_m_res_company"
+    ],
+    "319": [
+      "models_report_erp_source_change_stg_stg_resc_mail_message"
+    ],
+    "320": [
+      "models_report_erp_source_change_stg_stg_resc_payment_transfer"
+    ],
+    "321": [
+      "models_report_erp_source_change_stg_stg_resc_products"
+    ],
+    "322": [
+      "models_report_erp_source_change_stg_stg_resc_res_brand"
+    ],
+    "323": [
+      "models_report_erp_source_change_stg_stg_resc_sources"
+    ],
+    "324": [
+      "models_report_erp_source_change_stg_stg_resc_trans_field"
+    ],
+    "325": [
+      "models_report_hh_revenue_int_rhh_ehc_payment_service"
+    ],
+    "326": [
+      "models_report_hh_revenue_stag_rhh_doanh_so_lgbt"
+    ],
+    "327": [
+      "models_report_hh_revenue_stag_rhh_doanh_so_pttm"
+    ],
+    "328": [
+      "models_report_hh_revenue_stag_rhh_doanh_so_tpm"
+    ],
+    "329": [
+      "models_report_hh_sale_online_int_hso_cline"
+    ],
+    "330": [
+      "models_report_hh_sale_online_int_hso_company"
+    ],
+    "331": [
+      "models_report_hh_sale_online_int_hso_contact"
+    ],
+    "332": [
+      "models_report_hh_sale_online_int_hso_country_state"
+    ],
+    "333": [
+      "models_report_hh_sale_online_int_hso_ehc_payment"
+    ],
+    "334": [
+      "models_report_hh_sale_online_int_hso_lead"
+    ],
+    "335": [
+      "models_report_hh_sale_online_int_hso_payment"
+    ],
+    "336": [
+      "models_report_hh_sale_online_int_hso_se"
+    ],
+    "337": [
+      "models_report_hh_sale_online_mart_report_hh_sale_online"
+    ],
+    "338": [
+      "models_report_hh_sale_online_stag_hso_combine"
+    ],
+    "339": [
+      "models_report_hqcd_page_int_int_rhp_page_cost"
+    ],
+    "340": [
+      "models_report_hqcd_page_int_int_rhp_page_deal"
+    ],
+    "341": [
+      "models_report_hqcd_page_int_int_rhp_page_ds"
+    ],
+    "342": [
+      "models_report_hqcd_page_int_int_rhp_page_inbox"
+    ],
+    "343": [
+      "models_report_hqcd_page_int_int_rhp_page_lead"
+    ],
+    "344": [
+      "models_report_hqcd_page_mart_mart_rhp_page"
+    ],
+    "345": [
+      "models_report_hqcd_page_stg_stg_rhp_mv_cline"
+    ],
+    "346": [
+      "models_report_hqcd_page_stg_stg_rhp_mv_ecl"
+    ],
+    "347": [
+      "models_report_hqcd_page_stg_stg_rhp_mv_lead_mb"
+    ],
+    "348": [
+      "models_report_hqcd_page_stg_stg_rhp_page_service_map"
+    ],
+    "349": [
+      "models_report_hqcd_page_stg_stg_rhp_product_ctg_map"
+    ],
+    "350": [
+      "models_report_kn_sale_online_int_kn_sale_online_kso_cline"
+    ],
+    "351": [
+      "models_report_kn_sale_online_int_kn_sale_online_kso_cline_product"
+    ],
+    "352": [
+      "models_report_kn_sale_online_int_kn_sale_online_kso_company"
+    ],
+    "353": [
+      "models_report_kn_sale_online_int_kn_sale_online_kso_country_state"
+    ],
+    "354": [
+      "models_report_kn_sale_online_int_kn_sale_online_kso_crm_lead"
+    ],
+    "355": [
+      "models_report_kn_sale_online_int_kn_sale_online_kso_crm_stage"
+    ],
+    "356": [
+      "models_report_kn_sale_online_int_kn_sale_online_kso_employees"
+    ],
+    "357": [
+      "models_report_kn_sale_online_int_kn_sale_online_kso_page"
+    ],
+    "358": [
+      "models_report_kn_sale_online_int_kn_sale_online_kso_product"
+    ],
+    "359": [
+      "models_report_kn_sale_online_int_kn_sale_online_kso_source"
+    ],
+    "360": [
+      "models_report_kn_sale_online_int_kn_sale_online_kso_spt"
+    ],
+    "361": [
+      "models_report_kn_sale_online_mart_report_kn_sale_online"
+    ],
+    "362": [
+      "models_report_kn_sale_online_stg_kn_sale_online_stg_kso_bk"
+    ],
+    "363": [
+      "models_report_kn_sale_online_stg_kn_sale_online_stg_kso_dc"
+    ],
+    "364": [
+      "models_report_kn_sale_online_stg_kn_sale_online_stg_kso_ds"
+    ],
+    "365": [
+      "models_report_kn_sale_online_stg_kn_sale_online_stg_kso_hl"
+    ],
+    "366": [
+      "models_report_kn_sale_online_stg_kn_sale_online_stg_kso_lead"
+    ],
+    "367": [
+      "models_report_kn_sale_online_stg_kn_sale_online_stg_kso_map"
+    ],
+    "368": [
+      "models_report_kn_sale_online_stg_kn_sale_online_stg_kso_tc"
+    ],
+    "369": [
+      "models_report_kn_sale_online_stg_kn_sale_online_stg_kso_tongquan_kh_sm"
+    ],
+    "370": [
+      "models_report_kn_tele_transfer_int_ktt_ad_page"
+    ],
+    "371": [
+      "models_report_kn_tele_transfer_int_ktt_cline"
+    ],
+    "372": [
+      "models_report_kn_tele_transfer_int_ktt_company"
+    ],
+    "373": [
+      "models_report_kn_tele_transfer_int_ktt_contact"
+    ],
+    "374": [
+      "models_report_kn_tele_transfer_int_ktt_country_state"
+    ],
+    "375": [
+      "models_report_kn_tele_transfer_int_ktt_deal"
+    ],
+    "376": [
+      "models_report_kn_tele_transfer_int_ktt_first_headsale"
+    ],
+    "377": [
+      "models_report_kn_tele_transfer_int_ktt_lead"
+    ],
+    "378": [
+      "models_report_kn_tele_transfer_int_ktt_payment"
+    ],
+    "379": [
+      "models_report_kn_tele_transfer_int_ktt_se"
+    ],
+    "380": [
+      "models_report_kn_tele_transfer_mart_report_kn_tele_transfer"
+    ],
+    "381": [
+      "models_report_kn_tele_transfer_stag_ktt_combine"
+    ],
+    "382": [
+      "models_report_marketing_kn_dvda_int_int_rmkd_bk"
+    ],
+    "383": [
+      "models_report_marketing_kn_dvda_int_int_rmkd_cfb"
+    ],
+    "384": [
+      "models_report_marketing_kn_dvda_int_int_rmkd_dc"
+    ],
+    "385": [
+      "models_report_marketing_kn_dvda_int_int_rmkd_ds"
+    ],
+    "386": [
+      "models_report_marketing_kn_dvda_int_int_rmkd_hl"
+    ],
+    "387": [
+      "models_report_marketing_kn_dvda_int_int_rmkd_inbox"
+    ],
+    "388": [
+      "models_report_marketing_kn_dvda_int_int_rmkd_lead"
+    ],
+    "389": [
+      "models_report_marketing_kn_dvda_int_int_rmkd_tc"
+    ],
+    "390": [
+      "models_report_marketing_kn_dvda_mart_mart_rmkd_dvda"
+    ],
+    "391": [
+      "models_report_marketing_kn_dvda_stg_stg_rmkd_cline"
+    ],
+    "392": [
+      "models_report_marketing_kn_dvda_stg_stg_rmkd_ecl"
+    ],
+    "393": [
+      "models_report_marketing_kn_dvda_stg_stg_rmkd_fb_insight_v1"
+    ],
+    "394": [
+      "models_report_marketing_kn_dvda_stg_stg_rmkd_fb_insight_v2"
+    ],
+    "395": [
+      "models_report_marketing_kn_dvda_stg_stg_rmkd_fb_insight_v3"
+    ],
+    "396": [
+      "models_report_marketing_kn_dvda_tq_mart_mart_rmkdt_chi_tieu"
+    ],
+    "397": [
+      "models_report_marketing_kn_dvda_tq_mart_mart_rmkdt_dspq"
+    ],
+    "398": [
+      "models_report_marketing_kn_dvda_tq_mart_mart_rmkdt_m_res_company"
+    ],
+    "399": [
+      "models_report_marketing_kn_dvda_tq_mart_mart_rmkdt_smpq"
+    ],
+    "400": [
+      "models_report_phone_call_after_service_int_int_rpcas_ps"
+    ],
+    "401": [
+      "models_report_phone_call_after_service_mart_report_rpcas_phone_call_final"
+    ],
+    "402": [
+      "models_report_phone_call_after_service_stg_stg_rpcas_crm_line_info"
+    ],
+    "403": [
+      "models_report_phone_call_after_service_stg_stg_rpcas_crm_line_product_info"
+    ],
+    "404": [
+      "models_report_phone_call_after_service_stg_stg_rpcas_data_pk"
+    ],
+    "405": [
+      "models_report_phone_call_after_service_stg_stg_rpcas_data_tk"
+    ],
+    "406": [
+      "models_report_phone_call_after_service_stg_stg_rpcas_phone_call_history"
+    ],
+    "407": [
+      "models_report_portal_usage_int_int_rpu_employees"
+    ],
+    "408": [
+      "models_report_portal_usage_int_int_rpu_reports"
+    ],
+    "409": [
+      "models_report_portal_usage_mart_mart_rpu_usage"
+    ],
+    "410": [
+      "models_report_portal_usage_stg_stg_rpu_core_employee"
+    ],
+    "411": [
+      "models_report_portal_usage_stg_stg_rpu_employees"
+    ],
+    "412": [
+      "models_report_portal_usage_stg_stg_rpu_portal_report"
+    ],
+    "413": [
+      "models_report_portal_usage_stg_stg_rpu_report_folder"
+    ],
+    "414": [
+      "models_report_portal_usage_stg_stg_rpu_report_type"
+    ],
+    "415": [
+      "models_report_portal_usage_stg_stg_rpu_user_views"
+    ],
+    "416": [
+      "models_report_pr_consultant_int_pr_consultant_prs_cline"
+    ],
+    "417": [
+      "models_report_pr_consultant_int_pr_consultant_prs_convert_case_when"
+    ],
+    "418": [
+      "models_report_pr_consultant_int_pr_consultant_prs_crm_lead"
+    ],
+    "419": [
+      "models_report_pr_consultant_int_pr_consultant_prs_payment"
+    ],
+    "420": [
+      "models_report_pr_consultant_int_pr_consultant_prs_source"
+    ],
+    "421": [
+      "models_report_pr_consultant_mart_report_prs_consultant"
+    ],
+    "422": [
+      "models_report_pr_consultant_stg_pr_consultant_stg_prs_combine"
+    ],
+    "423": [
+      "models_report_pr_consultant_stg_pr_consultant_stg_prs_test"
+    ],
+    "424": [
+      "models_report_pr_daily_chinhanh_mart_report_pr_daily_chinhanh"
+    ],
+    "425": [
+      "models_report_pr_daily_chinhanh_stag_stg_rpdc_cost_fb"
+    ],
+    "426": [
+      "models_report_pr_daily_chinhanh_stag_stg_rpdc_cost_gg"
+    ],
+    "427": [
+      "models_report_pr_daily_chinhanh_stag_stg_rpdc_cost_tiktok"
+    ],
+    "428": [
+      "models_report_pr_daily_chinhanh_stag_stg_rpdc_den_cua"
+    ],
+    "429": [
+      "models_report_pr_daily_chinhanh_stag_stg_rpdc_doanh_so"
+    ],
+    "430": [
+      "models_report_pr_daily_chinhanh_stag_stg_rpdc_hen_lich"
+    ],
+    "431": [
+      "models_report_pr_daily_chinhanh_stag_stg_rpdc_lead_book"
+    ],
+    "432": [
+      "models_report_pr_trust_360_tg_mart_pr_trust_360_data_thoi_gian_phuc_vu"
+    ],
+    "433": [
+      "models_report_pr_trust_360_tg_stg_percentile_values"
+    ],
+    "434": [
+      "models_report_pt_dbds_paris_chinhanh_int_int_ptdbdspc_facebook_ads"
+    ],
+    "435": [
+      "models_report_pt_dbds_paris_chinhanh_int_int_ptdbdspc_facebook_ads_v2"
+    ],
+    "436": [
+      "models_report_pt_dbds_paris_chinhanh_int_int_ptdbdspc_google_ads"
+    ],
+    "437": [
+      "models_report_pt_dbds_paris_chinhanh_int_int_ptdbdspc_revenue"
+    ],
+    "438": [
+      "models_report_pt_dbds_paris_chinhanh_mart_mart_ptdbdspc_paris_chinhanh"
+    ],
+    "439": [
+      "models_report_pt_dbds_paris_int_int_ptdbdsp_facebook_ads"
+    ],
+    "440": [
+      "models_report_pt_dbds_paris_int_int_ptdbdsp_facebook_ads_v2"
+    ],
+    "441": [
+      "models_report_pt_dbds_paris_int_int_ptdbdsp_google_ads"
+    ],
+    "442": [
+      "models_report_pt_dbds_paris_int_int_ptdbdsp_revenue"
+    ],
+    "443": [
+      "models_report_pt_dbds_paris_mart_mart_ptdbdsp_paris"
+    ],
+    "444": [
+      "models_report_thv_convert_int_rtc_chat"
+    ],
+    "445": [
+      "models_report_thv_convert_int_rtc_crm_lead"
+    ],
+    "446": [
+      "models_report_thv_convert_int_rtc_custom_fields"
+    ],
+    "447": [
+      "models_report_thv_convert_int_rtc_deal"
+    ],
+    "448": [
+      "models_report_thv_convert_int_rtc_dv_moi"
+    ],
+    "449": [
+      "models_report_thv_convert_int_rtc_employees"
+    ],
+    "450": [
+      "models_report_thv_convert_int_rtc_inbox_all"
+    ],
+    "451": [
+      "models_report_thv_convert_int_rtc_new_cus"
+    ],
+    "452": [
+      "models_report_thv_convert_int_rtc_page"
+    ],
+    "453": [
+      "models_report_thv_convert_mart_report_thv_convert"
+    ],
+    "454": [
+      "models_report_thv_convert_stag_rtc_combine"
+    ],
+    "455": [
+      "models_report_thv_convert_stag_rtc_v_dv_moi"
+    ],
+    "456": [
+      "models_report_thv_convert_stag_rtc_v_inbox_all"
+    ],
+    "457": [
+      "models_report_thv_convert_stag_rtc_v_new_customer"
+    ],
+    "458": [
+      "models_report_thv_revenue_int_rtr_ehc_payment_medicine"
+    ],
+    "459": [
+      "models_report_thv_revenue_int_rtr_ehc_payment_service"
+    ],
+    "460": [
+      "models_report_thv_revenue_int_rtr_lead"
+    ],
+    "461": [
+      "models_report_thv_revenue_int_rtr_nguoigioithieu"
+    ],
+    "462": [
+      "models_report_thv_revenue_int_rtr_nhom_nguoigioithieu"
+    ],
+    "463": [
+      "models_report_thv_revenue_int_rtr_target_latest"
+    ],
+    "464": [
+      "models_report_thv_revenue_mart_report_thv_revenue"
+    ],
+    "465": [
+      "models_report_thv_revenue_mart_report_thv_revenue_target"
+    ],
+    "466": [
+      "models_report_thv_revenue_stag_rtr_combine"
+    ],
+    "467": [
+      "models_report_thv_sale_online_int_tso_cline"
+    ],
+    "468": [
+      "models_report_thv_sale_online_int_tso_company"
+    ],
+    "469": [
+      "models_report_thv_sale_online_int_tso_contact"
+    ],
+    "470": [
+      "models_report_thv_sale_online_int_tso_country_state"
+    ],
+    "471": [
+      "models_report_thv_sale_online_int_tso_ehc_payment"
+    ],
+    "472": [
+      "models_report_thv_sale_online_int_tso_lead"
+    ],
+    "473": [
+      "models_report_thv_sale_online_int_tso_payment"
+    ],
+    "474": [
+      "models_report_thv_sale_online_int_tso_se"
+    ],
+    "475": [
+      "models_report_thv_sale_online_mart_report_thv_sale_online"
+    ],
+    "476": [
+      "models_report_thv_sale_online_stag_tso_combine"
+    ],
+    "477": [
+      "models_report_tong_quan_ds_kn_int_int_rtqdk_cline"
+    ],
+    "478": [
+      "models_report_tong_quan_ds_kn_mart_mart_rtqdk_chi_tieu"
+    ],
+    "479": [
+      "models_report_tong_quan_ds_kn_mart_mart_rtqdk_dspq"
+    ],
+    "480": [
+      "models_report_tong_quan_ds_kn_mart_mart_rtqdk_m_res_company"
+    ],
+    "481": [
+      "models_report_tong_quan_ds_kn_mart_mart_rtqdk_smpq"
+    ],
+    "482": [
+      "models_report_tong_quan_ds_kn_stg_stg_rtqdk_crm_lead"
+    ],
+    "483": [
+      "models_report_tong_quan_ds_kn_stg_stg_rtqdk_crm_line"
+    ],
+    "484": [
+      "models_report_tong_quan_ds_kn_stg_stg_rtqdk_crm_line_product"
+    ],
+    "485": [
+      "models_report_tong_quan_ds_kn_stg_stg_rtqdk_crm_stage"
+    ],
+    "486": [
+      "models_report_tong_quan_ds_kn_stg_stg_rtqdk_crm_type"
+    ],
+    "487": [
+      "models_report_tong_quan_ds_kn_stg_stg_rtqdk_employees"
+    ],
+    "488": [
+      "models_report_tong_quan_ds_kn_stg_stg_rtqdk_kangnam_chitieu"
+    ],
+    "489": [
+      "models_report_tong_quan_ds_kn_stg_stg_rtqdk_m_res_company"
+    ],
+    "490": [
+      "models_report_tong_quan_ds_kn_stg_stg_rtqdk_payment_transfer"
+    ],
+    "491": [
+      "models_report_tong_quan_ds_kn_stg_stg_rtqdk_products"
+    ],
+    "492": [
+      "models_report_tong_quan_ds_kn_stg_stg_rtqdk_res_brand"
+    ],
+    "493": [
+      "models_report_tong_quan_ds_kn_stg_stg_rtqdk_sources"
+    ],
+    "494": [
+      "models_report_tong_quan_ds_kn_stg_stg_rtqdk_target_company"
+    ],
+    "495": [
+      "models_report_tong_quan_ds_kn_stg_stg_rtqdk_utm_campaign"
+    ],
+    "496": [
+      "models_report_tong_quan_ds_pr_mart_mart_rtqdp_ds"
+    ],
+    "497": [
+      "models_report_tong_quan_ds_pr_mart_mart_rtqdp_sm"
+    ],
+    "498": [
+      "models_report_tong_quan_ds_pr_mart_mart_rtqdp_target"
+    ],
+    "499": [
+      "models_report_tong_quan_ds_pr_stg_stg_rtqdp_crm_lead"
+    ],
+    "500": [
+      "models_report_tong_quan_ds_pr_stg_stg_rtqdp_crm_line"
+    ],
+    "501": [
+      "models_report_tong_quan_ds_pr_stg_stg_rtqdp_crm_stage"
+    ],
+    "502": [
+      "models_report_tong_quan_ds_pr_stg_stg_rtqdp_crm_type"
+    ],
+    "503": [
+      "models_report_tong_quan_ds_pr_stg_stg_rtqdp_employees"
+    ],
+    "504": [
+      "models_report_tong_quan_ds_pr_stg_stg_rtqdp_hr_department"
+    ],
+    "505": [
+      "models_report_tong_quan_ds_pr_stg_stg_rtqdp_m_res_company"
+    ],
+    "506": [
+      "models_report_tong_quan_ds_pr_stg_stg_rtqdp_payment_transfer"
+    ],
+    "507": [
+      "models_report_tong_quan_ds_pr_stg_stg_rtqdp_products"
+    ],
+    "508": [
+      "models_report_tong_quan_ds_pr_stg_stg_rtqdp_res_brand"
+    ],
+    "509": [
+      "models_report_tong_quan_ds_pr_stg_stg_rtqdp_res_partner"
+    ],
+    "510": [
+      "models_report_tong_quan_ds_pr_stg_stg_rtqdp_res_users"
+    ],
+    "511": [
+      "models_report_tong_quan_ds_pr_stg_stg_rtqdp_sources"
+    ],
+    "512": [
+      "models_report_tong_quan_ds_pr_stg_stg_rtqdp_target_kangnam_chitieu"
+    ],
+    "513": [
+      "models_report_tong_quan_ds_pr_stg_stg_rtqdp_target_paris_chitieu"
+    ],
+    "514": [
+      "models_report_tong_quan_ds_pr_stg_stg_rtqdp_utm_campaign"
+    ],
+    "515": [
+      "models_report_tong_quan_ds_pr_stg_stg_rtqdp_utm_source"
+    ],
+    "516": [
+      "models_report_vong_doi_kh_kn_int_int_rvdkk_data1"
+    ],
+    "517": [
+      "models_report_vong_doi_kh_kn_int_int_rvdkk_data2"
+    ],
+    "518": [
+      "models_report_vong_doi_kh_kn_int_int_rvdkk_data3"
+    ],
+    "519": [
+      "models_report_vong_doi_kh_kn_int_int_rvdkk_data3_1111"
+    ],
+    "520": [
+      "models_report_vong_doi_kh_kn_int_int_rvdkk_data4"
+    ],
+    "521": [
+      "models_report_vong_doi_kh_kn_int_int_rvdkk_data5"
+    ],
+    "522": [
+      "models_report_vong_doi_kh_kn_int_int_rvdkk_data_dv_tc"
+    ],
+    "523": [
+      "models_report_vong_doi_kh_kn_int_int_rvdkk_data_final"
+    ],
+    "524": [
+      "models_report_vong_doi_kh_kn_int_int_rvdkk_min_false"
+    ],
+    "525": [
+      "models_report_vong_doi_kh_kn_int_int_rvdkk_stt_table"
+    ],
+    "526": [
+      "models_report_vong_doi_kh_kn_int_int_rvdkk_tu_van1"
+    ],
+    "527": [
+      "models_report_vong_doi_kh_kn_int_int_rvdkk_tv_rnk1"
+    ],
+    "528": [
+      "models_report_vong_doi_kh_kn_mart_mart_rvdkk_data_sankey"
+    ],
+    "529": [
+      "models_report_vong_doi_kh_kn_mart_mart_rvdkk_data_vong_doi"
+    ],
+    "530": [
+      "models_report_vong_doi_kh_kn_mart_mart_rvdkk_vong_doi"
+    ],
+    "531": [
+      "models_report_vong_doi_kh_kn_stg_stg_rvdkk_crm_category_source"
+    ],
+    "532": [
+      "models_report_vong_doi_kh_kn_stg_stg_rvdkk_crm_information_consultant"
+    ],
+    "533": [
+      "models_report_vong_doi_kh_kn_stg_stg_rvdkk_crm_lead"
+    ],
+    "534": [
+      "models_report_vong_doi_kh_kn_stg_stg_rvdkk_crm_line"
+    ],
+    "535": [
+      "models_report_vong_doi_kh_kn_stg_stg_rvdkk_crm_stage"
+    ],
+    "536": [
+      "models_report_vong_doi_kh_kn_stg_stg_rvdkk_crm_type"
+    ],
+    "537": [
+      "models_report_vong_doi_kh_kn_stg_stg_rvdkk_hr_department"
+    ],
+    "538": [
+      "models_report_vong_doi_kh_kn_stg_stg_rvdkk_hr_employee"
+    ],
+    "539": [
+      "models_report_vong_doi_kh_kn_stg_stg_rvdkk_m_res_company"
+    ],
+    "540": [
+      "models_report_vong_doi_kh_kn_stg_stg_rvdkk_res_brand"
+    ],
+    "541": [
+      "models_report_vong_doi_kh_kn_stg_stg_rvdkk_res_partner"
+    ],
+    "542": [
+      "models_report_vong_doi_kh_kn_stg_stg_rvdkk_res_users"
+    ],
+    "543": [
+      "models_report_vong_doi_kh_kn_stg_stg_rvdkk_stag_payment_transfer"
+    ],
+    "544": [
+      "models_report_vong_doi_kh_kn_stg_stg_rvdkk_stag_products"
+    ],
+    "545": [
+      "models_report_vong_doi_kh_kn_stg_stg_rvdkk_stag_sources"
+    ],
+    "546": [
+      "models_stag_his_supply_int_int_shs_evaluation_supply"
+    ],
+    "547": [
+      "models_stag_his_supply_int_int_shs_form_supply"
+    ],
+    "548": [
+      "models_stag_his_supply_int_int_shs_inpatient_supply"
+    ],
+    "549": [
+      "models_stag_his_supply_int_int_shs_lab_test_supply"
+    ],
+    "550": [
+      "models_stag_his_supply_int_int_shs_specialty_supply"
+    ],
+    "551": [
+      "models_stag_his_supply_int_int_shs_supplies_union"
+    ],
+    "552": [
+      "models_stag_his_supply_int_int_shs_surgery_supply"
+    ],
+    "553": [
+      "models_stag_his_supply_mart_mart_shs_form_supply"
+    ],
+    "554": [
+      "models_stag_his_supply_stg_stg_shs_crm_lead"
+    ],
+    "555": [
+      "models_stag_his_supply_stg_stg_shs_sh_evaluation_supply_service_rel"
+    ],
+    "556": [
+      "models_stag_his_supply_stg_stg_shs_sh_medical_appointment_register_walkin"
+    ],
+    "557": [
+      "models_stag_his_supply_stg_stg_shs_sh_medical_evaluation"
+    ],
+    "558": [
+      "models_stag_his_supply_stg_stg_shs_sh_medical_evaluation_supply"
+    ],
+    "559": [
+      "models_stag_his_supply_stg_stg_shs_sh_medical_health_center"
+    ],
+    "560": [
+      "models_stag_his_supply_stg_stg_shs_sh_medical_health_center_service"
+    ],
+    "561": [
+      "models_stag_his_supply_stg_stg_shs_sh_medical_inpatient"
+    ],
+    "562": [
+      "models_stag_his_supply_stg_stg_shs_sh_medical_lab_test"
+    ],
+    "563": [
+      "models_stag_his_supply_stg_stg_shs_sh_medical_lab_test_material"
+    ],
+    "564": [
+      "models_stag_his_supply_stg_stg_shs_sh_medical_medicines"
+    ],
+    "565": [
+      "models_stag_his_supply_stg_stg_shs_sh_medical_patient_rounding"
+    ],
+    "566": [
+      "models_stag_his_supply_stg_stg_shs_sh_medical_patient_rounding_medicines"
+    ],
+    "567": [
+      "models_stag_his_supply_stg_stg_shs_sh_medical_specialty"
+    ],
+    "568": [
+      "models_stag_his_supply_stg_stg_shs_sh_medical_specialty_supply"
+    ],
+    "569": [
+      "models_stag_his_supply_stg_stg_shs_sh_medical_surgery"
+    ],
+    "570": [
+      "models_stag_his_supply_stg_stg_shs_sh_medical_surgery_supply"
+    ],
+    "571": [
+      "models_stag_his_supply_stg_stg_shs_sh_rounding_service_rel"
+    ],
+    "572": [
+      "models_stag_his_supply_stg_stg_shs_sh_surgery_specialty_service_rel"
+    ],
+    "573": [
+      "models_stag_his_supply_stg_stg_shs_sh_surgery_supply_service_rel"
+    ],
+    "574": [
+      "models_stag_his_supply_stg_stg_shs_stock_location"
+    ],
+    "575": [
+      "models_stag_his_supply_stg_stg_shs_stock_picking"
+    ],
+    "576": [
+      "models_stag_his_supply_stg_stg_shs_uom_uom"
+    ],
+    "577": [
+      "queries_account_account"
+    ]
+  },
+  "cohesion": {
+    "0": 0.044444444444444446,
+    "1": 0.13970588235294118,
+    "2": 0.125,
+    "3": 0.16483516483516483,
+    "4": 0.16666666666666666,
+    "5": 0.2,
+    "6": 0.2777777777777778,
+    "7": 0.25,
+    "8": 0.25,
+    "9": 0.25,
+    "10": 0.25,
+    "11": 0.25,
+    "12": 0.25,
+    "13": 0.2857142857142857,
+    "14": 0.2857142857142857,
+    "15": 0.2857142857142857,
+    "16": 0.2857142857142857,
+    "17": 0.2857142857142857,
+    "18": 0.2857142857142857,
+    "19": 0.2857142857142857,
+    "20": 0.2857142857142857,
+    "21": 0.2857142857142857,
+    "22": 0.2857142857142857,
+    "23": 0.2857142857142857,
+    "24": 0.2857142857142857,
+    "25": 0.2857142857142857,
+    "26": 0.2857142857142857,
+    "27": 0.2857142857142857,
+    "28": 0.2857142857142857,
+    "29": 0.2857142857142857,
+    "30": 0.2857142857142857,
+    "31": 0.2857142857142857,
+    "32": 0.2857142857142857,
+    "33": 0.2857142857142857,
+    "34": 0.2857142857142857,
+    "35": 0.2857142857142857,
+    "36": 0.2857142857142857,
+    "37": 0.2857142857142857,
+    "38": 0.2857142857142857,
+    "39": 0.2857142857142857,
+    "40": 0.2857142857142857,
+    "41": 0.2857142857142857,
+    "42": 0.2857142857142857,
+    "43": 0.2857142857142857,
+    "44": 0.2857142857142857,
+    "45": 0.2857142857142857,
+    "46": 0.2857142857142857,
+    "47": 0.2857142857142857,
+    "48": 0.2857142857142857,
+    "49": 0.2857142857142857,
+    "50": 0.2857142857142857,
+    "51": 0.2857142857142857,
+    "52": 0.3333333333333333,
+    "53": 0.4,
+    "54": 0.4,
+    "55": 0.4,
+    "56": 0.4,
+    "57": 0.4,
+    "58": 0.4,
+    "59": 0.4,
+    "60": 0.4,
+    "61": 0.4,
+    "62": 0.4,
+    "63": 0.4,
+    "64": 0.4,
+    "65": 0.4,
+    "66": 0.4,
+    "67": 0.4,
+    "68": 0.4,
+    "69": 0.4,
+    "70": 0.4,
+    "71": 0.4,
+    "72": 0.5,
+    "73": 1.0,
+    "74": 1.0,
+    "75": 1.0,
+    "76": 1.0,
+    "77": 1.0,
+    "78": 1.0,
+    "79": 1.0,
+    "80": 1.0,
+    "81": 1.0,
+    "82": 1.0,
+    "83": 1.0,
+    "84": 1.0,
+    "85": 1.0,
+    "86": 1.0,
+    "87": 1.0,
+    "88": 1.0,
+    "89": 1.0,
+    "90": 1.0,
+    "91": 1.0,
+    "92": 1.0,
+    "93": 1.0,
+    "94": 1.0,
+    "95": 1.0,
+    "96": 1.0,
+    "97": 1.0,
+    "98": 1.0,
+    "99": 1.0,
+    "100": 1.0,
+    "101": 1.0,
+    "102": 1.0,
+    "103": 1.0,
+    "104": 1.0,
+    "105": 1.0,
+    "106": 1.0,
+    "107": 1.0,
+    "108": 1.0,
+    "109": 1.0,
+    "110": 1.0,
+    "111": 1.0,
+    "112": 1.0,
+    "113": 1.0,
+    "114": 1.0,
+    "115": 1.0,
+    "116": 1.0,
+    "117": 1.0,
+    "118": 1.0,
+    "119": 1.0,
+    "120": 1.0,
+    "121": 1.0,
+    "122": 1.0,
+    "123": 1.0,
+    "124": 1.0,
+    "125": 1.0,
+    "126": 1.0,
+    "127": 1.0,
+    "128": 1.0,
+    "129": 1.0,
+    "130": 1.0,
+    "131": 1.0,
+    "132": 1.0,
+    "133": 1.0,
+    "134": 1.0,
+    "135": 1.0,
+    "136": 1.0,
+    "137": 1.0,
+    "138": 1.0,
+    "139": 1.0,
+    "140": 1.0,
+    "141": 1.0,
+    "142": 1.0,
+    "143": 1.0,
+    "144": 1.0,
+    "145": 1.0,
+    "146": 1.0,
+    "147": 1.0,
+    "148": 1.0,
+    "149": 1.0,
+    "150": 1.0,
+    "151": 1.0,
+    "152": 1.0,
+    "153": 1.0,
+    "154": 1.0,
+    "155": 1.0,
+    "156": 1.0,
+    "157": 1.0,
+    "158": 1.0,
+    "159": 1.0,
+    "160": 1.0,
+    "161": 1.0,
+    "162": 1.0,
+    "163": 1.0,
+    "164": 1.0,
+    "165": 1.0,
+    "166": 1.0,
+    "167": 1.0,
+    "168": 1.0,
+    "169": 1.0,
+    "170": 1.0,
+    "171": 1.0,
+    "172": 1.0,
+    "173": 1.0,
+    "174": 1.0,
+    "175": 1.0,
+    "176": 1.0,
+    "177": 1.0,
+    "178": 1.0,
+    "179": 1.0,
+    "180": 1.0,
+    "181": 1.0,
+    "182": 1.0,
+    "183": 1.0,
+    "184": 1.0,
+    "185": 1.0,
+    "186": 1.0,
+    "187": 1.0,
+    "188": 1.0,
+    "189": 1.0,
+    "190": 1.0,
+    "191": 1.0,
+    "192": 1.0,
+    "193": 1.0,
+    "194": 1.0,
+    "195": 1.0,
+    "196": 1.0,
+    "197": 1.0,
+    "198": 1.0,
+    "199": 1.0,
+    "200": 1.0,
+    "201": 1.0,
+    "202": 1.0,
+    "203": 1.0,
+    "204": 1.0,
+    "205": 1.0,
+    "206": 1.0,
+    "207": 1.0,
+    "208": 1.0,
+    "209": 1.0,
+    "210": 1.0,
+    "211": 1.0,
+    "212": 1.0,
+    "213": 1.0,
+    "214": 1.0,
+    "215": 1.0,
+    "216": 1.0,
+    "217": 1.0,
+    "218": 1.0,
+    "219": 1.0,
+    "220": 1.0,
+    "221": 1.0,
+    "222": 1.0,
+    "223": 1.0,
+    "224": 1.0,
+    "225": 1.0,
+    "226": 1.0,
+    "227": 1.0,
+    "228": 1.0,
+    "229": 1.0,
+    "230": 1.0,
+    "231": 1.0,
+    "232": 1.0,
+    "233": 1.0,
+    "234": 1.0,
+    "235": 1.0,
+    "236": 1.0,
+    "237": 1.0,
+    "238": 1.0,
+    "239": 1.0,
+    "240": 1.0,
+    "241": 1.0,
+    "242": 1.0,
+    "243": 1.0,
+    "244": 1.0,
+    "245": 1.0,
+    "246": 1.0,
+    "247": 1.0,
+    "248": 1.0,
+    "249": 1.0,
+    "250": 1.0,
+    "251": 1.0,
+    "252": 1.0,
+    "253": 1.0,
+    "254": 1.0,
+    "255": 1.0,
+    "256": 1.0,
+    "257": 1.0,
+    "258": 1.0,
+    "259": 1.0,
+    "260": 1.0,
+    "261": 1.0,
+    "262": 1.0,
+    "263": 1.0,
+    "264": 1.0,
+    "265": 1.0,
+    "266": 1.0,
+    "267": 1.0,
+    "268": 1.0,
+    "269": 1.0,
+    "270": 1.0,
+    "271": 1.0,
+    "272": 1.0,
+    "273": 1.0,
+    "274": 1.0,
+    "275": 1.0,
+    "276": 1.0,
+    "277": 1.0,
+    "278": 1.0,
+    "279": 1.0,
+    "280": 1.0,
+    "281": 1.0,
+    "282": 1.0,
+    "283": 1.0,
+    "284": 1.0,
+    "285": 1.0,
+    "286": 1.0,
+    "287": 1.0,
+    "288": 1.0,
+    "289": 1.0,
+    "290": 1.0,
+    "291": 1.0,
+    "292": 1.0,
+    "293": 1.0,
+    "294": 1.0,
+    "295": 1.0,
+    "296": 1.0,
+    "297": 1.0,
+    "298": 1.0,
+    "299": 1.0,
+    "300": 1.0,
+    "301": 1.0,
+    "302": 1.0,
+    "303": 1.0,
+    "304": 1.0,
+    "305": 1.0,
+    "306": 1.0,
+    "307": 1.0,
+    "308": 1.0,
+    "309": 1.0,
+    "310": 1.0,
+    "311": 1.0,
+    "312": 1.0,
+    "313": 1.0,
+    "314": 1.0,
+    "315": 1.0,
+    "316": 1.0,
+    "317": 1.0,
+    "318": 1.0,
+    "319": 1.0,
+    "320": 1.0,
+    "321": 1.0,
+    "322": 1.0,
+    "323": 1.0,
+    "324": 1.0,
+    "325": 1.0,
+    "326": 1.0,
+    "327": 1.0,
+    "328": 1.0,
+    "329": 1.0,
+    "330": 1.0,
+    "331": 1.0,
+    "332": 1.0,
+    "333": 1.0,
+    "334": 1.0,
+    "335": 1.0,
+    "336": 1.0,
+    "337": 1.0,
+    "338": 1.0,
+    "339": 1.0,
+    "340": 1.0,
+    "341": 1.0,
+    "342": 1.0,
+    "343": 1.0,
+    "344": 1.0,
+    "345": 1.0,
+    "346": 1.0,
+    "347": 1.0,
+    "348": 1.0,
+    "349": 1.0,
+    "350": 1.0,
+    "351": 1.0,
+    "352": 1.0,
+    "353": 1.0,
+    "354": 1.0,
+    "355": 1.0,
+    "356": 1.0,
+    "357": 1.0,
+    "358": 1.0,
+    "359": 1.0,
+    "360": 1.0,
+    "361": 1.0,
+    "362": 1.0,
+    "363": 1.0,
+    "364": 1.0,
+    "365": 1.0,
+    "366": 1.0,
+    "367": 1.0,
+    "368": 1.0,
+    "369": 1.0,
+    "370": 1.0,
+    "371": 1.0,
+    "372": 1.0,
+    "373": 1.0,
+    "374": 1.0,
+    "375": 1.0,
+    "376": 1.0,
+    "377": 1.0,
+    "378": 1.0,
+    "379": 1.0,
+    "380": 1.0,
+    "381": 1.0,
+    "382": 1.0,
+    "383": 1.0,
+    "384": 1.0,
+    "385": 1.0,
+    "386": 1.0,
+    "387": 1.0,
+    "388": 1.0,
+    "389": 1.0,
+    "390": 1.0,
+    "391": 1.0,
+    "392": 1.0,
+    "393": 1.0,
+    "394": 1.0,
+    "395": 1.0,
+    "396": 1.0,
+    "397": 1.0,
+    "398": 1.0,
+    "399": 1.0,
+    "400": 1.0,
+    "401": 1.0,
+    "402": 1.0,
+    "403": 1.0,
+    "404": 1.0,
+    "405": 1.0,
+    "406": 1.0,
+    "407": 1.0,
+    "408": 1.0,
+    "409": 1.0,
+    "410": 1.0,
+    "411": 1.0,
+    "412": 1.0,
+    "413": 1.0,
+    "414": 1.0,
+    "415": 1.0,
+    "416": 1.0,
+    "417": 1.0,
+    "418": 1.0,
+    "419": 1.0,
+    "420": 1.0,
+    "421": 1.0,
+    "422": 1.0,
+    "423": 1.0,
+    "424": 1.0,
+    "425": 1.0,
+    "426": 1.0,
+    "427": 1.0,
+    "428": 1.0,
+    "429": 1.0,
+    "430": 1.0,
+    "431": 1.0,
+    "432": 1.0,
+    "433": 1.0,
+    "434": 1.0,
+    "435": 1.0,
+    "436": 1.0,
+    "437": 1.0,
+    "438": 1.0,
+    "439": 1.0,
+    "440": 1.0,
+    "441": 1.0,
+    "442": 1.0,
+    "443": 1.0,
+    "444": 1.0,
+    "445": 1.0,
+    "446": 1.0,
+    "447": 1.0,
+    "448": 1.0,
+    "449": 1.0,
+    "450": 1.0,
+    "451": 1.0,
+    "452": 1.0,
+    "453": 1.0,
+    "454": 1.0,
+    "455": 1.0,
+    "456": 1.0,
+    "457": 1.0,
+    "458": 1.0,
+    "459": 1.0,
+    "460": 1.0,
+    "461": 1.0,
+    "462": 1.0,
+    "463": 1.0,
+    "464": 1.0,
+    "465": 1.0,
+    "466": 1.0,
+    "467": 1.0,
+    "468": 1.0,
+    "469": 1.0,
+    "470": 1.0,
+    "471": 1.0,
+    "472": 1.0,
+    "473": 1.0,
+    "474": 1.0,
+    "475": 1.0,
+    "476": 1.0,
+    "477": 1.0,
+    "478": 1.0,
+    "479": 1.0,
+    "480": 1.0,
+    "481": 1.0,
+    "482": 1.0,
+    "483": 1.0,
+    "484": 1.0,
+    "485": 1.0,
+    "486": 1.0,
+    "487": 1.0,
+    "488": 1.0,
+    "489": 1.0,
+    "490": 1.0,
+    "491": 1.0,
+    "492": 1.0,
+    "493": 1.0,
+    "494": 1.0,
+    "495": 1.0,
+    "496": 1.0,
+    "497": 1.0,
+    "498": 1.0,
+    "499": 1.0,
+    "500": 1.0,
+    "501": 1.0,
+    "502": 1.0,
+    "503": 1.0,
+    "504": 1.0,
+    "505": 1.0,
+    "506": 1.0,
+    "507": 1.0,
+    "508": 1.0,
+    "509": 1.0,
+    "510": 1.0,
+    "511": 1.0,
+    "512": 1.0,
+    "513": 1.0,
+    "514": 1.0,
+    "515": 1.0,
+    "516": 1.0,
+    "517": 1.0,
+    "518": 1.0,
+    "519": 1.0,
+    "520": 1.0,
+    "521": 1.0,
+    "522": 1.0,
+    "523": 1.0,
+    "524": 1.0,
+    "525": 1.0,
+    "526": 1.0,
+    "527": 1.0,
+    "528": 1.0,
+    "529": 1.0,
+    "530": 1.0,
+    "531": 1.0,
+    "532": 1.0,
+    "533": 1.0,
+    "534": 1.0,
+    "535": 1.0,
+    "536": 1.0,
+    "537": 1.0,
+    "538": 1.0,
+    "539": 1.0,
+    "540": 1.0,
+    "541": 1.0,
+    "542": 1.0,
+    "543": 1.0,
+    "544": 1.0,
+    "545": 1.0,
+    "546": 1.0,
+    "547": 1.0,
+    "548": 1.0,
+    "549": 1.0,
+    "550": 1.0,
+    "551": 1.0,
+    "552": 1.0,
+    "553": 1.0,
+    "554": 1.0,
+    "555": 1.0,
+    "556": 1.0,
+    "557": 1.0,
+    "558": 1.0,
+    "559": 1.0,
+    "560": 1.0,
+    "561": 1.0,
+    "562": 1.0,
+    "563": 1.0,
+    "564": 1.0,
+    "565": 1.0,
+    "566": 1.0,
+    "567": 1.0,
+    "568": 1.0,
+    "569": 1.0,
+    "570": 1.0,
+    "571": 1.0,
+    "572": 1.0,
+    "573": 1.0,
+    "574": 1.0,
+    "575": 1.0,
+    "576": 1.0,
+    "577": 1.0
+  },
+  "gods": [
+    {
+      "id": "dbt_project_models_data_serving",
+      "label": "data_serving",
+      "degree": 37
+    },
+    {
+      "id": "dbt_project_mart_materialized",
+      "label": "+materialized",
+      "degree": 35
+    },
+    {
+      "id": "dbt_project_int_materialized",
+      "label": "+materialized",
+      "degree": 32
+    },
+    {
+      "id": "dbt_project_stg_materialized",
+      "label": "+materialized",
+      "degree": 24
+    },
+    {
+      "id": "dbt_project_stag_materialized",
+      "label": "+materialized",
+      "degree": 9
+    },
+    {
+      "id": "dbt_project_rtr_target_column_types",
+      "label": "+column_types",
+      "degree": 6
+    },
+    {
+      "id": "git_sync_run",
+      "label": "run()",
+      "degree": 5
+    },
+    {
+      "id": "dbt_project_data_serving_report_convert_kangnam",
+      "label": "report_convert_kangnam",
+      "degree": 5
+    },
+    {
+      "id": "dbt_project_data_serving_report_hh_revenue",
+      "label": "report_hh_revenue",
+      "degree": 5
+    },
+    {
+      "id": "dbt_project_data_serving_report_hh_sale_online",
+      "label": "report_hh_sale_online",
+      "degree": 5
+    }
+  ],
+  "surprises": [],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `data_serving` connect `data_serving` to `+materialized`, `dbt_project.yml`, `+materialized`, `models`, `sources`, `func_report_operation_team_seeding`, `import_banggia_sci`, `import_dichvu_sci`, `report_erp_source_change`, `report_his_supply`, `report_hqcd_page`, `report_kn_sale_online`, `report_marketing_kn_dvda`, `report_phone_call_after_service`, `report_portal_usage`, `report_pr_consultant`, `report_pt_dbds_paris`, `report_pt_dbds_paris_chinhanh`, `report_tong_quan_ds_kn`, `report_tong_quan_ds_pr`, `report_vong_doi_kh_kn`, `stag_his_supply`, `common`, `stg_frmack_fb_insight_v1_backup.sql`, `stg_frmacpr_fb_insight_v1_backup.sql`?",
+      "why": "High betweenness centrality (0.019) - this node is a cross-community bridge."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `+materialized` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.044444444444444446 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `models` connect `dbt_project.yml` to `data_serving`?",
+      "why": "High betweenness centrality (0.009) - this node is a cross-community bridge."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `+column_types` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.13970588235294118 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `dbt_project.yml` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.125 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

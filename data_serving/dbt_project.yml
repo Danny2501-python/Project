@@ -1,0 +1,359 @@
+
+# Name your project! Project names should contain only lowercase characters
+# and underscores. A good package name should reflect your organization's
+# name or the intended use of these models
+name: 'data_serving'
+version: '1.0.0'
+
+# This setting configures which "profile" dbt uses for this project.
+profile: 'data_serving'
+
+# These configurations specify where dbt should look for different types of files.
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+# Project variables
+vars:
+  # Adjust start_date for backfill
+  start_date: '2025-08-01'
+  all_brand_etl: "(1,3,4,7)"
+  # Whitelist of brand codes (campaign name token 1) recognized as the 9+ token naming convention
+  all_brand_mkt_camp: "('kgs','kbs','kwl','kwn','kdt','kal','prd','hh','vde')"
+
+# Model configurations
+models:
+  data_serving:
+    common:
+      +materialized: ephemeral
+      # stg_common_tongquan_khachhang_sm_pr override materialized='view' trong
+      # file .sql (khong phai ephemeral nhu default cua common) nen can tag
+      # rieng de DAG 'tag:report_pr_daily_chinhanh' build no truoc khi
+      # report_pr_daily_chinhanh chay - truoc day khong co tag nen khong DAG
+      # nao tung build ra view nay, gay loi "relation does not exist".
+      stg_common_tongquan_khachhang_sm_pr:
+        +tags: ["report_pr_daily_chinhanh"]
+    func_report_marketing_ad_cost_kn:
+      +tags: ["report_kn"]
+      stg:
+        +materialized: ephemeral
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+    func_report_marketing_ad_cost_pr:
+      +tags: ["report_pr"]
+      stg:
+        +materialized: ephemeral
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+    report_deposit:
+      +tags: ["report_dps"]
+      stg:
+        +materialized: ephemeral
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+    report_marketing_kn_dvda:
+      +tags: ["report_kn_dvda"]
+      stg:
+        +materialized: ephemeral
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+    report_hqcd_page:
+      +tags: ["report_hqcd_page"]
+      stg:
+        +materialized: ephemeral
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+    report_portal_usage:
+      +tags: ["report_portal_usage"]
+      stg:
+        +materialized: ephemeral
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+    "report tester":
+      +enabled: false
+    report_erp_source_change:
+      +tags: ["report_erp_source_change"]
+      stg:
+        +materialized: ephemeral
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+    report_phone_call_after_service:
+      +tags: ["report_phone_call_after_service"]
+      stg:
+        +materialized: ephemeral
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+    report_tong_quan_ds_kn:
+      +tags: ["report_tong_quan_ds_kn"]
+      stg:
+        +materialized: ephemeral
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+    report_tong_quan_ds_pr:
+      +tags: ["report_tong_quan_ds_pr"]
+      stg:
+        +materialized: ephemeral
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+    report_marketing_kn_dvda_tq:
+      +tags: ["report_rmkdt"]
+      mart:
+        +materialized: table
+    func_report_operation_team_seeding:
+      +tags: ["report_frots"]
+      stg:
+        +materialized: ephemeral
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+    report_pt_dbds_paris:
+      +tags: ["report_ptdbdsp"]
+      stg:
+        +materialized: ephemeral
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+    report_pt_dbds_paris_chinhanh:
+      +tags: ["report_ptdbdspc"]
+      stg:
+        +materialized: ephemeral
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+    report_kn_sale_online:
+      +tags: ["report_kso"]
+      stg:
+        +materialized: ephemeral
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+    report_pr_consultant:
+      +tags: ["report_prs"]
+      stg:
+        +materialized: ephemeral
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+    master_data:
+      +tags: ["master_data"]
+    report_vong_doi_kh_kn:
+      +tags: ["report_vong_doi_kh_kn"]
+      stg:
+        +materialized: ephemeral
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+    func_bc_sales_paris:
+      +tags: ["func_bc_sales_paris"]
+      stg:
+        +materialized: ephemeral
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+    stag_his_supply:
+      +tags: ["stag_his_supply"]
+      stg:
+        +materialized: ephemeral
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+    report_kn_tele_transfer:
+      +tags: ["report_kn_tele_transfer"]
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+      stag:
+        +materialized: ephemeral
+    erp_staging:
+      +tags: ["erp_staging"]
+      products:
+        stg:
+          +materialized: ephemeral
+        int:
+          +materialized: ephemeral
+        mart:
+          +materialized: table
+      employees:
+        stg:
+          +materialized: ephemeral
+        int:
+          +materialized: ephemeral
+        mart:
+          +materialized: table
+      payment_transfer:
+        stg:
+          +materialized: view
+        int:
+          +materialized: table
+        mart:
+          +materialized: table
+    report_his_supply:
+      +tags: ["report_his_supply"]
+      stg:
+        +materialized: ephemeral
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+    report_thv_sale_online:
+      +tags: ["report_thv_sale_online"]
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+      stag:
+        +materialized: ephemeral
+    import_dichvu_sci:
+      +tags: ["import_dichvu_sci"]
+      stg:
+        +materialized: ephemeral
+      # int is table here (not ephemeral like other groups): ported from update_import_dichvu(),
+      # which used CREATE TEMP TABLE per step because later steps re-read the same intermediate
+      # result multiple times (see LOGIC.md) - ephemeral would recompile/recompute the whole
+      # parent CTE on every ref, duplicating the exact cost the original avoided with temp tables.
+      int:
+        +materialized: table
+      mart:
+        +materialized: table
+    import_banggia_sci:
+      +tags: ["import_banggia_sci"]
+      stg:
+        +materialized: ephemeral
+      int:
+        +materialized: table
+      mart:
+        +materialized: table
+    report_convert_kangnam:
+      +tags: ["report_convert_kangnam"]
+      int:
+        +materialized: ephemeral
+      stag:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+    report_thv_convert:
+      +tags: ["report_thv_convert"]
+      int:
+        +materialized: ephemeral
+      stag:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+    old_view_store:
+      +tags: ["old_view_store"]
+      mart:
+        +materialized: view
+    report_pr_trust_360_TG:
+      +tags: ["report_pr_trust_360_TG"]
+      int:
+        +materialized: ephemeral
+      stag:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+    report_hh_sale_online:
+      +tags: ["report_hh_sale_online"]
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+      stag:
+        +materialized: ephemeral
+    report_pr_daily_chinhanh:
+      +tags: ["report_pr_daily_chinhanh"]
+      mart:
+        +materialized: table
+      stag:
+        +materialized: ephemeral
+    report_thv_revenue:
+      +tags: ["report_thv_revenue"]
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+      stag:
+        +materialized: ephemeral
+    report_hh_revenue:
+      +tags: ["report_hh_revenue"]
+      int:
+        +materialized: ephemeral
+      mart:
+        +materialized: table
+      stag:
+        +materialized: ephemeral
+
+
+# report_table_definitions/report_column_definitions: business context for
+# dwh_chat_app's LLM (chat over report data), maintained by the data team as
+# these seed CSVs instead of a separate admin UI. +column_types forces
+# `description` to text (unbounded) instead of dbt inferring a varchar(n)
+# sized off today's longest row, which would silently truncate future edits.
+seeds:
+  data_serving:
+    report_table_definitions:
+      +column_types:
+        schema_name: varchar(63)
+        table_name: varchar(63)
+        description: text
+    report_column_definitions:
+      +column_types:
+        schema_name: varchar(63)
+        table_name: varchar(63)
+        column_name: varchar(63)
+        description: text
+    rtr_target:
+      # Target/chi tieu doanh thu THV theo thang - doi ke hoach tu sua file
+      # seeds/rtr_target.csv (Excel/CSV) roi chay `dbt seed --select rtr_target`,
+      # khong can sua SQL nua (thay cho VALUES hard-code cu trong
+      # models/report_thv_revenue/int/rtr_target.sql, da xoa).
+      # Doi target: THEM DONG MOI (active=true), dong thoi sua dong active=true
+      # cu (cung ngay_dau_thang+chi_tieu) thanh active=false - KHONG xoa dong
+      # cu, de giu lich su. rtr_target_latest (int) chi lay cac dong
+      # active=true cho bao cao dung. ngay_cap_nhat chi de tham khao/audit khi
+      # xem lai lich su, khong dung de suy ra ban hien hanh nua.
+      # (Luu y: comment trong dbt_project.yml khong duoc go dau tieng Viet -
+      # dbt doc file nay bang encoding he thong (cp1252 tren Windows) o 1 buoc
+      # noi bo, ky tu co dau se gay UnicodeDecodeError. Cac file .sql khac
+      # khong bi anh huong, van go dau binh thuong duoc.)
+      +column_types:
+        ngay_dau_thang: date
+        chi_tieu: varchar(32)
+        target: bigint
+        ngay_cap_nhat: date
+        active: boolean

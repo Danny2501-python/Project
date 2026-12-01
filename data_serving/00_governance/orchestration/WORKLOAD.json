@@ -1,0 +1,32 @@
+{
+  "revision": 1,
+  "weights": {
+    "active_tasks": 30,
+    "context": 25,
+    "complexity": 20,
+    "dependencies_and_blockers": 15,
+    "retry_and_rework": 10
+  },
+  "thresholds": {
+    "NORMAL": 0,
+    "BUSY": 50,
+    "HIGH_LOAD": 70,
+    "OVERLOADED": 85
+  },
+  "active_specialists": [],
+  "last_validation": {
+    "task": "ORCH-SMOKE-01",
+    "assessor": "A03",
+    "provenance": "ESTIMATED",
+    "inputs": {
+      "active_tasks": 40,
+      "context": 20,
+      "complexity": 30,
+      "dependencies_and_blockers": 0,
+      "retry_and_rework": 10
+    },
+    "score": 24,
+    "category": "NORMAL",
+    "operational_health": "UNKNOWN"
+  }
+}

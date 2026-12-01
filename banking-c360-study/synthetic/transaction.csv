@@ -1,0 +1,4 @@
+transaction_id,deposit_id,posting_date,currency,amount
+DEMO-T01,DEMO-D01,2025-01-15,USD,100.00
+DEMO-T02,DEMO-D01,2025-01-15,USD,-15.00
+DEMO-T03,DEMO-D02,2025-01-15,EUR,30.00

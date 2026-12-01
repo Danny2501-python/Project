@@ -1,0 +1,37 @@
+﻿source,path,line,reason,excerpt
+lake,DDL/archive/customer360/c360_overdue_loan.sql,7,MISSING_TYPE,overdue_day
+lake,DDL/archive/customer360/c360_retail_product_flg.sql,1,UNCLOSED_SCHEMA,archive.customer360.c360_retail_product_flg
+lake,DDL/bronze/dcrs/t_mt_ptp_status.sql,19,FIELD_SYNTAX,
+lake,DDL/bronze/dtop/prj_sprint.sql,22,FIELD_SYNTAX,
+lake,DDL/bronze/ogl/xxvtb_gl_balance_log.sql,10,FIELD_SYNTAX,
+lake,DDL/cloud/c360/c360_lon_dtls_fact_masked.sql,19,FIELD_SYNTAX,
+lake,DDL/gold/c360/fact_customer_relate_enriched.sql,16,MISSING_TYPE,"""rel_aa"""
+lake,DDL/gold/c360/fact_customer_relate_enriched.sql,17,MISSING_TYPE,"""rel_bal_ln"""
+lake,DDL/gold/c360/fact_customer_relate_enriched.sql,18,MISSING_TYPE,"""rel_delin_debt_cls"""
+lake,DDL/gold/c360/fact_retail_business_household_account.sql,13,EMPTY_COMMENT,"""dly_dda_bal"" decimal(18,2) COMMENT"
+lake,DDL/gold/c360/fact_retail_business_household_account.sql,14,EMPTY_COMMENT,"""dda_bal_avg_mtd"" decimal(18,2) COMMENT"
+lake,DDL/gold/c360/fact_retail_business_household_account.sql,15,EMPTY_COMMENT,"""dda_bal_avg_ytd"" decimal(18,2) COMMENT"
+lake,DDL/gold/c360/fact_retail_business_household_account.sql,16,EMPTY_COMMENT,"""mtd_inflow_amt"" decimal(18,2) COMMENT"
+lake,DDL/gold/c360/fact_retail_business_household_account.sql,17,EMPTY_COMMENT,"""mtd_outflow_amt"" decimal(18,2) COMMENT"
+lake,DDL/gold/c360/fact_retail_business_household_account.sql,26,EMPTY_COMMENT,"""alias_shop_flg"" integer COMMENT"
+lake,DDL/gold/c360/fact_retail_business_household_account.sql,27,EMPTY_COMMENT,"""acct_1006_flg"" integer COMMENT"
+lake,DDL/gold/c360/fact_retail_business_household_account.sql,28,EMPTY_COMMENT,"""acct_1018_flg"" integer COMMENT"
+lake,DDL/gold/c360/fact_retail_business_household_account.sql,29,EMPTY_COMMENT,"""acct_1055_flg"" integer COMMENT"
+lake,DDL/gold/c360/fact_retail_business_household_account.sql,30,EMPTY_COMMENT,"""acct_1066_flg"" integer COMMENT"
+lake,DDL/gold/c360/fact_retail_business_household_account.sql,31,EMPTY_COMMENT,"""acct_1088_flg"" integer COMMENT"
+lake,DDL/gold/c360/fact_retail_business_household_account.sql,32,EMPTY_COMMENT,"""acct_1011_flg"" integer COMMENT"
+lake,DDL/gold/c360/fact_retail_business_household_account.sql,33,EMPTY_COMMENT,"""sale_app_link_flg"" integer COMMENT"
+lake,DDL/gold/c360/fact_retail_business_household_account.sql,34,EMPTY_COMMENT,"""loudspeaker_flg"" integer COMMENT"
+lake,DDL/gold/c360/fact_retail_business_household_account.sql,35,EMPTY_COMMENT,"""ott_voice_flg"" integer COMMENT"
+lake,DDL/gold/c360/fact_retail_business_household_account.sql,36,EMPTY_COMMENT,"""ishop_flg"" integer COMMENT"
+lake,DDL/gold/c360/fact_retail_business_household_account.sql,37,EMPTY_COMMENT,"""pos_flg"" integer COMMENT"
+lake,DDL/gold/c360/fact_retail_business_household_account.sql,38,EMPTY_COMMENT,"""vnpay_flg"" integer COMMENT"
+lake,DDL/gold/c360/fact_retail_business_household_account.sql,39,EMPTY_COMMENT,"""bus_ln_acct_flg"" integer COMMENT"
+lake,DDL/gold/c360/fact_retail_business_household_account.sql,40,EMPTY_COMMENT,"""dda_high_trx_flg"" integer COMMENT"
+lake,DDL/privacy/gold_pii/fact_customer_profile_pii.sql,18,MALFORMED_COMMENT,"""occp_desc"" varchar 'Mô tả nghề nghiệp'"
+lake,DDL/silver/base/base_bctc_vstar.sql,1,NO_DECLARATION,
+lake,DDL/silver/base/dim_card_collateral.sql,33,FIELD_SYNTAX,
+lake,DDL/silver/base/dim_efast_enterprise.sql,21,FIELD_SYNTAX,
+lake,DDL/silver/base/fact_derived_mpa_vb_instruments.sql,1,UNCLOSED_SCHEMA,silver.base.fact_derived_mpa_vb_instruments
+lake,DDL/silver/base/fact_retail_transaction_purpose.sql,44,FIELD_SYNTAX,
+lake,DDL/silver/base/link_crm_organization_customer_rm.sql,19,FIELD_SYNTAX,

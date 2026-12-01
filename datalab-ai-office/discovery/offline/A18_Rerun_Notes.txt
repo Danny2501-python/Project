@@ -1,0 +1,11 @@
+A18 rerun completed against current source root /Users/vuongducthang/Downloads/Datalake/src_20261130.
+Scope is exactly 97 assigned IDs, one row per ID.
+Verified 306 previous evidence intervals against actual Spark files or EDW ZIP member text.
+Updated 83 rows with direct EDW amount/history projection pointers or concrete predicate, type and JOIN caveats.
+Corrected CV_0038–CV_0040 wording to identify MTD_RLSE_AMT_IN_LC itself and its YEST_MTD + daily TC × FX expression at flow2 line 1075.
+CV_0039/CV_0040 now explicitly preserve missing outer ELSE and its NULL result outside VND/USD.
+Added source-cardinality caveat for FX currency JOIN and prior snapshot account/currency/source JOIN.
+Added explicit DECIMAL(22,2) EDW LC average projection versus DECIMAL(19,4) Silver LC average projection.
+Kept DS4/DS5 and surrogate-key crosswalks open. Report macro definitions, report grain and FX policy remain deferred by owner.
+No KPI was promoted to fully equivalent.
+Changed IDs: CV_0001, CV_0002, CV_0003, CV_0004, CV_0005, CV_0006, CV_0007, CV_0008, CV_0009, CV_0010, CV_0011, CV_0012, CV_0013, CV_0014, CV_0015, CV_0016, CV_0017, CV_0018, CV_0019, CV_0020, CV_0021, CV_0022, CV_0023, CV_0024, CV_0025, CV_0026, CV_0027, CV_0028, CV_0029, CV_0030, CV_0031, CV_0032, CV_0033, CV_0034, CV_0035, CV_0036, CV_0037, CV_0038, CV_0039, CV_0040, CV_0386, CV_0387, CV_0388, CV_0389, CV_0390, CV_0391, CV_0392, CV_0393, CV_0394, CV_0395, CV_0396, CV_0397, CV_0398, CV_0399, CV_0400, CV_0401, CV_0402, CV_0403, CV_0404, CV_0405, CV_0406, CV_0407, CV_0408, CV_0409, CV_0410, CV_0411, CV_0412, CV_0413, CV_0414, CV_0416, CV_0417, CV_0418, CV_0419, CV_0420, CV_0421, CV_0422, CV_0423, CV_0424, CV_0425, CV_0426, CV_0427, CV_0428, CV_0429

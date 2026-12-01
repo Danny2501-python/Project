@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_models_report_phone_call_after_service_stg_stg_rpcas_phone_call_history_sql", "label": "stg_rpcas_phone_call_history.sql", "file_type": "code", "source_file": "models/report_phone_call_after_service/stg/stg_rpcas_phone_call_history.sql", "source_location": null}], "edges": []}

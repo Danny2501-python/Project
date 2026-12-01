@@ -1,0 +1,12 @@
+A19 rerun completed for 60/60 assigned IDs.
+Source root /Users/vuongducthang/Downloads/Datalake/src_20261130
+Đã rà projection EDW theo từng trường, thay pointer danh sách dòng và excerpt bằng dòng alias cụ thể.
+Đã bỏ đoạn kiểu repayment dùng chung cho cả 60 ID vì không áp dụng cho nhiều họ chỉ tiêu.
+CV_0462 dùng projection DECIMAL(15,9), thay thông tin DECIMAL(22,2) trước đó.
+CV_0430–0435 ghi đủ nhánh đầu kỳ, NULL và ELSE 0 của lũy kế giải ngân.
+CV_0438–0441 thêm nguồn pe02ad/pe01ad và cách tính DATEDIFF, giữ mở TC/LC.
+CV_0442–0449 tách ứng viên accrued với uncollected; CV_0450–0461 giữ đích monetary interest chưa xác định.
+CV_0463–0464 ghi rủi ro mẫu số tổng bằng 0 sau NULLIF từng dòng.
+CV_0465–0470 sửa tên LTD LC từ paid thành pd, phân biệt KPI TC và LC.
+CV_0484–0487 tách ứng viên last payment và current payment.
+Tất cả 60 dòng được cập nhật và giữ trạng thái mở. Không có xác nhận runtime hoặc hoàn tất mapping mới.

@@ -1,0 +1,9 @@
+path,line,job_code,gap,detail
+jobs/src/bronze/file_import/daily/external_ingestion.yaml,11,bronze__file_import__external_import_export_raw,MISSING_SOURCE_LOCATOR,path
+jobs/src/bronze/file_import/daily/external_ingestion.yaml,28,bronze__file_import__khdn_ttc_dongthau,MISSING_SOURCE_LOCATOR,path
+jobs/src/bronze/file_import/daily/external_ingestion.yaml,45,bronze__file_import__khdn_ketqua_dongthau,MISSING_SOURCE_LOCATOR,path
+jobs/src/bronze/file_import/daily/external_ingestion.yaml,62,bronze__file_import__bulk_cic_request_m5s01,MISSING_SOURCE_LOCATOR,path
+jobs/src/bronze/file_import/daily/external_ingestion.yaml,79,bronze__file_import__bulk_cic_response_m5s01,MISSING_SOURCE_LOCATOR,path
+jobs/src/bronze/file_import/daily/external_ingestion.yaml,96,bronze__file_import__cic_info,MISSING_SOURCE_LOCATOR,path
+jobs/src/bronze/file_import/daily/external_ingestion.yaml,110,bronze__file_import__m9s01_cic_data,MISSING_SOURCE_LOCATOR,path
+jobs/src/bronze/payment_hub/bronze__payment_hub__para_sw_purpose_dtl.yaml,1,,EMPTY_OR_COMMENT_ONLY,

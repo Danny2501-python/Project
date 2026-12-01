@@ -1,0 +1,97 @@
+{
+  "revision": 1,
+  "task_template": {
+    "id": null,
+    "objective": null,
+    "priority": null,
+    "responsible_agent": null,
+    "eligible_backup_agents": [],
+    "dependencies": [],
+    "allowed_read_paths": [],
+    "allowed_write_paths": [],
+    "expected_deliverable": null,
+    "acceptance_criteria": [],
+    "estimated_complexity": null,
+    "context_budget": {
+      "scope": null,
+      "estimated_tokens": null
+    },
+    "approval_requirements": [],
+    "status": "QUEUED",
+    "retry_count": 0
+  },
+  "statuses": [
+    "QUEUED",
+    "READY",
+    "RUNNING",
+    "BLOCKED",
+    "OVERLOADED",
+    "HANDOFF",
+    "REVIEW",
+    "WAITING_APPROVAL",
+    "PASSED",
+    "FAILED",
+    "NOT_TESTED",
+    "COMPLETED",
+    "CANCELLED"
+  ],
+  "tasks": [
+    {
+      "id": "ORCH-SMOKE-01",
+      "objective": "Score synthetic workload",
+      "priority": "normal",
+      "responsible_agent": "A03",
+      "eligible_backup_agents": [
+        "A01",
+        "A04"
+      ],
+      "dependencies": [],
+      "allowed_read_paths": [],
+      "allowed_write_paths": [],
+      "expected_deliverable": "Synthetic read-only assessment delivered to A00",
+      "acceptance_criteria": [
+        "Compute weighted category",
+        "Return structured handoff"
+      ],
+      "estimated_complexity": "low",
+      "context_budget": {
+        "scope": "Inline synthetic fixture and compact handoff only",
+        "estimated_tokens": null
+      },
+      "approval_requirements": [],
+      "status": "COMPLETED",
+      "retry_count": 0,
+      "test_status": "PASSED",
+      "evidence": "12_audit_logs/orchestration/ORCH-SMOKE.md"
+    },
+    {
+      "id": "ORCH-SMOKE-02",
+      "objective": "Independently review the synthetic result",
+      "priority": "normal",
+      "responsible_agent": "A24",
+      "eligible_backup_agents": [
+        "A23"
+      ],
+      "dependencies": [
+        "ORCH-SMOKE-01"
+      ],
+      "allowed_read_paths": [],
+      "allowed_write_paths": [],
+      "expected_deliverable": "Synthetic read-only assessment delivered to A00",
+      "acceptance_criteria": [
+        "Recompute the result",
+        "Check overload threshold and unknown inputs"
+      ],
+      "estimated_complexity": "low",
+      "context_budget": {
+        "scope": "Inline synthetic fixture and compact handoff only",
+        "estimated_tokens": null
+      },
+      "approval_requirements": [],
+      "status": "COMPLETED",
+      "retry_count": 0,
+      "test_status": "PASSED",
+      "evidence": "12_audit_logs/orchestration/ORCH-SMOKE.md"
+    }
+  ]
+}

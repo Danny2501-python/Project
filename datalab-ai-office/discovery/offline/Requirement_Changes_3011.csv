@@ -1,0 +1,15 @@
+﻿indicator_id,source_3011_row,legacy_expression_csv,legacy_expression_3011
+CV_0119,20792,"case
+
+when edw_dtm.CUS_SGMNT_DIM.CUS_SGMNT_CD in ( '06','07','08') then 'KHDN L?N'
+
+when edw_dtm.CUS_SGMNT_DIM.CUS_SGMNT_CD in ( '01','02','03','05', '89','99') then 'KHDN VVN'
+
+when edw_dtm.CUS_SGMNT_DIM.CUS_SGMNT_CD in ( '04','09') then 'KHDN FDI' end","case
+
+when edw_dtm.CUS_SGMNT_DIM.CUS_SGMNT_CD in ( '06','07','08') then 'KHDN LỚN'
+
+when edw_dtm.CUS_SGMNT_DIM.CUS_SGMNT_CD in ( '01','02','03','05', '89','99') then 'KHDN VVN'
+
+when edw_dtm.CUS_SGMNT_DIM.CUS_SGMNT_CD in ( '04','09') then 'KHDN FDI' end"
+CV_0231,20904,case when  edw_dtm.LON_DTLS_FACT.RTE_TYP_IND = 'V' then 'Th? N?i' when edw_dtm.LON_DTLS_FACT.RTE_TYP_IND ='F' Then 'C? ??nh' end,case when  edw_dtm.LON_DTLS_FACT.RTE_TYP_IND = 'V' then 'Thả Nổi' when edw_dtm.LON_DTLS_FACT.RTE_TYP_IND ='F' Then 'Cố định' end

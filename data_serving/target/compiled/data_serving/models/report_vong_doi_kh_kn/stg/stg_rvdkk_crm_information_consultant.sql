@@ -1,0 +1,1 @@
+select * from "new_product"."public"."crm_information_consultant" where "role" = 'recept' and brand_etl = 1

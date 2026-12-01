@@ -1,0 +1,26 @@
+{
+  "revision": 2,
+  "unit_policy": {
+    "tokens": "actual only with instrumentation",
+    "estimated_tokens": "separate from actual tokens",
+    "bytes": "separate measurement"
+  },
+  "runs": [
+    {
+      "task": "ORCH-SMOKE-01",
+      "actual_tokens": null,
+      "estimated_tokens": null,
+      "bytes": null,
+      "duration_seconds": null,
+      "provenance": "UNKNOWN"
+    },
+    {
+      "task": "ORCH-SMOKE-02",
+      "actual_tokens": null,
+      "estimated_tokens": null,
+      "bytes": null,
+      "duration_seconds": null,
+      "provenance": "UNKNOWN"
+    }
+  ]
+}

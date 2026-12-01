@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_models_master_data_dim_campaign_sql", "label": "dim_campaign.sql", "file_type": "code", "source_file": "models/master_data/dim_campaign.sql", "source_location": null}], "edges": []}

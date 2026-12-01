@@ -1,0 +1,1 @@
+select * from "new_product"."public"."sh_surgery_specialty_service_rel"

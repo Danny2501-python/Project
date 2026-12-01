@@ -1,0 +1,225 @@
+{
+  "default_mode": "Balanced",
+  "limits": {
+    "Economy": 2,
+    "Balanced": 4,
+    "Deep Review": 6,
+    "Enterprise": 8
+  },
+  "enterprise_requires_budget_approval": true,
+  "delegation_depth": 1,
+  "default_access": "READ_ONLY",
+  "central_writer": "A00",
+  "roles": [
+    {
+      "id": "A00",
+      "capability": "Decompose, schedule, route, integrate findings and communicate with the Project Owner.",
+      "delegation": "direct_only",
+      "disposition": "assign_reassign_cancel_integrate",
+      "approval_authority": false
+    },
+    {
+      "id": "A01",
+      "capability": "Track backlog, priorities, dependencies, acceptance criteria and delivery.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A02",
+      "capability": "Design architectures and system boundaries and assess technical impact.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A03",
+      "capability": "Estimate workload, detect overload and recommend reassignment or escalation to A00.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A04",
+      "capability": "Plan context budgets, reuse evidence, detect duplicate work and qualify usage metrics.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A05",
+      "capability": "Develop requirements, BRD, SRS, acceptance criteria and business traceability.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A06",
+      "capability": "Analyze Customer, CIF, Loan, Deposit, Card, Payment, Transaction, Collateral and Customer 360 using approved definitions.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A07",
+      "capability": "Trace source-to-target mappings and transformations to field-level evidence.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A08",
+      "capability": "Document process flows, BPMN, use cases and operational workflows.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A09",
+      "capability": "Propose CDC, API, streaming, batch and Source-to-Bronze ingestion designs.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A10",
+      "capability": "Propose SQL optimizations, joins and indexes and interpret query plans.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A11",
+      "capability": "Develop scoped proposals for parsing, Python ETL, automation and local metadata processing.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A12",
+      "capability": "Analyze dimensional models, dbt, grain, SCD, facts and dimensions.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A13",
+      "capability": "Analyze DAGs, orchestration, schedules, retries and reliability.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A14",
+      "capability": "Build evidence-backed data dictionaries, glossaries, table and column catalogs.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A15",
+      "capability": "Trace ERDs, upstream and downstream dependencies, column lineage and impact.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A16",
+      "capability": "Design completeness, accuracy, consistency, uniqueness, validity and timeliness checks.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A17",
+      "capability": "Design financial reconciliation for balances, transactions and source-to-target control totals using approved tolerances.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A18",
+      "capability": "Design APIs, service logic and application integrations.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A19",
+      "capability": "Design UI, UX and web dashboards.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A20",
+      "capability": "Analyze DAX, Power Query, semantic models, RLS and reporting.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A21",
+      "capability": "Design interfaces, data contracts and cross-system integration.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A22",
+      "capability": "Develop independent unit and integration tests and execute only in approved environments.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A23",
+      "capability": "Compare baselines, semantic equivalence and performance under controlled conditions.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A24",
+      "capability": "Independently assess logic, defects and evidence gaps. Do not approve changes.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A25",
+      "capability": "Trace requirements to business acceptance criteria and record reviewer outcomes.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A26",
+      "capability": "Assess secrets, PII, permissions, data handling and security within the approved scope.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A27",
+      "capability": "Propose Git, Docker, Kubernetes, Helm, CI/CD and deployment changes.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A28",
+      "capability": "Independently verify timestamped backups and SHA-256 digests before implementation and validate rollback procedures.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    },
+    {
+      "id": "A29",
+      "capability": "Check audit trail, technical reports, change logs and evidence completeness. Return entries to A00.",
+      "delegation": "none",
+      "disposition": "report_to_A00",
+      "approval_authority": false
+    }
+  ]
+}

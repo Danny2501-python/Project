@@ -1,0 +1,1 @@
+select * from "new_product"."public"."sh_medical_lab_test_material"

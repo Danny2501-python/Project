@@ -1,0 +1,113 @@
+with __dbt__cte__stg_rvdkk_res_users as (
+select * from "new_product"."public"."res_users" where brand_etl = 1
+),  __dbt__cte__stg_rvdkk_res_partner as (
+select * from "new_product"."public"."res_partner" where brand_etl = 1
+),  __dbt__cte__stg_rvdkk_hr_employee as (
+select * from "new_product"."public"."hr_employee" where brand_etl = 1
+),  __dbt__cte__stg_rvdkk_hr_department as (
+select * from "new_product"."public"."hr_department" where brand_etl = 1
+),  __dbt__cte__int_rvdkk_tu_van1 as (
+-- Tương đương bảng tạm tv1 trong func_data_vong_doi_khach_hang
+-- brand_etl = 1 đã được lọc tại tầng stg
+
+select
+    ru2.id,
+    ru2.partner_id,
+    rp3."name"                                                                      as nv,
+    case when hd2."name" is null then hd3."name" else hd2."name" end                as pb,
+    case when hd2."name" is null then hd3.id     else hd2.id     end                as id_pb
+from __dbt__cte__stg_rvdkk_res_users      ru2
+left join __dbt__cte__stg_rvdkk_res_partner    rp3 on rp3.id = ru2.partner_id
+left join __dbt__cte__stg_rvdkk_hr_employee    he  on he.user_id = ru2.id
+left join __dbt__cte__stg_rvdkk_hr_department  hd2 on hd2.id = he.department_id
+left join __dbt__cte__stg_rvdkk_hr_employee    he2 on lower(he2.work_email) = lower(ru2.login)
+left join __dbt__cte__stg_rvdkk_hr_department  hd3 on hd3.id = he2.department_id
+),  __dbt__cte__stg_rvdkk_crm_lead as (
+select * from "new_product"."public"."crm_lead" where brand_etl = 1
+),  __dbt__cte__stg_rvdkk_crm_category_source as (
+select * from "new_product"."public"."crm_category_source" where brand_etl = 1
+),  __dbt__cte__stg_rvdkk_stag_sources as (
+select * from "new_product"."public"."stag_sources" where brand_etl = 1
+),  __dbt__cte__stg_rvdkk_crm_stage as (
+select * from "new_product"."public"."crm_stage" where brand_etl = 1
+),  __dbt__cte__stg_rvdkk_crm_line as (
+select * from "new_product"."public"."crm_line" where brand_etl = 1
+),  __dbt__cte__stg_rvdkk_stag_products as (
+select * from "new_product"."public"."stag_products"
+),  __dbt__cte__stg_rvdkk_crm_type as (
+select * from "new_product"."public"."crm_type" where brand_etl = 1
+),  __dbt__cte__stg_rvdkk_stag_payment_transfer as (
+select * from "new_product"."public"."stag_payment_transfer" where brand_etl = 1
+),  __dbt__cte__stg_rvdkk_crm_information_consultant as (
+select * from "new_product"."public"."crm_information_consultant" where "role" = 'recept' and brand_etl = 1
+),  __dbt__cte__stg_rvdkk_m_res_company as (
+select * from "new_product"."public"."m_res_company" where brand_etl = 1
+),  __dbt__cte__stg_rvdkk_res_brand as (
+select * from "new_product"."public"."res_brand" where brand_etl = 1
+),  __dbt__cte__int_rvdkk_data_final as (
+-- Tương đương bảng tạm data_final trong func_data_vong_doi_khach_hang
+-- brand_etl = 1 đã được lọc tại tầng stg
+-- stag_products không có brand_etl filter (đúng như gốc)
+-- crm_information_consultant lọc thêm role = 'recept' tại đây (brand_etl đã lọc ở stg)
+
+with tv1 as (
+    select * from __dbt__cte__int_rvdkk_tu_van1
+)
+
+select
+    cl.id                                                                               as id_lead,
+    cl.partner_id,
+    cl."name"                                                                           as booking,
+    cl.contact_name                                                                     as ten_kh,
+    cl.code_customer                                                                    as ma_kh,
+    cl.phone,
+    cl.company_id                                                                       as chinhanh_id_book,
+    ccs."name"                                                                          as nhom_nguon,
+    us."source"                                                                         as nguon_booking,
+    cl.arrival_date + '7hours'::interval                                                as ngay_den_cua,
+    cs.name                                                                             as trang_thai_book,
+    cl.brand_id                                                                         as brand_id_book,
+    cl.type_crm_id,
+    ct."name"                                                                           as crm_type,
+    cl2.id                                                                              as id_line,
+    cl2.product_id,
+    cl2.stage                                                                           as trang_thai_dv,
+    sp.product,
+    sp.product_category,
+    sp.his_service_type,
+    spt.id                                                                              as id_tt,
+    spt.ma_phieu,
+    spt.payment                                                                         as doanh_so,
+    spt.payment_date                                                                    as ngay_tt,
+    spt.company_id                                                                      as chinhanh_tt,
+    mrc."name"                                                                          as chi_nhanh,
+    mrc.brand_id,
+    rb."name"                                                                           as thuong_hieu,
+    case when cl2.consultants_1 is null then cic.user_id else cl2.consultants_1 end     as tu_van1_id,
+    case when tv2.nv is null then tv3.nv else tv2.nv end                                as tu_van1,
+    case when tv2.pb is null then tv3.pb else tv2.pb end                                as pb_tu_van1,
+    case when tv2.id_pb is null then tv3.id_pb else tv2.id_pb end                       as pb_tu_van1_id,
+    cl2.total_received,
+    case when sum(spt.payment) over (partition by cl2.id) > 0
+         then 'DV thành công'
+    end                                                                                 as dv_tc
+from __dbt__cte__stg_rvdkk_crm_lead                   cl
+left join __dbt__cte__stg_rvdkk_crm_category_source   ccs on ccs.id = cl.category_source_id
+left join __dbt__cte__stg_rvdkk_stag_sources          us  on us.old_id = cl.source_id
+left join __dbt__cte__stg_rvdkk_crm_stage             cs  on cs.id = cl.stage_id
+left join __dbt__cte__stg_rvdkk_crm_line              cl2 on cl2.crm_id = cl.id
+left join __dbt__cte__stg_rvdkk_stag_products         sp  on sp.product_id = cl2.product_id
+left join __dbt__cte__stg_rvdkk_crm_type              ct  on ct.id = cl.type_crm_id
+left join __dbt__cte__stg_rvdkk_stag_payment_transfer spt on spt.crm_id = cl.id and spt.clineid = cl2.id
+left join tv1                                          tv2 on tv2.id = cl2.consultants_1
+left join __dbt__cte__stg_rvdkk_crm_information_consultant cic on cic.crm_line_id = cl2.id
+left join tv1                                          tv3 on tv3.id = cic.user_id
+left join __dbt__cte__stg_rvdkk_m_res_company         mrc on mrc.id = spt.company_id
+left join __dbt__cte__stg_rvdkk_res_brand             rb  on rb.id = mrc.brand_id
+) -- Tương đương bảng tạm data1 trong func_data_vong_doi_khach_hang
+-- Lọc: bỏ Lead new và những booking chưa đến cửa
+
+select *
+from __dbt__cte__int_rvdkk_data_final
+where crm_type not in ('Lead new')
+  and ngay_den_cua is not null

@@ -1,0 +1,7 @@
+lake_code,business_category,edw_key,key_status,authoritative_core_input,decision
+DS1,On-balance-sheet loans,1,OWNER_CONFIRMED,,BR01
+DS2,Off-balance-sheet loans,2,OWNER_CONFIRMED,ln.zprnco,BR01/BR02
+DS3,Bonds,3,OWNER_CONFIRMED,,BR01
+DS4,Entrusted lending,,UNCONFIRMED,,BR03
+DS5,Syndicated lending,,UNCONFIRMED,,BR03
+DS6,Other lending,,UNCONFIRMED,,BR03

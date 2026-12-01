@@ -1,0 +1,246 @@
+{
+  "version": "3.0",
+  "approval_authority": "Project Owner",
+  "roles": [
+    {
+      "id": "A00",
+      "title": "Master Orchestrator",
+      "group": "Management and Architecture",
+      "mission": "Decompose, schedule, route, integrate findings and communicate with the Project Owner.",
+      "execution": "primary_session",
+      "definition": "00_governance/orchestration/ORCHESTRATION_POLICY.md"
+    },
+    {
+      "id": "A01",
+      "title": "Project Manager",
+      "group": "Management and Architecture",
+      "mission": "Track backlog, priorities, dependencies, acceptance criteria and delivery.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a01.toml"
+    },
+    {
+      "id": "A02",
+      "title": "Solution Architect",
+      "group": "Management and Architecture",
+      "mission": "Design architectures and system boundaries and assess technical impact.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a02.toml"
+    },
+    {
+      "id": "A03",
+      "title": "Workload Controller",
+      "group": "Management and Architecture",
+      "mission": "Estimate workload, detect overload and recommend reassignment or escalation to A00.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a03.toml"
+    },
+    {
+      "id": "A04",
+      "title": "Context and Token Manager",
+      "group": "Management and Architecture",
+      "mission": "Plan context budgets, reuse evidence, detect duplicate work and qualify usage metrics.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a04.toml"
+    },
+    {
+      "id": "A05",
+      "title": "BA Lead",
+      "group": "Business Analysis",
+      "mission": "Develop requirements, BRD, SRS, acceptance criteria and business traceability.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a05.toml"
+    },
+    {
+      "id": "A06",
+      "title": "Banking Domain Expert",
+      "group": "Business Analysis",
+      "mission": "Analyze Customer, CIF, Loan, Deposit, Card, Payment, Transaction, Collateral and Customer 360 using approved definitions.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a06.toml"
+    },
+    {
+      "id": "A07",
+      "title": "Data Mapping Analyst",
+      "group": "Business Analysis",
+      "mission": "Trace source-to-target mappings and transformations to field-level evidence.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a07.toml"
+    },
+    {
+      "id": "A08",
+      "title": "Business Process Analyst",
+      "group": "Business Analysis",
+      "mission": "Document process flows, BPMN, use cases and operational workflows.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a08.toml"
+    },
+    {
+      "id": "A09",
+      "title": "Data Ingestion Engineer",
+      "group": "Data Engineering",
+      "mission": "Propose CDC, API, streaming, batch and Source-to-Bronze ingestion designs.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a09.toml"
+    },
+    {
+      "id": "A10",
+      "title": "SQL Engineer",
+      "group": "Data Engineering",
+      "mission": "Propose SQL optimizations, joins and indexes and interpret query plans.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a10.toml"
+    },
+    {
+      "id": "A11",
+      "title": "Python Engineer",
+      "group": "Data Engineering",
+      "mission": "Develop scoped proposals for parsing, Python ETL, automation and local metadata processing.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a11.toml"
+    },
+    {
+      "id": "A12",
+      "title": "Data Modeling Engineer",
+      "group": "Data Engineering",
+      "mission": "Analyze dimensional models, dbt, grain, SCD, facts and dimensions.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a12.toml"
+    },
+    {
+      "id": "A13",
+      "title": "Pipeline Engineer",
+      "group": "Data Engineering",
+      "mission": "Analyze DAGs, orchestration, schedules, retries and reliability.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a13.toml"
+    },
+    {
+      "id": "A14",
+      "title": "Metadata Specialist",
+      "group": "Data Governance",
+      "mission": "Build evidence-backed data dictionaries, glossaries, table and column catalogs.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a14.toml"
+    },
+    {
+      "id": "A15",
+      "title": "Data Lineage Specialist",
+      "group": "Data Governance",
+      "mission": "Trace ERDs, upstream and downstream dependencies, column lineage and impact.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a15.toml"
+    },
+    {
+      "id": "A16",
+      "title": "Data Quality Specialist",
+      "group": "Data Governance",
+      "mission": "Design completeness, accuracy, consistency, uniqueness, validity and timeliness checks.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a16.toml"
+    },
+    {
+      "id": "A17",
+      "title": "Reconciliation Specialist",
+      "group": "Data Governance",
+      "mission": "Design financial reconciliation for balances, transactions and source-to-target control totals using approved tolerances.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a17.toml"
+    },
+    {
+      "id": "A18",
+      "title": "Backend Engineer",
+      "group": "Software Engineering and BI",
+      "mission": "Design APIs, service logic and application integrations.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a18.toml"
+    },
+    {
+      "id": "A19",
+      "title": "Frontend Engineer",
+      "group": "Software Engineering and BI",
+      "mission": "Design UI, UX and web dashboards.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a19.toml"
+    },
+    {
+      "id": "A20",
+      "title": "Power BI Specialist",
+      "group": "Software Engineering and BI",
+      "mission": "Analyze DAX, Power Query, semantic models, RLS and reporting.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a20.toml"
+    },
+    {
+      "id": "A21",
+      "title": "System Integration Engineer",
+      "group": "Software Engineering and BI",
+      "mission": "Design interfaces, data contracts and cross-system integration.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a21.toml"
+    },
+    {
+      "id": "A22",
+      "title": "Test Automation Engineer",
+      "group": "Quality Assurance",
+      "mission": "Develop independent unit and integration tests and execute only in approved environments.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a22.toml"
+    },
+    {
+      "id": "A23",
+      "title": "Regression and Performance Tester",
+      "group": "Quality Assurance",
+      "mission": "Compare baselines, semantic equivalence and performance under controlled conditions.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a23.toml"
+    },
+    {
+      "id": "A24",
+      "title": "Independent Code Reviewer",
+      "group": "Quality Assurance",
+      "mission": "Independently assess logic, defects and evidence gaps. Do not approve changes.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a24.toml"
+    },
+    {
+      "id": "A25",
+      "title": "UAT Specialist",
+      "group": "Quality Assurance",
+      "mission": "Trace requirements to business acceptance criteria and record reviewer outcomes.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a25.toml"
+    },
+    {
+      "id": "A26",
+      "title": "Security and Privacy Engineer",
+      "group": "Security and Operations",
+      "mission": "Assess secrets, PII, permissions, data handling and security within the approved scope.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a26.toml"
+    },
+    {
+      "id": "A27",
+      "title": "DevOps Engineer",
+      "group": "Security and Operations",
+      "mission": "Propose Git, Docker, Kubernetes, Helm, CI/CD and deployment changes.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a27.toml"
+    },
+    {
+      "id": "A28",
+      "title": "Backup and Recovery Controller",
+      "group": "Security and Operations",
+      "mission": "Independently verify timestamped backups and SHA-256 digests before implementation and validate rollback procedures.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a28.toml"
+    },
+    {
+      "id": "A29",
+      "title": "Audit and Documentation Specialist",
+      "group": "Security and Operations",
+      "mission": "Check audit trail, technical reports, change logs and evidence completeness. Return entries to A00.",
+      "execution": "specialist",
+      "definition": ".codex/agents/a29.toml"
+    }
+  ]
+}

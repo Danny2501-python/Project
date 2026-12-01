@@ -1,0 +1,4 @@
+Current source root /Users/vuongducthang/Downloads/Datalake/src_20261130
+Historical evidence root /Users/vuongducthang/Downloads/src_20261130
+Relative DDL and jobs paths resolve under current root.
+Supplementary_Scope_572.csv is transcribed from supplied Review v2 workbook, sheet 11_Pham_vi_572. The 48 additions require source-level review and scope confirmation.

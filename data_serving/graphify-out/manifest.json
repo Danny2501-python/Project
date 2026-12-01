@@ -1,0 +1,3500 @@
+{
+  ".gitea/workflows/deploy.yaml": {
+    "mtime": 1789973324.20143,
+    "seen": 1796015760.4352908,
+    "ast_hash": "c564cfb66448a1e77b54889aba5672ee",
+    "semantic_hash": "c564cfb66448a1e77b54889aba5672ee"
+  },
+  "dbt_project.yml": {
+    "mtime": 1790060541.5292318,
+    "seen": 1796015760.43537,
+    "ast_hash": "956ce752daf7d0b41fbaecdf9376d0fb",
+    "semantic_hash": "956ce752daf7d0b41fbaecdf9376d0fb"
+  },
+  "git_sync.py": {
+    "mtime": 1789973324.2034006,
+    "seen": 1796015760.435411,
+    "ast_hash": "dd0b972b595017cd750e094158eb22e6",
+    "semantic_hash": "dd0b972b595017cd750e094158eb22e6"
+  },
+  "models/common/sources_common.yml": {
+    "mtime": 1789973324.2048438,
+    "seen": 1796015760.435447,
+    "ast_hash": "b94d44dc7f7d8b0c1085fe7c33547a9e",
+    "semantic_hash": "b94d44dc7f7d8b0c1085fe7c33547a9e"
+  },
+  "models/erp_staging/employees/stg/sources.yml": {
+    "mtime": 1789973324.2076132,
+    "seen": 1796015760.4354932,
+    "ast_hash": "bd32be21ccde3fbc21f0de58d5331ae9",
+    "semantic_hash": "bd32be21ccde3fbc21f0de58d5331ae9"
+  },
+  "models/erp_staging/payment_transfer/stg/sources.yml": {
+    "mtime": 1789973324.2110865,
+    "seen": 1796015760.4355478,
+    "ast_hash": "6be4156a0bb76fa4f3a43784c0635780",
+    "semantic_hash": "6be4156a0bb76fa4f3a43784c0635780"
+  },
+  "models/erp_staging/products/stg/sources.yml": {
+    "mtime": 1789973324.2142262,
+    "seen": 1796015760.435601,
+    "ast_hash": "a471426ef2daa0b3de4d7397e708d730",
+    "semantic_hash": "a471426ef2daa0b3de4d7397e708d730"
+  },
+  "models/func_bc_sales_paris/mart/schema.yml": {
+    "mtime": 1789973324.2158716,
+    "seen": 1796015760.435654,
+    "ast_hash": "432e42459d98e8b884d0e57e3e10d49d",
+    "semantic_hash": "432e42459d98e8b884d0e57e3e10d49d"
+  },
+  "models/func_bc_sales_paris/stg/sources.yml": {
+    "mtime": 1789973324.2160392,
+    "seen": 1796015760.435702,
+    "ast_hash": "5e51d185030a42d84d2340ff243bf8db",
+    "semantic_hash": "5e51d185030a42d84d2340ff243bf8db"
+  },
+  "models/func_report_marketing_ad_cost_kn/mart/schema.yml": {
+    "mtime": 1789973324.2179701,
+    "seen": 1796015760.435749,
+    "ast_hash": "8600a8e417e6d50fd594f8919722af56",
+    "semantic_hash": "8600a8e417e6d50fd594f8919722af56"
+  },
+  "models/func_report_marketing_ad_cost_kn/stg/sources.yml": {
+    "mtime": 1789973324.2181518,
+    "seen": 1796015760.435797,
+    "ast_hash": "b5e410ad0c8549e2fff9e7b11bbcb396",
+    "semantic_hash": "b5e410ad0c8549e2fff9e7b11bbcb396"
+  },
+  "models/func_report_marketing_ad_cost_pr/mart/schema.yml": {
+    "mtime": 1789973324.220723,
+    "seen": 1796015760.4358442,
+    "ast_hash": "90a0c53d7c85000175aca7f4d37fe0f3",
+    "semantic_hash": "90a0c53d7c85000175aca7f4d37fe0f3"
+  },
+  "models/func_report_marketing_ad_cost_pr/stg/sources.yml": {
+    "mtime": 1789973324.220907,
+    "seen": 1796015760.435891,
+    "ast_hash": "756588fc416e21006d32fe7ee453b6f3",
+    "semantic_hash": "756588fc416e21006d32fe7ee453b6f3"
+  },
+  "models/func_report_operation_team_seeding/stg/sources.yml": {
+    "mtime": 1789973324.2240198,
+    "seen": 1796015760.4359381,
+    "ast_hash": "be70d3ffc3f7cb367eb50f8b647aed6b",
+    "semantic_hash": "be70d3ffc3f7cb367eb50f8b647aed6b"
+  },
+  "models/import_banggia_sci/stg/sources.yml": {
+    "mtime": 1790060541.5329435,
+    "seen": 1796015760.4359848,
+    "ast_hash": "2ab75373ced6b7ebfe588b23c6526bbd",
+    "semantic_hash": "2ab75373ced6b7ebfe588b23c6526bbd"
+  },
+  "models/import_dichvu_sci/stg/sources.yml": {
+    "mtime": 1790060541.5364912,
+    "seen": 1796015760.436032,
+    "ast_hash": "6791d567560eddaee436e8caa3bf0f77",
+    "semantic_hash": "6791d567560eddaee436e8caa3bf0f77"
+  },
+  "models/import_nhomdichvu_sci/stg/sources.yml": {
+    "mtime": 1790060541.5407758,
+    "seen": 1796015760.436079,
+    "ast_hash": "003d44756d9b7931c4aa82daecef7344",
+    "semantic_hash": "003d44756d9b7931c4aa82daecef7344"
+  },
+  "models/master_data/schema.yml": {
+    "mtime": 1789973324.225706,
+    "seen": 1796015760.436126,
+    "ast_hash": "cd0e9d2ab4bf28726aaab98574f70e3c",
+    "semantic_hash": "cd0e9d2ab4bf28726aaab98574f70e3c"
+  },
+  "models/master_data/sources.yml": {
+    "mtime": 1789973324.2257988,
+    "seen": 1796015760.436167,
+    "ast_hash": "8badd886d96d012ffc2a545581e1502b",
+    "semantic_hash": "8badd886d96d012ffc2a545581e1502b"
+  },
+  "models/old_view_store/stg/sources.yml": {
+    "mtime": 1789973324.2293787,
+    "seen": 1796015760.436208,
+    "ast_hash": "33555cda6f1746ee956347b87d666833",
+    "semantic_hash": "33555cda6f1746ee956347b87d666833"
+  },
+  "models/report_bc_chi_phi_vtth/mart/schema.yml": {
+    "mtime": 1789973324.2305057,
+    "seen": 1796015760.436256,
+    "ast_hash": "b2d78e7fa04be69bba5ce62c9d7cf6f2",
+    "semantic_hash": "b2d78e7fa04be69bba5ce62c9d7cf6f2"
+  },
+  "models/report_bc_chi_phi_vtth/stg/sources.yml": {
+    "mtime": 1789973324.2308025,
+    "seen": 1796015760.4363031,
+    "ast_hash": "82aa181e04c932176f22ca1e549e17cf",
+    "semantic_hash": "82aa181e04c932176f22ca1e549e17cf"
+  },
+  "models/report_convert_kangnam/int/source.yml": {
+    "mtime": 1789973324.2337904,
+    "seen": 1796015760.436348,
+    "ast_hash": "c5de892d180d1b71772808dae0f84e53",
+    "semantic_hash": "c5de892d180d1b71772808dae0f84e53"
+  },
+  "models/report_deposit/meta/source.yml": {
+    "mtime": 1789973324.236471,
+    "seen": 1796015760.436395,
+    "ast_hash": "faec20cb036bcc4d406761faffb36595",
+    "semantic_hash": "faec20cb036bcc4d406761faffb36595"
+  },
+  "models/report_erp_source_change/stg/sources.yml": {
+    "mtime": 1789973324.2383184,
+    "seen": 1796015760.4364412,
+    "ast_hash": "5cee406f39683aa725797b25dcec19c2",
+    "semantic_hash": "5cee406f39683aa725797b25dcec19c2"
+  },
+  "models/report_hh_revenue/int/source.yml": {
+    "mtime": 1789973324.2397408,
+    "seen": 1796015760.436488,
+    "ast_hash": "8f47fd27ed2229ae866323a5d19b9744",
+    "semantic_hash": "8f47fd27ed2229ae866323a5d19b9744"
+  },
+  "models/report_hh_sale_online/int/source.yml": {
+    "mtime": 1789973324.241091,
+    "seen": 1796015760.4365351,
+    "ast_hash": "56028de87461f190c3db4180717e6028",
+    "semantic_hash": "56028de87461f190c3db4180717e6028"
+  },
+  "models/report_hqcd_page/stg/sources.yml": {
+    "mtime": 1789973324.2425938,
+    "seen": 1796015760.4365811,
+    "ast_hash": "cc34c48bb82877cb122430d6d5c7b00e",
+    "semantic_hash": "cc34c48bb82877cb122430d6d5c7b00e"
+  },
+  "models/report_kn_tele_transfer/int/source.yml": {
+    "mtime": 1789973324.2474296,
+    "seen": 1796015760.436627,
+    "ast_hash": "d9841ce5226a8e79b24dc0f5919d18fa",
+    "semantic_hash": "d9841ce5226a8e79b24dc0f5919d18fa"
+  },
+  "models/report_marketing_kn_dvda/stg/sources.yml": {
+    "mtime": 1789973324.2489924,
+    "seen": 1796015760.436673,
+    "ast_hash": "2364b578c3a135ee792117c60ca15642",
+    "semantic_hash": "2364b578c3a135ee792117c60ca15642"
+  },
+  "models/report_marketing_kn_dvda_tq/sources.yml": {
+    "mtime": 1789973324.250579,
+    "seen": 1796015760.4367192,
+    "ast_hash": "a5248bbb0a667f0dc0f87132080a847e",
+    "semantic_hash": "a5248bbb0a667f0dc0f87132080a847e"
+  },
+  "models/report_phone_call_after_service/mart/schema.yml": {
+    "mtime": 1789973324.2511475,
+    "seen": 1796015760.4367611,
+    "ast_hash": "2c0ff4357a0c7cda9de3b1687aa6df5a",
+    "semantic_hash": "2c0ff4357a0c7cda9de3b1687aa6df5a"
+  },
+  "models/report_phone_call_after_service/stg/sources.yml": {
+    "mtime": 1789973324.2513227,
+    "seen": 1796015760.4368079,
+    "ast_hash": "db73227d2fccfb76c883d4ef9cd7db5c",
+    "semantic_hash": "db73227d2fccfb76c883d4ef9cd7db5c"
+  },
+  "models/report_portal_usage/stg/sources.yml": {
+    "mtime": 1789973324.2529404,
+    "seen": 1796015760.436855,
+    "ast_hash": "f25acf80410f9fb435e83b08095b68d2",
+    "semantic_hash": "f25acf80410f9fb435e83b08095b68d2"
+  },
+  "models/report_pr_daily_chinhanh/stag/sources.yml": {
+    "mtime": 1789973324.256713,
+    "seen": 1796015760.436901,
+    "ast_hash": "42694178961564ca0fab49132e656aff",
+    "semantic_hash": "42694178961564ca0fab49132e656aff"
+  },
+  "models/report_pr_trust_360_TG/stg/source.yml": {
+    "mtime": 1789973324.258782,
+    "seen": 1796015760.4369469,
+    "ast_hash": "52e94fa818dc8e391479c5811db9b7f0",
+    "semantic_hash": "52e94fa818dc8e391479c5811db9b7f0"
+  },
+  "models/report_pt_dbds_paris/stg/sources.yml": {
+    "mtime": 1789973324.2598724,
+    "seen": 1796015760.436994,
+    "ast_hash": "b86e484fd0fb2fdf248fe5b8c9c09cc1",
+    "semantic_hash": "b86e484fd0fb2fdf248fe5b8c9c09cc1"
+  },
+  "models/report_pt_dbds_paris_chinhanh/stg/sources.yml": {
+    "mtime": 1789973324.2610557,
+    "seen": 1796015760.43704,
+    "ast_hash": "fb489d09b5d174488a2dc08e3538fe99",
+    "semantic_hash": "fb489d09b5d174488a2dc08e3538fe99"
+  },
+  "models/report_thv_convert/int/source.yml": {
+    "mtime": 1789973324.2624624,
+    "seen": 1796015760.437087,
+    "ast_hash": "2d156f8bbe1c39b805a7196eb39a530a",
+    "semantic_hash": "2d156f8bbe1c39b805a7196eb39a530a"
+  },
+  "models/report_thv_revenue/int/source.yml": {
+    "mtime": 1789973324.2644973,
+    "seen": 1796015760.437133,
+    "ast_hash": "e4f45de08618030588715b9f96de0c17",
+    "semantic_hash": "e4f45de08618030588715b9f96de0c17"
+  },
+  "models/report_thv_sale_online/int/source.yml": {
+    "mtime": 1789973324.265676,
+    "seen": 1796015760.4371781,
+    "ast_hash": "62aa529bac4f1f53c78fbeb0b0cb327b",
+    "semantic_hash": "62aa529bac4f1f53c78fbeb0b0cb327b"
+  },
+  "models/report_tong_quan_ds_kn/stg/sources.yml": {
+    "mtime": 1789973324.2681048,
+    "seen": 1796015760.437227,
+    "ast_hash": "0bd0d2214bbc0bfa343ac40e97843d8d",
+    "semantic_hash": "0bd0d2214bbc0bfa343ac40e97843d8d"
+  },
+  "models/report_tong_quan_ds_pr/stg/sources.yml": {
+    "mtime": 1789973324.2708426,
+    "seen": 1796015760.4372742,
+    "ast_hash": "3d9e855030861c597c7aba06899f4c33",
+    "semantic_hash": "3d9e855030861c597c7aba06899f4c33"
+  },
+  "models/report_vong_doi_kh_kn/stg/sources.yml": {
+    "mtime": 1789973324.276284,
+    "seen": 1796015760.43732,
+    "ast_hash": "39e5410a16dcf0a4e76e77e5face29c9",
+    "semantic_hash": "39e5410a16dcf0a4e76e77e5face29c9"
+  },
+  "models/stag_his_supply/stg/sources.yml": {
+    "mtime": 1789973324.2794104,
+    "seen": 1796015760.437365,
+    "ast_hash": "6cac3deebc44dcd2539f33f245305759",
+    "semantic_hash": "6cac3deebc44dcd2539f33f245305759"
+  },
+  "AGENTS.md": {
+    "mtime": 1796015871.4334016,
+    "seen": 1796015939.240213,
+    "ast_hash": "333c401f066fb8af92e7b21d31f9dc3b",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1789973324.201716,
+    "seen": 1796015939.240215,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1789973324.2018573,
+    "seen": 1796015939.240216,
+    "ast_hash": "8b6dce3607f6dfc91e07dc8711e641c1",
+    "semantic_hash": ""
+  },
+  "models/common/LOGIC.md": {
+    "mtime": 1789973324.203988,
+    "seen": 1796015939.240217,
+    "ast_hash": "77d6bf729fdd6ac77d85d2f33a65e93c",
+    "semantic_hash": ""
+  },
+  "models/common/README.md": {
+    "mtime": 1789973324.2042158,
+    "seen": 1796015939.2402189,
+    "ast_hash": "c29f1bdf71779e5d70f69bf5fe7f4d9f",
+    "semantic_hash": ""
+  },
+  "models/common/func_stag_crm_line_ecosystem.md": {
+    "mtime": 1789973324.204516,
+    "seen": 1796015939.2402198,
+    "ast_hash": "c6c8bbe7393b55d64dee7b6c5b6f6e87",
+    "semantic_hash": ""
+  },
+  "models/common/knowledge.md": {
+    "mtime": 1789973324.204745,
+    "seen": 1796015939.240221,
+    "ast_hash": "772275fe337b56e3f54773f9cb0db6ea",
+    "semantic_hash": ""
+  },
+  "models/erp_staging/employees/LOGIC.md": {
+    "mtime": 1789973324.2064793,
+    "seen": 1796015939.240222,
+    "ast_hash": "bab4101ca83f87255ad91de4005940f5",
+    "semantic_hash": ""
+  },
+  "models/erp_staging/employees/knowledge.md": {
+    "mtime": 1789973324.207075,
+    "seen": 1796015939.240223,
+    "ast_hash": "abfc2a4787bc6ab010a9bbef13bbd6ea",
+    "semantic_hash": ""
+  },
+  "models/erp_staging/payment_transfer/LOGIC.md": {
+    "mtime": 1789973324.208812,
+    "seen": 1796015939.240224,
+    "ast_hash": "b6841863961e41f959146b02cd792b21",
+    "semantic_hash": ""
+  },
+  "models/erp_staging/payment_transfer/knowledge.md": {
+    "mtime": 1789973324.2106628,
+    "seen": 1796015939.240225,
+    "ast_hash": "318975c8c14bfca44b1237bc0af6a8f1",
+    "semantic_hash": ""
+  },
+  "models/erp_staging/products/LOGIC.md": {
+    "mtime": 1789973324.2128918,
+    "seen": 1796015939.240227,
+    "ast_hash": "02709d53204689b7edd5f142dbe7cde8",
+    "semantic_hash": ""
+  },
+  "models/erp_staging/products/knowledge.md": {
+    "mtime": 1789973324.213581,
+    "seen": 1796015939.2402282,
+    "ast_hash": "ffc454b3c45e942179056d07db5e5afb",
+    "semantic_hash": ""
+  },
+  "models/func_bc_sales_paris/LOGIC.md": {
+    "mtime": 1789973324.2152374,
+    "seen": 1796015939.2402291,
+    "ast_hash": "ff26e40666e3b450870688a6ffee12e8",
+    "semantic_hash": ""
+  },
+  "models/func_report_marketing_ad_cost_kn/README.md": {
+    "mtime": 1789973324.2168095,
+    "seen": 1796015939.2402298,
+    "ast_hash": "6f6657d948698607a83af23a88236dd9",
+    "semantic_hash": ""
+  },
+  "models/func_report_marketing_ad_cost_kn/knowledge.md": {
+    "mtime": 1789973324.2175465,
+    "seen": 1796015939.2402298,
+    "ast_hash": "41fc9b59255e4e3087735b36b4e6a9cc",
+    "semantic_hash": ""
+  },
+  "models/func_report_marketing_ad_cost_pr/LOGIC.md": {
+    "mtime": 1789973324.2199717,
+    "seen": 1796015939.2402308,
+    "ast_hash": "c212b0594472fb35f6d72b5fe6a372c1",
+    "semantic_hash": ""
+  },
+  "models/import_banggia_sci/KNOWLEDGE.md": {
+    "mtime": 1790060541.529812,
+    "seen": 1796015939.240233,
+    "ast_hash": "6cf100e4634694ba1d40e45416c125c8",
+    "semantic_hash": ""
+  },
+  "models/import_banggia_sci/LOGIC.md": {
+    "mtime": 1790060541.530005,
+    "seen": 1796015939.240234,
+    "ast_hash": "468816a84eb22492fdadb378bed01474",
+    "semantic_hash": ""
+  },
+  "models/import_dichvu_sci/KNOWLEDGE.md": {
+    "mtime": 1790060541.534056,
+    "seen": 1796015939.240235,
+    "ast_hash": "b72926ffb8f25796b83f8f5acebccd2e",
+    "semantic_hash": ""
+  },
+  "models/import_dichvu_sci/LOGIC.md": {
+    "mtime": 1790060541.5342028,
+    "seen": 1796015939.240236,
+    "ast_hash": "c30c9d0de87ff27aeb8fdb332bff7833",
+    "semantic_hash": ""
+  },
+  "models/import_nhomdichvu_sci/LOGIC.md": {
+    "mtime": 1790060541.5393393,
+    "seen": 1796015939.240237,
+    "ast_hash": "f0c0b758967f93189dd60d42c43aa98e",
+    "semantic_hash": ""
+  },
+  "models/import_nhomdichvu_sci/Readme.md": {
+    "mtime": 1790060541.5396721,
+    "seen": 1796015939.2402382,
+    "ast_hash": "bfdca94d0c9ea2f8eb685a228ab97b16",
+    "semantic_hash": ""
+  },
+  "models/report_bc_chi_phi_vtth/LOGIC.md": {
+    "mtime": 1789973324.2295864,
+    "seen": 1796015939.2402391,
+    "ast_hash": "aa872437acb1036de8f5ea3addaf0354",
+    "semantic_hash": ""
+  },
+  "models/report_bc_chi_phi_vtth/PENDING_STAKEHOLDER_CASES.md": {
+    "mtime": 1789973324.2297926,
+    "seen": 1796015939.24024,
+    "ast_hash": "f72eef25f2a35b5c97dc953f329b9f51",
+    "semantic_hash": ""
+  },
+  "models/report_bc_chi_phi_vtth/requirement.md": {
+    "mtime": 1789973324.2306437,
+    "seen": 1796015939.2402408,
+    "ast_hash": "d87981208a649ba0b6cc4adc84c6bd65",
+    "semantic_hash": ""
+  },
+  "models/report_hqcd_page/history.md": {
+    "mtime": 1789973324.2416673,
+    "seen": 1796015939.240242,
+    "ast_hash": "00465092298031c8b0b3ee201e734266",
+    "semantic_hash": ""
+  },
+  "models/report_kn_tele_transfer/README.md": {
+    "mtime": 1789973324.246245,
+    "seen": 1796015939.240243,
+    "ast_hash": "ad77e1700338702a04b3537a34f93474",
+    "semantic_hash": ""
+  },
+  "models/report_thv_sale_online/README.md": {
+    "mtime": 1789973324.2655087,
+    "seen": 1796015939.240244,
+    "ast_hash": "ff5314f32ec2babea932f60450e1f3a1",
+    "semantic_hash": ""
+  },
+  "models/report_vong_doi_kh_kn/README.md": {
+    "mtime": 1789973324.2741396,
+    "seen": 1796015939.240245,
+    "ast_hash": "f0a97d17bbba7d78b432894a67ee5b83",
+    "semantic_hash": ""
+  },
+  "models/stag_his_supply/README.md": {
+    "mtime": 1789973324.2781496,
+    "seen": 1796015939.240246,
+    "ast_hash": "7f9ce7307ad45bdbfee6141fcdfe6d7f",
+    "semantic_hash": ""
+  },
+  "analyses/func_report_marketing_ad_cost_kn/stg_frmack_fb_insight_v1_backup.sql": {
+    "mtime": 1789973324.2022634,
+    "seen": 1796019529.439441,
+    "ast_hash": "f9e06d465ac8a5114305c480ae180663",
+    "semantic_hash": "f9e06d465ac8a5114305c480ae180663"
+  },
+  "analyses/func_report_marketing_ad_cost_pr/stg_frmacpr_fb_insight_v1_backup.sql": {
+    "mtime": 1789973324.202549,
+    "seen": 1796019529.439446,
+    "ast_hash": "aad41f40f1f9f34b0de7e5bad4e674b6",
+    "semantic_hash": "aad41f40f1f9f34b0de7e5bad4e674b6"
+  },
+  "analyses/report_marketing_kn_dvda/stg_rmkd_fb_insight_v1_backup.sql": {
+    "mtime": 1789973324.2027345,
+    "seen": 1796019529.439448,
+    "ast_hash": "3ae93ae1ef0423b047569e723b5ffc45",
+    "semantic_hash": "3ae93ae1ef0423b047569e723b5ffc45"
+  },
+  "analyses/report_pt_dbds_paris/int_ptdbdsp_facebook_ads_v1_backup.sql": {
+    "mtime": 1789973324.202912,
+    "seen": 1796019529.43945,
+    "ast_hash": "c54ec0ce9c7c6557c132fcc45537c274",
+    "semantic_hash": "c54ec0ce9c7c6557c132fcc45537c274"
+  },
+  "analyses/report_pt_dbds_paris_chinhanh/int_ptdbdspc_facebook_ads_v1_backup.sql": {
+    "mtime": 1789973324.2030737,
+    "seen": 1796019529.439452,
+    "ast_hash": "ef1b6f3a9aaeb5f08e13cf77ed92cee1",
+    "semantic_hash": "ef1b6f3a9aaeb5f08e13cf77ed92cee1"
+  },
+  "models/common/stg_booking_id_co_tien_tc.sql": {
+    "mtime": 1789973324.2049465,
+    "seen": 1796019529.4399,
+    "ast_hash": "613c6b667291e3a4e72eb40271d2598e",
+    "semantic_hash": "613c6b667291e3a4e72eb40271d2598e"
+  },
+  "models/common/stg_booking_nhom_dich_vu_chinh.sql": {
+    "mtime": 1789973324.2050636,
+    "seen": 1796019529.439903,
+    "ast_hash": "a70258c5eca4a850fc662dd3901d0dc5",
+    "semantic_hash": "a70258c5eca4a850fc662dd3901d0dc5"
+  },
+  "models/common/stg_booking_nhom_dich_vu_chinh_paris.sql": {
+    "mtime": 1789973324.2051804,
+    "seen": 1796019529.439905,
+    "ast_hash": "9ce1044c43f54857040d45041d4f2273",
+    "semantic_hash": "9ce1044c43f54857040d45041d4f2273"
+  },
+  "models/common/stg_common_tongquan_khachhang.sql": {
+    "mtime": 1789973324.2053657,
+    "seen": 1796019529.4399061,
+    "ast_hash": "f453f784d2297575521994adb95bc690",
+    "semantic_hash": "f453f784d2297575521994adb95bc690"
+  },
+  "models/common/stg_common_tongquan_khachhang_sm_pr.sql": {
+    "mtime": 1789973324.2055528,
+    "seen": 1796019529.439908,
+    "ast_hash": "487145120e6080b45b995700e3095817",
+    "semantic_hash": "487145120e6080b45b995700e3095817"
+  },
+  "models/common/stg_crm_line_ecosystem.sql": {
+    "mtime": 1789973324.2057822,
+    "seen": 1796019529.4399118,
+    "ast_hash": "fabe685f952b6cc9351315bd276a1c7b",
+    "semantic_hash": "fabe685f952b6cc9351315bd276a1c7b"
+  },
+  "models/common/stg_dv_khach_hang_quan_tam.sql": {
+    "mtime": 1789973324.2060297,
+    "seen": 1796019529.439914,
+    "ast_hash": "92945f567b294c2fdea60a36be2e25a5",
+    "semantic_hash": "92945f567b294c2fdea60a36be2e25a5"
+  },
+  "models/common/stg_dv_khach_hang_quan_tam_paris.sql": {
+    "mtime": 1789973324.2061627,
+    "seen": 1796019529.4399161,
+    "ast_hash": "9873873f7917172f052f8d0fa99c6d8c",
+    "semantic_hash": "9873873f7917172f052f8d0fa99c6d8c"
+  },
+  "models/erp_staging/employees/int/int_stem_base.sql": {
+    "mtime": 1789973324.2066672,
+    "seen": 1796019529.439917,
+    "ast_hash": "3ca02c9b98d7a4f95b3849e5dda6bec0",
+    "semantic_hash": "3ca02c9b98d7a4f95b3849e5dda6bec0"
+  },
+  "models/erp_staging/employees/int/int_stem_processed.sql": {
+    "mtime": 1789973324.2068596,
+    "seen": 1796019529.439919,
+    "ast_hash": "017b7439c884e020a0ac210e8bc1ee11",
+    "semantic_hash": "017b7439c884e020a0ac210e8bc1ee11"
+  },
+  "models/erp_staging/employees/mart/stag_employees.sql": {
+    "mtime": 1789973324.2072654,
+    "seen": 1796019529.439921,
+    "ast_hash": "0cfb4ed2cc85c2b589f6fadd796b0dcf",
+    "semantic_hash": "0cfb4ed2cc85c2b589f6fadd796b0dcf"
+  },
+  "models/erp_staging/employees/mart/view_stag_employees_user.sql": {
+    "mtime": 1789973324.2074463,
+    "seen": 1796019529.4399219,
+    "ast_hash": "693751084957edb3d85144622d55c23e",
+    "semantic_hash": "693751084957edb3d85144622d55c23e"
+  },
+  "models/erp_staging/employees/stg/stg_stem_hr_department.sql": {
+    "mtime": 1789973324.2077239,
+    "seen": 1796019529.4401238,
+    "ast_hash": "adb86c23fd15c6dcbc360511434eb85b",
+    "semantic_hash": "adb86c23fd15c6dcbc360511434eb85b"
+  },
+  "models/erp_staging/employees/stg/stg_stem_hr_department_sector.sql": {
+    "mtime": 1789973324.2078583,
+    "seen": 1796019529.440126,
+    "ast_hash": "0219a150b79523e9942686e25dcec227",
+    "semantic_hash": "0219a150b79523e9942686e25dcec227"
+  },
+  "models/erp_staging/employees/stg/stg_stem_hr_employee.sql": {
+    "mtime": 1789973324.2079642,
+    "seen": 1796019529.440127,
+    "ast_hash": "ba3dbe147e2479cb454d6e424527219c",
+    "semantic_hash": "ba3dbe147e2479cb454d6e424527219c"
+  },
+  "models/erp_staging/employees/stg/stg_stem_hr_group_job.sql": {
+    "mtime": 1789973324.208061,
+    "seen": 1796019529.440129,
+    "ast_hash": "0bb63250bb68393c444607ba4e35dfce",
+    "semantic_hash": "0bb63250bb68393c444607ba4e35dfce"
+  },
+  "models/erp_staging/employees/stg/stg_stem_hr_job.sql": {
+    "mtime": 1789973324.208157,
+    "seen": 1796019529.4401312,
+    "ast_hash": "feafedb708ae70d7c8cffb8852294d93",
+    "semantic_hash": "feafedb708ae70d7c8cffb8852294d93"
+  },
+  "models/erp_staging/employees/stg/stg_stem_hr_team.sql": {
+    "mtime": 1789973324.2082615,
+    "seen": 1796019529.4401321,
+    "ast_hash": "b729456d8fa4ba5be653b3e33cb7cfd7",
+    "semantic_hash": "b729456d8fa4ba5be653b3e33cb7cfd7"
+  },
+  "models/erp_staging/employees/stg/stg_stem_m_res_company.sql": {
+    "mtime": 1789973324.208356,
+    "seen": 1796019529.4401338,
+    "ast_hash": "c9464dbbdaa9f6c3d8aca26a97aefbf7",
+    "semantic_hash": "c9464dbbdaa9f6c3d8aca26a97aefbf7"
+  },
+  "models/erp_staging/employees/stg/stg_stem_res_brand.sql": {
+    "mtime": 1789973324.208443,
+    "seen": 1796019529.440135,
+    "ast_hash": "9af2b386986d6d2064520e8de8560022",
+    "semantic_hash": "9af2b386986d6d2064520e8de8560022"
+  },
+  "models/erp_staging/employees/stg/stg_stem_stag_phongbanphanquyen_id.sql": {
+    "mtime": 1789973324.208539,
+    "seen": 1796019529.440137,
+    "ast_hash": "46acc5474f76ccdd131436f4318bad9a",
+    "semantic_hash": "46acc5474f76ccdd131436f4318bad9a"
+  },
+  "models/erp_staging/payment_transfer/int/int_sptr_cold_brand134.sql": {
+    "mtime": 1789973324.2089787,
+    "seen": 1796019529.440139,
+    "ast_hash": "088221c97b9072b8c322b7b5b778a041",
+    "semantic_hash": "088221c97b9072b8c322b7b5b778a041"
+  },
+  "models/erp_staging/payment_transfer/int/int_sptr_fdate.sql": {
+    "mtime": 1789973324.2090807,
+    "seen": 1796019529.44014,
+    "ast_hash": "d78ad872935fb968eb35241b242b2a0b",
+    "semantic_hash": "d78ad872935fb968eb35241b242b2a0b"
+  },
+  "models/erp_staging/payment_transfer/int/int_sptr_final_calc.sql": {
+    "mtime": 1789973324.209184,
+    "seen": 1796019529.4401422,
+    "ast_hash": "9c5651ee4141ecf0cbf737c300b4c9f1",
+    "semantic_hash": "9c5651ee4141ecf0cbf737c300b4c9f1"
+  },
+  "models/erp_staging/payment_transfer/int/int_sptr_fix_product_id.sql": {
+    "mtime": 1789973324.2092898,
+    "seen": 1796019529.4401438,
+    "ast_hash": "c76077afdc587ffa2d4ee06641be846b",
+    "semantic_hash": "c76077afdc587ffa2d4ee06641be846b"
+  },
+  "models/erp_staging/payment_transfer/int/int_sptr_new_transaction.sql": {
+    "mtime": 1789973324.2094007,
+    "seen": 1796019529.4401448,
+    "ast_hash": "96cb8d709e0c1217d208e6c1f87d22f1",
+    "semantic_hash": "96cb8d709e0c1217d208e6c1f87d22f1"
+  },
+  "models/erp_staging/payment_transfer/int/int_sptr_payment_cosmetic.sql": {
+    "mtime": 1789973324.2095022,
+    "seen": 1796019529.440147,
+    "ast_hash": "f545c00da567320bea6996d886c3b97a",
+    "semantic_hash": "f545c00da567320bea6996d886c3b97a"
+  },
+  "models/erp_staging/payment_transfer/int/int_sptr_payment_service.sql": {
+    "mtime": 1789973324.2096138,
+    "seen": 1796019529.440149,
+    "ast_hash": "b3548cae5252af91e0b7720c46e92c3c",
+    "semantic_hash": "b3548cae5252af91e0b7720c46e92c3c"
+  },
+  "models/erp_staging/payment_transfer/int/int_sptr_ranked.sql": {
+    "mtime": 1789973324.2097368,
+    "seen": 1796019529.44015,
+    "ast_hash": "eafb06524458a1ea0bc88b7f6a87f555",
+    "semantic_hash": "eafb06524458a1ea0bc88b7f6a87f555"
+  },
+  "models/erp_staging/payment_transfer/int/int_sptr_recent_crm_scope.sql": {
+    "mtime": 1789973324.2098489,
+    "seen": 1796019529.4401522,
+    "ast_hash": "6ad46c03e654fcdc442f3edd31c9e854",
+    "semantic_hash": "6ad46c03e654fcdc442f3edd31c9e854"
+  },
+  "models/erp_staging/payment_transfer/int/int_sptr_transfer_base.sql": {
+    "mtime": 1789973324.2101593,
+    "seen": 1796019529.4401531,
+    "ast_hash": "deae6120bfd0eb21d2d4c7fcc46cfbff",
+    "semantic_hash": "deae6120bfd0eb21d2d4c7fcc46cfbff"
+  },
+  "models/erp_staging/payment_transfer/int/int_sptr_transfer_inbound.sql": {
+    "mtime": 1789973324.2102652,
+    "seen": 1796019529.4401548,
+    "ast_hash": "c78076cd43b23f2a2feab9294593966e",
+    "semantic_hash": "c78076cd43b23f2a2feab9294593966e"
+  },
+  "models/erp_staging/payment_transfer/int/int_sptr_transfer_outbound.sql": {
+    "mtime": 1789973324.210357,
+    "seen": 1796019529.440157,
+    "ast_hash": "d8a658a1a1b56df77fffb90cc7632132",
+    "semantic_hash": "d8a658a1a1b56df77fffb90cc7632132"
+  },
+  "models/erp_staging/payment_transfer/int/int_sptr_union.sql": {
+    "mtime": 1789973324.2104614,
+    "seen": 1796019529.440158,
+    "ast_hash": "f41e21701c220bd097953717fe20f9f2",
+    "semantic_hash": "f41e21701c220bd097953717fe20f9f2"
+  },
+  "models/erp_staging/payment_transfer/mart/stag_payment_transfer.sql": {
+    "mtime": 1789973324.2109292,
+    "seen": 1796019529.44016,
+    "ast_hash": "33f71a4d5a55857c62e5230e8f9cb3e1",
+    "semantic_hash": "33f71a4d5a55857c62e5230e8f9cb3e1"
+  },
+  "models/erp_staging/payment_transfer/stg/stg_sptr_account_payment.sql": {
+    "mtime": 1789973324.211177,
+    "seen": 1796019529.440342,
+    "ast_hash": "1437c1e9c002b4d07fc6728789dc4cf5",
+    "semantic_hash": "1437c1e9c002b4d07fc6728789dc4cf5"
+  },
+  "models/erp_staging/payment_transfer/stg/stg_sptr_crm_account_payment_detail.sql": {
+    "mtime": 1789973324.2112691,
+    "seen": 1796019529.440344,
+    "ast_hash": "01901350bff14e3474e5f9e986b705a4",
+    "semantic_hash": "01901350bff14e3474e5f9e986b705a4"
+  },
+  "models/erp_staging/payment_transfer/stg/stg_sptr_crm_account_payment_product_detail.sql": {
+    "mtime": 1789973324.2113674,
+    "seen": 1796019529.440346,
+    "ast_hash": "cb1e3fe95ac4f01d772e0b68e355030d",
+    "semantic_hash": "cb1e3fe95ac4f01d772e0b68e355030d"
+  },
+  "models/erp_staging/payment_transfer/stg/stg_sptr_crm_line.sql": {
+    "mtime": 1789973324.211466,
+    "seen": 1796019529.440348,
+    "ast_hash": "e5ed0ca4496a9b8765a34223872a18be",
+    "semantic_hash": "e5ed0ca4496a9b8765a34223872a18be"
+  },
+  "models/erp_staging/payment_transfer/stg/stg_sptr_crm_line_product.sql": {
+    "mtime": 1789973324.2118638,
+    "seen": 1796019529.4403489,
+    "ast_hash": "1b87a6f6a7f10a0727ee4768fdb79ab1",
+    "semantic_hash": "1b87a6f6a7f10a0727ee4768fdb79ab1"
+  },
+  "models/erp_staging/payment_transfer/stg/stg_sptr_crm_transfer_payment.sql": {
+    "mtime": 1789973324.2119575,
+    "seen": 1796019529.440351,
+    "ast_hash": "11db3c50bd24b8195b6071b38b4aa911",
+    "semantic_hash": "11db3c50bd24b8195b6071b38b4aa911"
+  },
+  "models/erp_staging/payment_transfer/stg/stg_sptr_crm_transfer_payment_line.sql": {
+    "mtime": 1789973324.2120578,
+    "seen": 1796019529.440353,
+    "ast_hash": "ec92fa4dec2a467697a33a4af8c29913",
+    "semantic_hash": "ec92fa4dec2a467697a33a4af8c29913"
+  },
+  "models/erp_staging/payment_transfer/stg/stg_sptr_legacy_brand0.sql": {
+    "mtime": 1789973324.2121737,
+    "seen": 1796019529.440354,
+    "ast_hash": "948bc24cd24fbca6cbff25b2021b7a56",
+    "semantic_hash": "948bc24cd24fbca6cbff25b2021b7a56"
+  },
+  "models/erp_staging/payment_transfer/stg/stg_sptr_legacy_brand134.sql": {
+    "mtime": 1789973324.21229,
+    "seen": 1796019529.440356,
+    "ast_hash": "999f59571198191019c30b94dc2f2077",
+    "semantic_hash": "999f59571198191019c30b94dc2f2077"
+  },
+  "models/erp_staging/payment_transfer/stg/stg_sptr_legacy_grby_date_brand0.sql": {
+    "mtime": 1789973324.2124078,
+    "seen": 1796019529.440358,
+    "ast_hash": "2f02c20078f011322c47dfb9556af7fd",
+    "semantic_hash": "2f02c20078f011322c47dfb9556af7fd"
+  },
+  "models/erp_staging/payment_transfer/stg/stg_sptr_legacy_grby_date_brand134.sql": {
+    "mtime": 1789973324.2126539,
+    "seen": 1796019529.4403589,
+    "ast_hash": "633b6b104799767f115496424e32b916",
+    "semantic_hash": "633b6b104799767f115496424e32b916"
+  },
+  "models/erp_staging/products/int/int_stps_base.sql": {
+    "mtime": 1789973324.213089,
+    "seen": 1796019529.440361,
+    "ast_hash": "7897c4aaf1a9f7a80abb87557f370d2e",
+    "semantic_hash": "7897c4aaf1a9f7a80abb87557f370d2e"
+  },
+  "models/erp_staging/products/int/int_stps_flags.sql": {
+    "mtime": 1789973324.21328,
+    "seen": 1796019529.440363,
+    "ast_hash": "1586c09692010ca9b1a8e1534fe596cf",
+    "semantic_hash": "1586c09692010ca9b1a8e1534fe596cf"
+  },
+  "models/erp_staging/products/int/int_stps_product_map.sql": {
+    "mtime": 1789973324.2134323,
+    "seen": 1796019529.4403641,
+    "ast_hash": "7b2b21aa59cb3355901ef283c57787f1",
+    "semantic_hash": "7b2b21aa59cb3355901ef283c57787f1"
+  },
+  "models/erp_staging/products/mart/stag_products.sql": {
+    "mtime": 1789973324.2138531,
+    "seen": 1796019529.440366,
+    "ast_hash": "b1be513ca083b520cd080de22cbc38ee",
+    "semantic_hash": "b1be513ca083b520cd080de22cbc38ee"
+  },
+  "models/erp_staging/products/mart/view_stag_products.sql": {
+    "mtime": 1789973324.214059,
+    "seen": 1796019529.4403682,
+    "ast_hash": "8a791bd116af35cc9f1d270c99a37796",
+    "semantic_hash": "8a791bd116af35cc9f1d270c99a37796"
+  },
+  "models/erp_staging/products/stg/stg_stps_import_product_service_analyst.sql": {
+    "mtime": 1789973324.2143667,
+    "seen": 1796019529.440542,
+    "ast_hash": "e0d893512c1ababac65f9f4e3c583149",
+    "semantic_hash": "e0d893512c1ababac65f9f4e3c583149"
+  },
+  "models/erp_staging/products/stg/stg_stps_product_category.sql": {
+    "mtime": 1789973324.214467,
+    "seen": 1796019529.440544,
+    "ast_hash": "aa75ce20b76ca3039b9e9e19f9bbc64c",
+    "semantic_hash": "aa75ce20b76ca3039b9e9e19f9bbc64c"
+  },
+  "models/erp_staging/products/stg/stg_stps_product_product.sql": {
+    "mtime": 1789973324.2145572,
+    "seen": 1796019529.440546,
+    "ast_hash": "4a7881ece0bfc6eb4cb87683be6635b9",
+    "semantic_hash": "4a7881ece0bfc6eb4cb87683be6635b9"
+  },
+  "models/erp_staging/products/stg/stg_stps_product_template.sql": {
+    "mtime": 1789973324.2146478,
+    "seen": 1796019529.440547,
+    "ast_hash": "a23a864218c717a086405ed6e414a7fa",
+    "semantic_hash": "a23a864218c717a086405ed6e414a7fa"
+  },
+  "models/erp_staging/products/stg/stg_stps_sh_medical_health_center_service.sql": {
+    "mtime": 1789973324.2147658,
+    "seen": 1796019529.4405491,
+    "ast_hash": "4c2ede621642c4c397bbcd01ea720baf",
+    "semantic_hash": "4c2ede621642c4c397bbcd01ea720baf"
+  },
+  "models/erp_staging/products/stg/stg_stps_sh_medical_health_center_service_category.sql": {
+    "mtime": 1789973324.2148693,
+    "seen": 1796019529.4405508,
+    "ast_hash": "8df343f16c6f8c18b91e306abc77038f",
+    "semantic_hash": "8df343f16c6f8c18b91e306abc77038f"
+  },
+  "models/erp_staging/products/stg/stg_stps_uom_uom.sql": {
+    "mtime": 1789973324.214974,
+    "seen": 1796019529.440552,
+    "ast_hash": "b7d11442b3f7573645637de59a78f3b2",
+    "semantic_hash": "b7d11442b3f7573645637de59a78f3b2"
+  },
+  "models/func_bc_sales_paris/int/int_bsp_crm_union.sql": {
+    "mtime": 1789973324.2154057,
+    "seen": 1796019529.440554,
+    "ast_hash": "f56daf0e0b7368ee78f8906cea7c8ca4",
+    "semantic_hash": "f56daf0e0b7368ee78f8906cea7c8ca4"
+  },
+  "models/func_bc_sales_paris/int/int_bsp_fb_cost.sql": {
+    "mtime": 1789973324.2155151,
+    "seen": 1796019529.440556,
+    "ast_hash": "51d9efdad7d753e56f19fc7d7619134f",
+    "semantic_hash": "51d9efdad7d753e56f19fc7d7619134f"
+  },
+  "models/func_bc_sales_paris/int/int_bsp_inbox.sql": {
+    "mtime": 1789973324.2156155,
+    "seen": 1796019529.440557,
+    "ast_hash": "efcb2b315d8f7b58ae2aa80b3bf9373e",
+    "semantic_hash": "efcb2b315d8f7b58ae2aa80b3bf9373e"
+  },
+  "models/func_bc_sales_paris/mart/mart_bc_sales_paris.sql": {
+    "mtime": 1789973324.2157733,
+    "seen": 1796019529.4405591,
+    "ast_hash": "868fa22200932dc81608759b99a5d054",
+    "semantic_hash": "868fa22200932dc81608759b99a5d054"
+  },
+  "models/func_bc_sales_paris/stg/stg_bsp_crm_base.sql": {
+    "mtime": 1789973324.216149,
+    "seen": 1796019529.440932,
+    "ast_hash": "416aa5a058b93e07b20cd8966709b845",
+    "semantic_hash": "416aa5a058b93e07b20cd8966709b845"
+  },
+  "models/func_bc_sales_paris/stg/stg_bsp_cs_company.sql": {
+    "mtime": 1789973324.2162573,
+    "seen": 1796019529.4409332,
+    "ast_hash": "ee3fda7e782863e4133e4e89938fb8ba",
+    "semantic_hash": "ee3fda7e782863e4133e4e89938fb8ba"
+  },
+  "models/func_bc_sales_paris/stg/stg_bsp_cs_service_category.sql": {
+    "mtime": 1789973324.216373,
+    "seen": 1796019529.440935,
+    "ast_hash": "38f0c0fd978faf09feeaf86f14ad6bff",
+    "semantic_hash": "38f0c0fd978faf09feeaf86f14ad6bff"
+  },
+  "models/func_bc_sales_paris/stg/stg_bsp_ranked_contacts.sql": {
+    "mtime": 1789973324.2164915,
+    "seen": 1796019529.440937,
+    "ast_hash": "f6dbde63195d77b4f98879353fbf94d1",
+    "semantic_hash": "f6dbde63195d77b4f98879353fbf94d1"
+  },
+  "models/func_report_marketing_ad_cost_kn/int/int_frmack_fb_cost.sql": {
+    "mtime": 1789973324.2171133,
+    "seen": 1796019529.440938,
+    "ast_hash": "814865e0842210d82f22aefb4d2670b7",
+    "semantic_hash": "814865e0842210d82f22aefb4d2670b7"
+  },
+  "models/func_report_marketing_ad_cost_kn/int/int_frmack_region.sql": {
+    "mtime": 1789973324.2172272,
+    "seen": 1796019529.4409401,
+    "ast_hash": "61c85bc07ce7b31be89345c1eb4a2477",
+    "semantic_hash": "61c85bc07ce7b31be89345c1eb4a2477"
+  },
+  "models/func_report_marketing_ad_cost_kn/int/int_frmack_union.sql": {
+    "mtime": 1789973324.21738,
+    "seen": 1796019529.440942,
+    "ast_hash": "2ece96ff9b4668c0be52fb02be1decdd",
+    "semantic_hash": "2ece96ff9b4668c0be52fb02be1decdd"
+  },
+  "models/func_report_marketing_ad_cost_kn/mart/mart_report_marketing_ad_cost_kn.sql": {
+    "mtime": 1789973324.2177925,
+    "seen": 1796019529.440943,
+    "ast_hash": "a1c94157324f9e49c99f7d3884e61c61",
+    "semantic_hash": "a1c94157324f9e49c99f7d3884e61c61"
+  },
+  "models/func_report_marketing_ad_cost_kn/stg/stg_frmack_crm_base.sql": {
+    "mtime": 1789973324.2183347,
+    "seen": 1796019529.441303,
+    "ast_hash": "ddfcbc28862cf4f23a84146b4b95e0f9",
+    "semantic_hash": "ddfcbc28862cf4f23a84146b4b95e0f9"
+  },
+  "models/func_report_marketing_ad_cost_kn/stg/stg_frmack_cs_services.sql": {
+    "mtime": 1789973324.2184546,
+    "seen": 1796019529.4413052,
+    "ast_hash": "1daa45ffe6a245b273fdf36a46e167ce",
+    "semantic_hash": "1daa45ffe6a245b273fdf36a46e167ce"
+  },
+  "models/func_report_marketing_ad_cost_kn/stg/stg_frmack_cs_tickets.sql": {
+    "mtime": 1789973324.218558,
+    "seen": 1796019529.4413068,
+    "ast_hash": "aa97f763d3d768ba580d2076b51877a2",
+    "semantic_hash": "aa97f763d3d768ba580d2076b51877a2"
+  },
+  "models/func_report_marketing_ad_cost_kn/stg/stg_frmack_deal.sql": {
+    "mtime": 1789973324.2187364,
+    "seen": 1796019529.441309,
+    "ast_hash": "4096bf3d3de3963e98a5bbadd373bdec",
+    "semantic_hash": "4096bf3d3de3963e98a5bbadd373bdec"
+  },
+  "models/func_report_marketing_ad_cost_kn/stg/stg_frmack_doanh_so.sql": {
+    "mtime": 1789973324.2189147,
+    "seen": 1796019529.44131,
+    "ast_hash": "3df0bd2d0712be5bed4bbff1983929eb",
+    "semantic_hash": "3df0bd2d0712be5bed4bbff1983929eb"
+  },
+  "models/func_report_marketing_ad_cost_kn/stg/stg_frmack_fb_insight_v1.sql": {
+    "mtime": 1789973324.2190177,
+    "seen": 1796019529.441312,
+    "ast_hash": "22538a3ee21ddcd4dfc337179f674c90",
+    "semantic_hash": "22538a3ee21ddcd4dfc337179f674c90"
+  },
+  "models/func_report_marketing_ad_cost_kn/stg/stg_frmack_fb_insight_v2.sql": {
+    "mtime": 1789973324.2191365,
+    "seen": 1796019529.441313,
+    "ast_hash": "65d88e893f5d4e9bd238d9fad27cee42",
+    "semantic_hash": "65d88e893f5d4e9bd238d9fad27cee42"
+  },
+  "models/func_report_marketing_ad_cost_kn/stg/stg_frmack_fb_insight_v3.sql": {
+    "mtime": 1789973324.219277,
+    "seen": 1796019529.4413152,
+    "ast_hash": "e42bc25b1c79e9c80221a86c5bdd4f83",
+    "semantic_hash": "e42bc25b1c79e9c80221a86c5bdd4f83"
+  },
+  "models/func_report_marketing_ad_cost_kn/stg/stg_frmack_google.sql": {
+    "mtime": 1789973324.2194483,
+    "seen": 1796019529.441317,
+    "ast_hash": "f136d129564509d27c75d30c7d988e17",
+    "semantic_hash": "f136d129564509d27c75d30c7d988e17"
+  },
+  "models/func_report_marketing_ad_cost_kn/stg/stg_frmack_inbox.sql": {
+    "mtime": 1789973324.2196715,
+    "seen": 1796019529.4413178,
+    "ast_hash": "e7340eae57c24e3222a2d8592bb88981",
+    "semantic_hash": "e7340eae57c24e3222a2d8592bb88981"
+  },
+  "models/func_report_marketing_ad_cost_pr/int/int_frmacpr_erp_conv.sql": {
+    "mtime": 1789973324.2202208,
+    "seen": 1796019529.44132,
+    "ast_hash": "37fb5815beeef7ae84e5f13aa4c8e69e",
+    "semantic_hash": "37fb5815beeef7ae84e5f13aa4c8e69e"
+  },
+  "models/func_report_marketing_ad_cost_pr/int/int_frmacpr_union.sql": {
+    "mtime": 1789973324.2203274,
+    "seen": 1796019529.441322,
+    "ast_hash": "e32d2eb0ec98dd70dc62d976a61a29ee",
+    "semantic_hash": "e32d2eb0ec98dd70dc62d976a61a29ee"
+  },
+  "models/func_report_marketing_ad_cost_pr/mart/mart_report_marketing_ad_cost_pr.sql": {
+    "mtime": 1789973324.220584,
+    "seen": 1796019529.441324,
+    "ast_hash": "3f5b8c337f162379437f6bd491661c12",
+    "semantic_hash": "3f5b8c337f162379437f6bd491661c12"
+  },
+  "models/func_report_marketing_ad_cost_pr/stg/stg_frmacpr_deal_cs.sql": {
+    "mtime": 1789973324.2210863,
+    "seen": 1796019529.44164,
+    "ast_hash": "2006b3a01bf59ad8cc7d87a30e85059a",
+    "semantic_hash": "2006b3a01bf59ad8cc7d87a30e85059a"
+  },
+  "models/func_report_marketing_ad_cost_pr/stg/stg_frmacpr_doanh_so.sql": {
+    "mtime": 1789973324.221285,
+    "seen": 1796019529.441642,
+    "ast_hash": "291ff7d7b43e6f4cf44f2600f4c9fad2",
+    "semantic_hash": "291ff7d7b43e6f4cf44f2600f4c9fad2"
+  },
+  "models/func_report_marketing_ad_cost_pr/stg/stg_frmacpr_fb_insight_v1.sql": {
+    "mtime": 1789973324.2213998,
+    "seen": 1796019529.441644,
+    "ast_hash": "9e0a1f3f3aee88862e65e5ed5240286e",
+    "semantic_hash": "9e0a1f3f3aee88862e65e5ed5240286e"
+  },
+  "models/func_report_marketing_ad_cost_pr/stg/stg_frmacpr_fb_insight_v2.sql": {
+    "mtime": 1789973324.2215848,
+    "seen": 1796019529.441646,
+    "ast_hash": "f0b5c06d88d818cf3a8ac5ad0b8694bb",
+    "semantic_hash": "f0b5c06d88d818cf3a8ac5ad0b8694bb"
+  },
+  "models/func_report_marketing_ad_cost_pr/stg/stg_frmacpr_fb_insight_v3.sql": {
+    "mtime": 1789973324.2216733,
+    "seen": 1796019529.441647,
+    "ast_hash": "f1c2c48f98bf2cc2ff1172b6602483d8",
+    "semantic_hash": "f1c2c48f98bf2cc2ff1172b6602483d8"
+  },
+  "models/func_report_marketing_ad_cost_pr/stg/stg_frmacpr_google.sql": {
+    "mtime": 1789973324.221847,
+    "seen": 1796019529.441649,
+    "ast_hash": "bb0b630f7a3ac2d1d5c2317e3d8c9810",
+    "semantic_hash": "bb0b630f7a3ac2d1d5c2317e3d8c9810"
+  },
+  "models/func_report_marketing_ad_cost_pr/stg/stg_frmacpr_inbox.sql": {
+    "mtime": 1789973324.2220235,
+    "seen": 1796019529.4416509,
+    "ast_hash": "b4dd685705920aba0c4c06ed7efb3db9",
+    "semantic_hash": "b4dd685705920aba0c4c06ed7efb3db9"
+  },
+  "models/func_report_marketing_ad_cost_pr/stg/stg_frmacpr_leads_lines.sql": {
+    "mtime": 1789973324.2221396,
+    "seen": 1796019529.4416552,
+    "ast_hash": "71ced3d571bc31cd2be2c153502ec9ff",
+    "semantic_hash": "71ced3d571bc31cd2be2c153502ec9ff"
+  },
+  "models/func_report_marketing_ad_cost_pr/stg/stg_frmacpr_target_daily_view.sql": {
+    "mtime": 1789973324.222247,
+    "seen": 1796019529.441656,
+    "ast_hash": "3daf5bad9822aa0deee5157748e86716",
+    "semantic_hash": "3daf5bad9822aa0deee5157748e86716"
+  },
+  "models/func_report_marketing_ad_cost_pr/stg/stg_frmacpr_targets.sql": {
+    "mtime": 1789973324.2223623,
+    "seen": 1796019529.441658,
+    "ast_hash": "9613a43aedabdea92ea927ae4434cc22",
+    "semantic_hash": "9613a43aedabdea92ea927ae4434cc22"
+  },
+  "models/func_report_marketing_ad_cost_pr/stg/stg_frmacpr_tiktok.sql": {
+    "mtime": 1789973324.2225814,
+    "seen": 1796019529.44166,
+    "ast_hash": "ea4a31deee1cc6da40221c282b9b9108",
+    "semantic_hash": "ea4a31deee1cc6da40221c282b9b9108"
+  },
+  "models/func_report_operation_team_seeding/int/int_frots_component_1_3_form_cs.sql": {
+    "mtime": 1789973324.2228262,
+    "seen": 1796019529.441661,
+    "ast_hash": "bba30daea09e6278eca40c939a22b223",
+    "semantic_hash": "bba30daea09e6278eca40c939a22b223"
+  },
+  "models/func_report_operation_team_seeding/int/int_frots_component_2_form_odoo.sql": {
+    "mtime": 1789973324.2229402,
+    "seen": 1796019529.441663,
+    "ast_hash": "4eb1d4775cf3dc64ef1828a8dedd7cec",
+    "semantic_hash": "4eb1d4775cf3dc64ef1828a8dedd7cec"
+  },
+  "models/func_report_operation_team_seeding/int/int_frots_component_3_lead.sql": {
+    "mtime": 1789973324.2230444,
+    "seen": 1796019529.441665,
+    "ast_hash": "48974a9d7f255faa5ff632cdfd7ffb1f",
+    "semantic_hash": "48974a9d7f255faa5ff632cdfd7ffb1f"
+  },
+  "models/func_report_operation_team_seeding/int/int_frots_component_4_booking.sql": {
+    "mtime": 1789973324.2231488,
+    "seen": 1796019529.4416661,
+    "ast_hash": "e56859cafac78c120658fa332c821529",
+    "semantic_hash": "e56859cafac78c120658fa332c821529"
+  },
+  "models/func_report_operation_team_seeding/int/int_frots_component_5_booking_date.sql": {
+    "mtime": 1789973324.2232575,
+    "seen": 1796019529.441668,
+    "ast_hash": "87dbbb861c3a4f47e5c9a13401a941a0",
+    "semantic_hash": "87dbbb861c3a4f47e5c9a13401a941a0"
+  },
+  "models/func_report_operation_team_seeding/int/int_frots_component_6_arrival.sql": {
+    "mtime": 1789973324.2233596,
+    "seen": 1796019529.4416692,
+    "ast_hash": "4e5fb123ffc27fe6c41d453356051e00",
+    "semantic_hash": "4e5fb123ffc27fe6c41d453356051e00"
+  },
+  "models/func_report_operation_team_seeding/int/int_frots_component_7_success.sql": {
+    "mtime": 1789973324.2234697,
+    "seen": 1796019529.441671,
+    "ast_hash": "3d932c08e3dbd80ca99823085a44b075",
+    "semantic_hash": "3d932c08e3dbd80ca99823085a44b075"
+  },
+  "models/func_report_operation_team_seeding/int/int_frots_component_8_sales_erp.sql": {
+    "mtime": 1789973324.2235754,
+    "seen": 1796019529.441673,
+    "ast_hash": "a752d039c7fae2253c8acd9ac77be777",
+    "semantic_hash": "a752d039c7fae2253c8acd9ac77be777"
+  },
+  "models/func_report_operation_team_seeding/mart/mart_frots_operation_team_seeding.sql": {
+    "mtime": 1789973324.2237406,
+    "seen": 1796019529.441674,
+    "ast_hash": "c08fba2511b814eee723341add7507fc",
+    "semantic_hash": "c08fba2511b814eee723341add7507fc"
+  },
+  "models/func_report_operation_team_seeding/mart/mart_frots_operation_team_seeding_final.sql": {
+    "mtime": 1789973324.223857,
+    "seen": 1796019529.4416761,
+    "ast_hash": "fe982b243fb3b27aa97c7afeb6312a1d",
+    "semantic_hash": "fe982b243fb3b27aa97c7afeb6312a1d"
+  },
+  "models/func_report_operation_team_seeding/stg/stg_frots_caresoft_tickets.sql": {
+    "mtime": 1789973324.2241247,
+    "seen": 1796019529.441837,
+    "ast_hash": "ed667d35282e73251ef8bf194d9d03f2",
+    "semantic_hash": "ed667d35282e73251ef8bf194d9d03f2"
+  },
+  "models/func_report_operation_team_seeding/stg/stg_frots_seeding_form.sql": {
+    "mtime": 1789973324.2242224,
+    "seen": 1796019529.4418392,
+    "ast_hash": "07c3f18f2eeb38f090a064f9f185861e",
+    "semantic_hash": "07c3f18f2eeb38f090a064f9f185861e"
+  },
+  "models/import_banggia_sci/int/int_ibgs_a.sql": {
+    "mtime": 1790060541.5302691,
+    "seen": 1796019529.441841,
+    "ast_hash": "e7c1364385cf4e1ba6d480c966f3ded5",
+    "semantic_hash": "e7c1364385cf4e1ba6d480c966f3ded5"
+  },
+  "models/import_banggia_sci/int/int_ibgs_d.sql": {
+    "mtime": 1790060541.5304184,
+    "seen": 1796019529.441843,
+    "ast_hash": "3355648e7fbcc7528f6bb8fad5af6d3f",
+    "semantic_hash": "3355648e7fbcc7528f6bb8fad5af6d3f"
+  },
+  "models/import_banggia_sci/int/int_ibgs_duplicate_products.sql": {
+    "mtime": 1790060541.5305686,
+    "seen": 1796019529.441844,
+    "ast_hash": "4d9a8b2d5b5c7c9d18ed8a97dfb1a6ca",
+    "semantic_hash": "4d9a8b2d5b5c7c9d18ed8a97dfb1a6ca"
+  },
+  "models/import_banggia_sci/int/int_ibgs_extenal_data.sql": {
+    "mtime": 1790060541.530729,
+    "seen": 1796019529.4418461,
+    "ast_hash": "08eb59565aad1d17de89cd9f557f97e4",
+    "semantic_hash": "08eb59565aad1d17de89cd9f557f97e4"
+  },
+  "models/import_banggia_sci/int/int_ibgs_g.sql": {
+    "mtime": 1790060541.5309072,
+    "seen": 1796019529.441848,
+    "ast_hash": "e70ec5f29690813ba7598bbe1091a680",
+    "semantic_hash": "e70ec5f29690813ba7598bbe1091a680"
+  },
+  "models/import_banggia_sci/int/int_ibgs_input_data.sql": {
+    "mtime": 1790060541.5310755,
+    "seen": 1796019529.441849,
+    "ast_hash": "c739109d0f5e9b6b437dfbb1091bc8f2",
+    "semantic_hash": "c739109d0f5e9b6b437dfbb1091bc8f2"
+  },
+  "models/import_banggia_sci/int/int_ibgs_ir_model_data_data.sql": {
+    "mtime": 1790060541.5312264,
+    "seen": 1796019529.441851,
+    "ast_hash": "ccaacec9bfda44cf9b1543f60a86388b",
+    "semantic_hash": "ccaacec9bfda44cf9b1543f60a86388b"
+  },
+  "models/import_banggia_sci/int/int_ibgs_k.sql": {
+    "mtime": 1790060541.531376,
+    "seen": 1796019529.441853,
+    "ast_hash": "e4adc7a6cb0fe2914931d7d68a5c2a7a",
+    "semantic_hash": "e4adc7a6cb0fe2914931d7d68a5c2a7a"
+  },
+  "models/import_banggia_sci/int/int_ibgs_p.sql": {
+    "mtime": 1790060541.531526,
+    "seen": 1796019529.441854,
+    "ast_hash": "f3cb0cac5306d3e69f2b0dbce7f1df65",
+    "semantic_hash": "f3cb0cac5306d3e69f2b0dbce7f1df65"
+  },
+  "models/import_banggia_sci/int/int_ibgs_pp.sql": {
+    "mtime": 1790060541.5316405,
+    "seen": 1796019529.441856,
+    "ast_hash": "9d95b3f23f9f5dd60b286fca927a12b2",
+    "semantic_hash": "9d95b3f23f9f5dd60b286fca927a12b2"
+  },
+  "models/import_banggia_sci/mart/output_import_banggia.sql": {
+    "mtime": 1790060541.5318172,
+    "seen": 1796019529.441858,
+    "ast_hash": "31cca4e750c20282a3cf60f90c9b4edf",
+    "semantic_hash": "31cca4e750c20282a3cf60f90c9b4edf"
+  },
+  "models/import_banggia_sci/stg/stg_ibgs_import_bang_gia_chi_tiet_sci.sql": {
+    "mtime": 1790060541.5331466,
+    "seen": 1796019529.442016,
+    "ast_hash": "38c15a074ddd34c65b06fb00a693e2af",
+    "semantic_hash": "38c15a074ddd34c65b06fb00a693e2af"
+  },
+  "models/import_banggia_sci/stg/stg_ibgs_ir_model_data.sql": {
+    "mtime": 1790060541.5333025,
+    "seen": 1796019529.442018,
+    "ast_hash": "d4a5ff985fb756a811cbf002a835b15b",
+    "semantic_hash": "d4a5ff985fb756a811cbf002a835b15b"
+  },
+  "models/import_banggia_sci/stg/stg_ibgs_product_pricelist.sql": {
+    "mtime": 1790060541.5334141,
+    "seen": 1796019529.4420202,
+    "ast_hash": "f3a4efa69ebaf0d87db02c588ad6990f",
+    "semantic_hash": "f3a4efa69ebaf0d87db02c588ad6990f"
+  },
+  "models/import_banggia_sci/stg/stg_ibgs_product_pricelist_item.sql": {
+    "mtime": 1790060541.533555,
+    "seen": 1796019529.4420211,
+    "ast_hash": "13a68ff78d9252aee35206136857f4ae",
+    "semantic_hash": "13a68ff78d9252aee35206136857f4ae"
+  },
+  "models/import_banggia_sci/stg/stg_ibgs_product_product.sql": {
+    "mtime": 1790060541.5336654,
+    "seen": 1796019529.4420228,
+    "ast_hash": "42213859fc5bc215c03d839bc00b1548",
+    "semantic_hash": "42213859fc5bc215c03d839bc00b1548"
+  },
+  "models/import_dichvu_sci/int/int_idvs_data_after_update.sql": {
+    "mtime": 1790060541.534542,
+    "seen": 1796019529.442024,
+    "ast_hash": "70060231f3cce620f61723a1fee0a66c",
+    "semantic_hash": "70060231f3cce620f61723a1fee0a66c"
+  },
+  "models/import_dichvu_sci/int/int_idvs_data_processing.sql": {
+    "mtime": 1790060541.5348902,
+    "seen": 1796019529.442026,
+    "ast_hash": "8a8ae230a480de1a2d690dc073e075bc",
+    "semantic_hash": "8a8ae230a480de1a2d690dc073e075bc"
+  },
+  "models/import_dichvu_sci/int/int_idvs_input_data.sql": {
+    "mtime": 1790060541.535015,
+    "seen": 1796019529.442028,
+    "ast_hash": "6d3fdac93282861297069115281d11d4",
+    "semantic_hash": "6d3fdac93282861297069115281d11d4"
+  },
+  "models/import_dichvu_sci/int/int_idvs_note_data.sql": {
+    "mtime": 1790060541.5353568,
+    "seen": 1796019529.442029,
+    "ast_hash": "05082fd56ce510c83c78cc7d4da07a11",
+    "semantic_hash": "05082fd56ce510c83c78cc7d4da07a11"
+  },
+  "models/import_dichvu_sci/int/int_idvs_system_data.sql": {
+    "mtime": 1790060541.5354795,
+    "seen": 1796019529.4420311,
+    "ast_hash": "80b4769f9def45b6c637d37d1f61228f",
+    "semantic_hash": "80b4769f9def45b6c637d37d1f61228f"
+  },
+  "models/import_dichvu_sci/int/int_idvs_update_id_new_code.sql": {
+    "mtime": 1790060541.5358596,
+    "seen": 1796019529.442032,
+    "ast_hash": "980c1e65835ac9f40608746398a58f82",
+    "semantic_hash": "980c1e65835ac9f40608746398a58f82"
+  },
+  "models/import_dichvu_sci/int/int_idvs_update_id_old_code.sql": {
+    "mtime": 1790060541.5361028,
+    "seen": 1796019529.442034,
+    "ast_hash": "caef8101edbd163aedcac58268cab383",
+    "semantic_hash": "caef8101edbd163aedcac58268cab383"
+  },
+  "models/import_dichvu_sci/mart/output_import_dichvu.sql": {
+    "mtime": 1790060541.536311,
+    "seen": 1796019529.442036,
+    "ast_hash": "b92201d92861f92707de650d9fc4e815",
+    "semantic_hash": "b92201d92861f92707de650d9fc4e815"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_exam_rooms_rel.sql": {
+    "mtime": 1790060541.5366027,
+    "seen": 1796019529.442229,
+    "ast_hash": "6dbf2784ea74fa9f7c836b50f6fdb1ef",
+    "semantic_hash": "6dbf2784ea74fa9f7c836b50f6fdb1ef"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_import_danhmuc_dichvu_sci.sql": {
+    "mtime": 1790060541.5367358,
+    "seen": 1796019529.442231,
+    "ast_hash": "4da4d903bacc3061230f6c356a81087e",
+    "semantic_hash": "4da4d903bacc3061230f6c356a81087e"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_import_service_brand_rh.sql": {
+    "mtime": 1790060541.536857,
+    "seen": 1796019529.442233,
+    "ast_hash": "6e00ee6aa46f6ac840e655af26732003",
+    "semantic_hash": "6e00ee6aa46f6ac840e655af26732003"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_ir_model_data.sql": {
+    "mtime": 1790060541.5369682,
+    "seen": 1796019529.442235,
+    "ast_hash": "c667a6ea7a2d373dcd3eec9027a3710d",
+    "semantic_hash": "c667a6ea7a2d373dcd3eec9027a3710d"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_product_category.sql": {
+    "mtime": 1790060541.53707,
+    "seen": 1796019529.442236,
+    "ast_hash": "f3c0e5fd2cb6ada0208dab4d468372ce",
+    "semantic_hash": "f3c0e5fd2cb6ada0208dab4d468372ce"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_product_product.sql": {
+    "mtime": 1790060541.537172,
+    "seen": 1796019529.4422379,
+    "ast_hash": "0d6ed2bf5e40e4ca9640e1a55cd053e5",
+    "semantic_hash": "0d6ed2bf5e40e4ca9640e1a55cd053e5"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_product_template.sql": {
+    "mtime": 1790060541.5372748,
+    "seen": 1796019529.442239,
+    "ast_hash": "85e24e7d6c17b6ba9aa3ac23b227fb81",
+    "semantic_hash": "85e24e7d6c17b6ba9aa3ac23b227fb81"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_res_brand.sql": {
+    "mtime": 1790060541.537371,
+    "seen": 1796019529.442241,
+    "ast_hash": "92989ae2736a573c39e360f75e8664c5",
+    "semantic_hash": "92989ae2736a573c39e360f75e8664c5"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_res_currency.sql": {
+    "mtime": 1790060541.5374727,
+    "seen": 1796019529.442243,
+    "ast_hash": "22ddb298b2930b4f500a0d5510f3f793",
+    "semantic_hash": "22ddb298b2930b4f500a0d5510f3f793"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_service_departments_rel.sql": {
+    "mtime": 1790060541.537575,
+    "seen": 1796019529.442244,
+    "ast_hash": "b4d507d1228890dc6a0446aa040ffabd",
+    "semantic_hash": "b4d507d1228890dc6a0446aa040ffabd"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_service_rooms_rel.sql": {
+    "mtime": 1790060541.5376892,
+    "seen": 1796019529.442246,
+    "ast_hash": "be5fea784377c8aa8cebc7cbefad91cc",
+    "semantic_hash": "be5fea784377c8aa8cebc7cbefad91cc"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_sh_medical_health_center.sql": {
+    "mtime": 1790060541.5378094,
+    "seen": 1796019529.4422479,
+    "ast_hash": "5f82c664ba85e1fb8f7b5f26d567cf09",
+    "semantic_hash": "5f82c664ba85e1fb8f7b5f26d567cf09"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_sh_medical_health_center_ot.sql": {
+    "mtime": 1790060541.5379312,
+    "seen": 1796019529.442249,
+    "ast_hash": "af53012098ae9e89db8105e46df89ac2",
+    "semantic_hash": "af53012098ae9e89db8105e46df89ac2"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_sh_medical_health_center_service.sql": {
+    "mtime": 1790060541.5380483,
+    "seen": 1796019529.442251,
+    "ast_hash": "22a0e04d3dd2347c9ec04c079cac4192",
+    "semantic_hash": "22a0e04d3dd2347c9ec04c079cac4192"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_sh_medical_health_center_service_category.sql": {
+    "mtime": 1790060541.5381663,
+    "seen": 1796019529.442253,
+    "ast_hash": "f19487ab5f7955c5b5148550d33de0ab",
+    "semantic_hash": "f19487ab5f7955c5b5148550d33de0ab"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_sh_medical_health_center_uom_guarantee.sql": {
+    "mtime": 1790060541.5383048,
+    "seen": 1796019529.442254,
+    "ast_hash": "03574d7f9b1997d2626046f6ea67b269",
+    "semantic_hash": "03574d7f9b1997d2626046f6ea67b269"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_sh_medical_health_center_ward.sql": {
+    "mtime": 1790060541.538405,
+    "seen": 1796019529.442256,
+    "ast_hash": "4b0e6b622f0ab98087477627620c280d",
+    "semantic_hash": "4b0e6b622f0ab98087477627620c280d"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_sh_medical_imaging_test_type.sql": {
+    "mtime": 1790060541.5385046,
+    "seen": 1796019529.442257,
+    "ast_hash": "8725a3e94e108586575a2ab26e7d9d07",
+    "semantic_hash": "8725a3e94e108586575a2ab26e7d9d07"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_sh_medical_labtest_types.sql": {
+    "mtime": 1790060541.5386133,
+    "seen": 1796019529.4422588,
+    "ast_hash": "eb2c8428f0e859dd02c5f5e85582532f",
+    "semantic_hash": "eb2c8428f0e859dd02c5f5e85582532f"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_sh_medical_services_imaging_test_types_rel.sql": {
+    "mtime": 1790060541.53873,
+    "seen": 1796019529.442261,
+    "ast_hash": "77b7c0aaadd4f02ab83374980ac63c42",
+    "semantic_hash": "77b7c0aaadd4f02ab83374980ac63c42"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_sh_medical_services_labtest_types_rel.sql": {
+    "mtime": 1790060541.5388339,
+    "seen": 1796019529.442262,
+    "ast_hash": "5f625ca30522a02038fef4334e500c53",
+    "semantic_hash": "5f625ca30522a02038fef4334e500c53"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_smhc_service_rel.sql": {
+    "mtime": 1790060541.5389364,
+    "seen": 1796019529.442264,
+    "ast_hash": "7d0a034e7b5eaca6e480dee4d223d4da",
+    "semantic_hash": "7d0a034e7b5eaca6e480dee4d223d4da"
+  },
+  "models/import_dichvu_sci/stg/stg_idvs_uom_uom.sql": {
+    "mtime": 1790060541.5390365,
+    "seen": 1796019529.442265,
+    "ast_hash": "ea495df1c31e9589ddb6eac9696230f2",
+    "semantic_hash": "ea495df1c31e9589ddb6eac9696230f2"
+  },
+  "models/import_nhomdichvu_sci/int/int_indvs_data_nhomdichvu.sql": {
+    "mtime": 1790060541.5398586,
+    "seen": 1796019529.442267,
+    "ast_hash": "6133818fea3faf668fcb52ced3f8df5a",
+    "semantic_hash": "6133818fea3faf668fcb52ced3f8df5a"
+  },
+  "models/import_nhomdichvu_sci/int/int_indvs_nhom_dichvu.sql": {
+    "mtime": 1790060541.539983,
+    "seen": 1796019529.442268,
+    "ast_hash": "cc093a8f3b55cf2737725b04e57f697b",
+    "semantic_hash": "cc093a8f3b55cf2737725b04e57f697b"
+  },
+  "models/import_nhomdichvu_sci/int/int_indvs_note_data.sql": {
+    "mtime": 1790060541.5402253,
+    "seen": 1796019529.44227,
+    "ast_hash": "4e14a698fbe73e3707867e3a7a386711",
+    "semantic_hash": "4e14a698fbe73e3707867e3a7a386711"
+  },
+  "models/import_nhomdichvu_sci/int/int_indvs_output_data.sql": {
+    "mtime": 1790060541.5403314,
+    "seen": 1796019529.442272,
+    "ast_hash": "6ab7a673aaddba536448fe7425aeae69",
+    "semantic_hash": "6ab7a673aaddba536448fe7425aeae69"
+  },
+  "models/import_nhomdichvu_sci/int/int_indvs_type_data_nhomdichvu.sql": {
+    "mtime": 1790060541.5404372,
+    "seen": 1796019529.4422731,
+    "ast_hash": "e67393b851d605915106cdd1a063eace",
+    "semantic_hash": "e67393b851d605915106cdd1a063eace"
+  },
+  "models/import_nhomdichvu_sci/mart/output_import_nhomdichvu.sql": {
+    "mtime": 1790060541.5406024,
+    "seen": 1796019529.442275,
+    "ast_hash": "c8efcd552009a9526f6aabe6910bf059",
+    "semantic_hash": "c8efcd552009a9526f6aabe6910bf059"
+  },
+  "models/import_nhomdichvu_sci/stg/stg_indvs_import_danhmuc_nhomdichvu_sci.sql": {
+    "mtime": 1790060541.5415335,
+    "seen": 1796019529.442445,
+    "ast_hash": "745a1644cef2c37e4ada63e9a909deb3",
+    "semantic_hash": "745a1644cef2c37e4ada63e9a909deb3"
+  },
+  "models/import_nhomdichvu_sci/stg/stg_indvs_ir_model_data.sql": {
+    "mtime": 1790060541.5417128,
+    "seen": 1796019529.4424472,
+    "ast_hash": "54528997301261300af42739119b2ac0",
+    "semantic_hash": "54528997301261300af42739119b2ac0"
+  },
+  "models/import_nhomdichvu_sci/stg/stg_indvs_product_category.sql": {
+    "mtime": 1790060541.5418313,
+    "seen": 1796019529.4424489,
+    "ast_hash": "ad647bf8d798ba7666ef4305f12fcd7c",
+    "semantic_hash": "ad647bf8d798ba7666ef4305f12fcd7c"
+  },
+  "models/import_nhomdichvu_sci/stg/stg_indvs_res_brand.sql": {
+    "mtime": 1790060541.542058,
+    "seen": 1796019529.4424498,
+    "ast_hash": "3ceb81d1e5948ca25ba5b472d72a3c16",
+    "semantic_hash": "3ceb81d1e5948ca25ba5b472d72a3c16"
+  },
+  "models/import_nhomdichvu_sci/stg/stg_indvs_sh_medical_health_center_service_category.sql": {
+    "mtime": 1790060541.5422928,
+    "seen": 1796019529.442452,
+    "ast_hash": "1f941efb6c3921e33a82aae98fc607d9",
+    "semantic_hash": "1f941efb6c3921e33a82aae98fc607d9"
+  },
+  "models/master_data/dim_account.sql": {
+    "mtime": 1789973324.2243767,
+    "seen": 1796019529.442454,
+    "ast_hash": "8597f6678a618be2c9c2d49aad5a5c60",
+    "semantic_hash": "8597f6678a618be2c9c2d49aad5a5c60"
+  },
+  "models/master_data/dim_ad.sql": {
+    "mtime": 1789973324.2244732,
+    "seen": 1796019529.442455,
+    "ast_hash": "4e3e5338d286d17b8a978d7d26c4eed9",
+    "semantic_hash": "4e3e5338d286d17b8a978d7d26c4eed9"
+  },
+  "models/master_data/dim_adset.sql": {
+    "mtime": 1789973324.224565,
+    "seen": 1796019529.4424572,
+    "ast_hash": "ee571590fefa38f5a98704383c40e9f0",
+    "semantic_hash": "ee571590fefa38f5a98704383c40e9f0"
+  },
+  "models/master_data/dim_camp_adset_ad.sql": {
+    "mtime": 1789973324.224954,
+    "seen": 1796019529.4424589,
+    "ast_hash": "cb70c215e42b054ae7f4dc051cf893b7",
+    "semantic_hash": "cb70c215e42b054ae7f4dc051cf893b7"
+  },
+  "models/master_data/dim_campaign.sql": {
+    "mtime": 1789973324.2250693,
+    "seen": 1796019529.4424598,
+    "ast_hash": "218dacfe55e447900f2e5b18c4fd0b5a",
+    "semantic_hash": "218dacfe55e447900f2e5b18c4fd0b5a"
+  },
+  "models/master_data/dim_page.sql": {
+    "mtime": 1789973324.2251732,
+    "seen": 1796019529.442462,
+    "ast_hash": "d1a4137e9afbcf8f3d929d4238c44d02",
+    "semantic_hash": "d1a4137e9afbcf8f3d929d4238c44d02"
+  },
+  "models/master_data/dim_page_ad.sql": {
+    "mtime": 1789973324.2252648,
+    "seen": 1796019529.442464,
+    "ast_hash": "01c73f5d4b2bbaafc31ef8cb2a0f94c7",
+    "semantic_hash": "01c73f5d4b2bbaafc31ef8cb2a0f94c7"
+  },
+  "models/master_data/dim_region.sql": {
+    "mtime": 1789973324.225357,
+    "seen": 1796019529.442466,
+    "ast_hash": "ecbf48e666877aa0e7617192b7eb1d2d",
+    "semantic_hash": "ecbf48e666877aa0e7617192b7eb1d2d"
+  },
+  "models/master_data/m_inbox_kangnam_map_qg.sql": {
+    "mtime": 1789973324.2254624,
+    "seen": 1796019529.442467,
+    "ast_hash": "a215b3e9ab0d34f2e77591ffc9f34348",
+    "semantic_hash": "a215b3e9ab0d34f2e77591ffc9f34348"
+  },
+  "models/master_data/m_utm_source_old_new_map.sql": {
+    "mtime": 1789973324.2255886,
+    "seen": 1796019529.4424691,
+    "ast_hash": "6430e6dd53d57596cf8e472205f91420",
+    "semantic_hash": "6430e6dd53d57596cf8e472205f91420"
+  },
+  "models/old_view_store/mart/mv_dc_mb_from_t8_2025.sql": {
+    "mtime": 1789973324.2261863,
+    "seen": 1796019529.442745,
+    "ast_hash": "1f827dee2783bbef1773dcb2a511221d",
+    "semantic_hash": "1f827dee2783bbef1773dcb2a511221d"
+  },
+  "models/old_view_store/mart/mv_dc_mb_from_t8_2025_fix_dc.sql": {
+    "mtime": 1789973324.2264087,
+    "seen": 1796019529.4427469,
+    "ast_hash": "593aa54419e5512ba478a2042a0ac580",
+    "semantic_hash": "593aa54419e5512ba478a2042a0ac580"
+  },
+  "models/old_view_store/mart/mv_lead_mb_from_t8_2025_fix.sql": {
+    "mtime": 1789973324.2267025,
+    "seen": 1796019529.442749,
+    "ast_hash": "d41f3700b79a723471f023d216a98e0a",
+    "semantic_hash": "d41f3700b79a723471f023d216a98e0a"
+  },
+  "models/old_view_store/mart/report_bao_cao_mua_ban_data.sql": {
+    "mtime": 1789973324.2268462,
+    "seen": 1796019529.44275,
+    "ast_hash": "2561b0019160dca0102840c21f7da11c",
+    "semantic_hash": "2561b0019160dca0102840c21f7da11c"
+  },
+  "models/old_view_store/mart/view_crm_line_cancel_upsell.sql": {
+    "mtime": 1789973324.2269807,
+    "seen": 1796019529.442752,
+    "ast_hash": "f48f0049bfd080a66b787c6a5f9ef10d",
+    "semantic_hash": "f48f0049bfd080a66b787c6a5f9ef10d"
+  },
+  "models/old_view_store/mart/view_crm_line_old.sql": {
+    "mtime": 1789973324.2271297,
+    "seen": 1796019529.442754,
+    "ast_hash": "45ef3caf2fd580d3419bbfd71c0dc377",
+    "semantic_hash": "45ef3caf2fd580d3419bbfd71c0dc377"
+  },
+  "models/old_view_store/mart/view_crm_line_old_pr.sql": {
+    "mtime": 1789973324.227283,
+    "seen": 1796019529.442755,
+    "ast_hash": "61164d666e1936111c24846c4f4d3959",
+    "semantic_hash": "61164d666e1936111c24846c4f4d3959"
+  },
+  "models/old_view_store/mart/view_crm_old.sql": {
+    "mtime": 1789973324.2274528,
+    "seen": 1796019529.4427571,
+    "ast_hash": "f1e29ad46af0da68e8803d02d97c3703",
+    "semantic_hash": "f1e29ad46af0da68e8803d02d97c3703"
+  },
+  "models/old_view_store/mart/view_crm_old_pr.sql": {
+    "mtime": 1789973324.227621,
+    "seen": 1796019529.4427578,
+    "ast_hash": "a087eed89343f5b30ed22da94995a8be",
+    "semantic_hash": "a087eed89343f5b30ed22da94995a8be"
+  },
+  "models/old_view_store/mart/view_his_evaluation_doctor_surgery.sql": {
+    "mtime": 1789973324.2277489,
+    "seen": 1796019529.44276,
+    "ast_hash": "540b8add6035d3d21592c9ccabaafeec",
+    "semantic_hash": "540b8add6035d3d21592c9ccabaafeec"
+  },
+  "models/old_view_store/mart/view_his_evaluation_survey.sql": {
+    "mtime": 1789973324.2278562,
+    "seen": 1796019529.442762,
+    "ast_hash": "cbbdffa8a50ca1ff2859c43d848325a4",
+    "semantic_hash": "cbbdffa8a50ca1ff2859c43d848325a4"
+  },
+  "models/old_view_store/mart/view_his_team_service_guarantee_erp.sql": {
+    "mtime": 1789973324.2279663,
+    "seen": 1796019529.442763,
+    "ast_hash": "00e313776a875764e6e28a3f1f5677e7",
+    "semantic_hash": "00e313776a875764e6e28a3f1f5677e7"
+  },
+  "models/old_view_store/mart/view_kangnam_mua_ban_data_202508_fix.sql": {
+    "mtime": 1789973324.2280834,
+    "seen": 1796019529.442765,
+    "ast_hash": "4f6dde2f0d727b882333602db3370552",
+    "semantic_hash": "4f6dde2f0d727b882333602db3370552"
+  },
+  "models/old_view_store/mart/view_kn_change_source.sql": {
+    "mtime": 1789973324.2283006,
+    "seen": 1796019529.4427671,
+    "ast_hash": "0a001d8524eb8759df0bcb74c328198f",
+    "semantic_hash": "0a001d8524eb8759df0bcb74c328198f"
+  },
+  "models/old_view_store/mart/view_ks_crm_line_and_product_trans_field.sql": {
+    "mtime": 1789973324.2284307,
+    "seen": 1796019529.4427688,
+    "ast_hash": "2bbd340543d67d3983b3362bf9670d0b",
+    "semantic_hash": "2bbd340543d67d3983b3362bf9670d0b"
+  },
+  "models/old_view_store/mart/view_stag_crm_line_cross_sale.sql": {
+    "mtime": 1789973324.2286198,
+    "seen": 1796019529.44277,
+    "ast_hash": "9ff10aba031be578b7beff5431fc39d8",
+    "semantic_hash": "9ff10aba031be578b7beff5431fc39d8"
+  },
+  "models/old_view_store/mart/view_stag_discount.sql": {
+    "mtime": 1789973324.228769,
+    "seen": 1796019529.442772,
+    "ast_hash": "645123ceb206c35448989a7ada377849",
+    "semantic_hash": "645123ceb206c35448989a7ada377849"
+  },
+  "models/old_view_store/mart/view_stag_tongquan_khachhang_sm1.sql": {
+    "mtime": 1789973324.2289221,
+    "seen": 1796019529.442774,
+    "ast_hash": "fc15e1ddbd5f917d27763af94b8cad4f",
+    "semantic_hash": "fc15e1ddbd5f917d27763af94b8cad4f"
+  },
+  "models/old_view_store/mart/view_stag_tongquan_khachhang_sm_pr.sql": {
+    "mtime": 1789973324.2290845,
+    "seen": 1796019529.442775,
+    "ast_hash": "fdc0a57ac637b31fefe04c5fc71c1067",
+    "semantic_hash": "fdc0a57ac637b31fefe04c5fc71c1067"
+  },
+  "models/old_view_store/mart/view_tracking_change_source.sql": {
+    "mtime": 1789973324.229205,
+    "seen": 1796019529.4427772,
+    "ast_hash": "473873725b6161e5fe1f73b95586d366",
+    "semantic_hash": "473873725b6161e5fe1f73b95586d366"
+  },
+  "models/report_bc_chi_phi_vtth/int/int_bcvtth_doctor_rate.sql": {
+    "mtime": 1789973324.2299616,
+    "seen": 1796019529.442933,
+    "ast_hash": "0d4b8b72b4afa63bfbb3b0e1d9ea6f15",
+    "semantic_hash": "0d4b8b72b4afa63bfbb3b0e1d9ea6f15"
+  },
+  "models/report_bc_chi_phi_vtth/int/int_bcvtth_service_rate.sql": {
+    "mtime": 1789973324.230079,
+    "seen": 1796019529.442935,
+    "ast_hash": "38087f82291454c2d62893d0fcaf58c2",
+    "semantic_hash": "38087f82291454c2d62893d0fcaf58c2"
+  },
+  "models/report_bc_chi_phi_vtth/int/int_bcvtth_supply_with_cost.sql": {
+    "mtime": 1789973324.2301848,
+    "seen": 1796019529.4429371,
+    "ast_hash": "0171f7ad8da3f5b24cd94c72de4c4c77",
+    "semantic_hash": "0171f7ad8da3f5b24cd94c72de4c4c77"
+  },
+  "models/report_bc_chi_phi_vtth/mart/mart_report_bc_chi_phi_vtth.sql": {
+    "mtime": 1789973324.2303574,
+    "seen": 1796019529.4429388,
+    "ast_hash": "2686da243340420ff2a56e2440e0bd5e",
+    "semantic_hash": "2686da243340420ff2a56e2440e0bd5e"
+  },
+  "models/report_bc_chi_phi_vtth/stg/stg_bcvtth_bom.sql": {
+    "mtime": 1789973324.2309184,
+    "seen": 1796019529.443252,
+    "ast_hash": "9962cdb81ffe3d413e5d1231c18b2b82",
+    "semantic_hash": "9962cdb81ffe3d413e5d1231c18b2b82"
+  },
+  "models/report_bc_chi_phi_vtth/stg/stg_bcvtth_form_supply.sql": {
+    "mtime": 1789973324.2310343,
+    "seen": 1796019529.443254,
+    "ast_hash": "2950d5ada2463a03eddfac1a2eae3191",
+    "semantic_hash": "2950d5ada2463a03eddfac1a2eae3191"
+  },
+  "models/report_bc_chi_phi_vtth/stg/stg_bcvtth_supply_cost.sql": {
+    "mtime": 1789973324.2314959,
+    "seen": 1796019529.4432561,
+    "ast_hash": "d68a63b59c2ff2efc2e3d1e217637a4a",
+    "semantic_hash": "d68a63b59c2ff2efc2e3d1e217637a4a"
+  },
+  "models/report_bc_chi_phi_vtth/stg/stg_bcvtth_team_service.sql": {
+    "mtime": 1789973324.2326326,
+    "seen": 1796019529.443257,
+    "ast_hash": "434ab87f27bcce5776f38d3dfa30a6c3",
+    "semantic_hash": "434ab87f27bcce5776f38d3dfa30a6c3"
+  },
+  "models/report_convert_kangnam/int/rck_chat.sql": {
+    "mtime": 1789973324.2328694,
+    "seen": 1796019529.4432588,
+    "ast_hash": "c7a5868facab1caf05a049c3597ac9e8",
+    "semantic_hash": "c7a5868facab1caf05a049c3597ac9e8"
+  },
+  "models/report_convert_kangnam/int/rck_crm_lead.sql": {
+    "mtime": 1789973324.2330058,
+    "seen": 1796019529.443261,
+    "ast_hash": "3d82388cbc40bd84532f70fd3e3b6c04",
+    "semantic_hash": "3d82388cbc40bd84532f70fd3e3b6c04"
+  },
+  "models/report_convert_kangnam/int/rck_custom_fields.sql": {
+    "mtime": 1789973324.2331216,
+    "seen": 1796019529.443263,
+    "ast_hash": "42d1f57be7505bb33cb70681cdcbb85e",
+    "semantic_hash": "42d1f57be7505bb33cb70681cdcbb85e"
+  },
+  "models/report_convert_kangnam/int/rck_deal.sql": {
+    "mtime": 1789973324.2332644,
+    "seen": 1796019529.443264,
+    "ast_hash": "f9cb28d0f28ab41e567f2b63be0284b4",
+    "semantic_hash": "f9cb28d0f28ab41e567f2b63be0284b4"
+  },
+  "models/report_convert_kangnam/int/rck_dv_moi.sql": {
+    "mtime": 1789973324.233355,
+    "seen": 1796019529.4432662,
+    "ast_hash": "2fff40ac662744a0369ea9b8643a96b7",
+    "semantic_hash": "2fff40ac662744a0369ea9b8643a96b7"
+  },
+  "models/report_convert_kangnam/int/rck_inbox_all.sql": {
+    "mtime": 1789973324.2334502,
+    "seen": 1796019529.443267,
+    "ast_hash": "9c9a7d0dc8b280cb3122c297897fd8d7",
+    "semantic_hash": "9c9a7d0dc8b280cb3122c297897fd8d7"
+  },
+  "models/report_convert_kangnam/int/rck_new_cus.sql": {
+    "mtime": 1789973324.233543,
+    "seen": 1796019529.443269,
+    "ast_hash": "f46c9a9af0f8ce1ddae68a90779a1f20",
+    "semantic_hash": "f46c9a9af0f8ce1ddae68a90779a1f20"
+  },
+  "models/report_convert_kangnam/int/rck_page.sql": {
+    "mtime": 1789973324.2336445,
+    "seen": 1796019529.443271,
+    "ast_hash": "9cb47cbd878f7d0de7b8b16db41aa1be",
+    "semantic_hash": "9cb47cbd878f7d0de7b8b16db41aa1be"
+  },
+  "models/report_convert_kangnam/mart/report_convert_kangnam.sql": {
+    "mtime": 1789973324.233947,
+    "seen": 1796019529.443459,
+    "ast_hash": "98ff5f60894018b357a636dc82a6a04f",
+    "semantic_hash": "98ff5f60894018b357a636dc82a6a04f"
+  },
+  "models/report_convert_kangnam/stag/rck_combine.sql": {
+    "mtime": 1789973324.2341835,
+    "seen": 1796019529.4434612,
+    "ast_hash": "51b9b3375b3f0734d55774e50cf7dc64",
+    "semantic_hash": "51b9b3375b3f0734d55774e50cf7dc64"
+  },
+  "models/report_convert_kangnam/stag/rck_v_dv_moi.sql": {
+    "mtime": 1789973324.2342877,
+    "seen": 1796019529.443462,
+    "ast_hash": "89efaaf83528df026ebc8b38a6143f73",
+    "semantic_hash": "89efaaf83528df026ebc8b38a6143f73"
+  },
+  "models/report_convert_kangnam/stag/rck_v_inbox_all.sql": {
+    "mtime": 1789973324.2343826,
+    "seen": 1796019529.443464,
+    "ast_hash": "fcb563bf52a7ea4bd18312db8247ff38",
+    "semantic_hash": "fcb563bf52a7ea4bd18312db8247ff38"
+  },
+  "models/report_convert_kangnam/stag/rck_v_new_customer.sql": {
+    "mtime": 1789973324.2345223,
+    "seen": 1796019529.443465,
+    "ast_hash": "8ec45eddc3d1de4b12308e2b7a4aeb8d",
+    "semantic_hash": "8ec45eddc3d1de4b12308e2b7a4aeb8d"
+  },
+  "models/report_deposit/int/deposit/dps_ap.sql": {
+    "mtime": 1789973324.2349067,
+    "seen": 1796019529.443467,
+    "ast_hash": "fe0da2e6e06656de6a87c5a0a9939265",
+    "semantic_hash": "fe0da2e6e06656de6a87c5a0a9939265"
+  },
+  "models/report_deposit/int/deposit/dps_capd.sql": {
+    "mtime": 1789973324.235011,
+    "seen": 1796019529.443469,
+    "ast_hash": "081dd270d22bf17f4d26051d62fd39f4",
+    "semantic_hash": "081dd270d22bf17f4d26051d62fd39f4"
+  },
+  "models/report_deposit/int/deposit/dps_cic.sql": {
+    "mtime": 1789973324.2351394,
+    "seen": 1796019529.4434712,
+    "ast_hash": "edbc4f085d3538e3e366a55febc8ce3d",
+    "semantic_hash": "edbc4f085d3538e3e366a55febc8ce3d"
+  },
+  "models/report_deposit/int/deposit/dps_cline.sql": {
+    "mtime": 1789973324.2352474,
+    "seen": 1796019529.443472,
+    "ast_hash": "7519e8e2a7cfc9feef4c8280fd0d6452",
+    "semantic_hash": "7519e8e2a7cfc9feef4c8280fd0d6452"
+  },
+  "models/report_deposit/int/deposit/dps_crm_lead.sql": {
+    "mtime": 1789973324.235361,
+    "seen": 1796019529.4434738,
+    "ast_hash": "c4b937e39ed50c5c9432effaf53b2c88",
+    "semantic_hash": "c4b937e39ed50c5c9432effaf53b2c88"
+  },
+  "models/report_deposit/int/deposit/dps_payment.sql": {
+    "mtime": 1789973324.235471,
+    "seen": 1796019529.443476,
+    "ast_hash": "a5dc26932e60384ecdd6df28a7043aed",
+    "semantic_hash": "a5dc26932e60384ecdd6df28a7043aed"
+  },
+  "models/report_deposit/int/deposit/dps_smarw.sql": {
+    "mtime": 1789973324.2355704,
+    "seen": 1796019529.443477,
+    "ast_hash": "9113737ff02bee6324a724e379ece6fb",
+    "semantic_hash": "9113737ff02bee6324a724e379ece6fb"
+  },
+  "models/report_deposit/int/deposit/dps_source.sql": {
+    "mtime": 1789973324.2356665,
+    "seen": 1796019529.443479,
+    "ast_hash": "253be34b435b241f137240d036425ddb",
+    "semantic_hash": "253be34b435b241f137240d036425ddb"
+  },
+  "models/report_deposit/int/deposit/dps_tv.sql": {
+    "mtime": 1789973324.2357607,
+    "seen": 1796019529.4434812,
+    "ast_hash": "9672e6f5a660533e974a5f07ab74294c",
+    "semantic_hash": "9672e6f5a660533e974a5f07ab74294c"
+  },
+  "models/report_deposit/mart/deposit/report_dps_deposit.sql": {
+    "mtime": 1789973324.2360492,
+    "seen": 1796019529.4434822,
+    "ast_hash": "41d97a248695da9115c92701aa0ba3aa",
+    "semantic_hash": "41d97a248695da9115c92701aa0ba3aa"
+  },
+  "models/report_deposit/mart/deposit/report_dps_revenue_after_service.sql": {
+    "mtime": 1789973324.2361794,
+    "seen": 1796019529.4434838,
+    "ast_hash": "4ddbf7a70e5a04fc3f92d377c3abc510",
+    "semantic_hash": "4ddbf7a70e5a04fc3f92d377c3abc510"
+  },
+  "models/report_deposit/mart/deposit/report_dps_revenue_before_service.sql": {
+    "mtime": 1789973324.2362964,
+    "seen": 1796019529.443485,
+    "ast_hash": "f1be5f1878e610260193d5da1c826b78",
+    "semantic_hash": "f1be5f1878e610260193d5da1c826b78"
+  },
+  "models/report_deposit/stg/deposit/stag_dps_combine_payment_and_transfer.sql": {
+    "mtime": 1789973324.2367272,
+    "seen": 1796019529.4436412,
+    "ast_hash": "a2817f7593d46ebaeee3f98cff9d84c1",
+    "semantic_hash": "a2817f7593d46ebaeee3f98cff9d84c1"
+  },
+  "models/report_deposit/stg/deposit/stag_dps_combine_walkin.sql": {
+    "mtime": 1789973324.2368398,
+    "seen": 1796019529.4436429,
+    "ast_hash": "b8b44a13a318c03d0cb07b06d5dd2e1f",
+    "semantic_hash": "b8b44a13a318c03d0cb07b06d5dd2e1f"
+  },
+  "models/report_deposit/stg/deposit/stag_dps_mapping.sql": {
+    "mtime": 1789973324.2369425,
+    "seen": 1796019529.443645,
+    "ast_hash": "ec6cb276afaa2458d485e5d6a588aaaf",
+    "semantic_hash": "ec6cb276afaa2458d485e5d6a588aaaf"
+  },
+  "models/report_deposit/stg/deposit/stag_dps_transfer_revenue_service.sql": {
+    "mtime": 1789973324.2370956,
+    "seen": 1796019529.443646,
+    "ast_hash": "93eabf8dbe8adc8f97d0e09783ed9b49",
+    "semantic_hash": "93eabf8dbe8adc8f97d0e09783ed9b49"
+  },
+  "models/report_erp_source_change/int/int_resc_employees_matched.sql": {
+    "mtime": 1789973324.2374,
+    "seen": 1796019529.443648,
+    "ast_hash": "a629441574b6fd9b55ad95dfd72ca4a5",
+    "semantic_hash": "a629441574b6fd9b55ad95dfd72ca4a5"
+  },
+  "models/report_erp_source_change/int/int_resc_first_payment.sql": {
+    "mtime": 1789973324.2375174,
+    "seen": 1796019529.44365,
+    "ast_hash": "0596db05348e117cf88647b816d3823a",
+    "semantic_hash": "0596db05348e117cf88647b816d3823a"
+  },
+  "models/report_erp_source_change/int/int_resc_leads_filtered.sql": {
+    "mtime": 1789973324.237623,
+    "seen": 1796019529.4436522,
+    "ast_hash": "e1f37b5f1cfb88530206fbe4e2bfcb80",
+    "semantic_hash": "e1f37b5f1cfb88530206fbe4e2bfcb80"
+  },
+  "models/report_erp_source_change/int/int_resc_payment_transfer_base.sql": {
+    "mtime": 1789973324.2377267,
+    "seen": 1796019529.443653,
+    "ast_hash": "d7a3b414a58d7849a6303a7ea3f994d2",
+    "semantic_hash": "d7a3b414a58d7849a6303a7ea3f994d2"
+  },
+  "models/report_erp_source_change/int/int_resc_source_changes.sql": {
+    "mtime": 1789973324.2378302,
+    "seen": 1796019529.443655,
+    "ast_hash": "47db49d157a601ac25d994be743ae22e",
+    "semantic_hash": "47db49d157a601ac25d994be743ae22e"
+  },
+  "models/report_erp_source_change/int/int_resc_trans_fields.sql": {
+    "mtime": 1789973324.2379758,
+    "seen": 1796019529.443656,
+    "ast_hash": "673f0ea770c16573e6d7201d10aa80c2",
+    "semantic_hash": "673f0ea770c16573e6d7201d10aa80c2"
+  },
+  "models/report_erp_source_change/mart/mart_resc_report.sql": {
+    "mtime": 1789973324.2381551,
+    "seen": 1796019529.4436579,
+    "ast_hash": "6c70a69f326521360b89989f12d1f647",
+    "semantic_hash": "6c70a69f326521360b89989f12d1f647"
+  },
+  "models/report_erp_source_change/stg/stg_resc_crm_lead.sql": {
+    "mtime": 1789973324.2384515,
+    "seen": 1796019529.443848,
+    "ast_hash": "3b9c8f31aea353412ec7bb82a84b6ecc",
+    "semantic_hash": "3b9c8f31aea353412ec7bb82a84b6ecc"
+  },
+  "models/report_erp_source_change/stg/stg_resc_employees.sql": {
+    "mtime": 1789973324.2386384,
+    "seen": 1796019529.4438488,
+    "ast_hash": "3e86c09e2f5c8173cdd55b035c6409ac",
+    "semantic_hash": "3e86c09e2f5c8173cdd55b035c6409ac"
+  },
+  "models/report_erp_source_change/stg/stg_resc_m_res_company.sql": {
+    "mtime": 1789973324.2387335,
+    "seen": 1796019529.443851,
+    "ast_hash": "3ef0a511664b0a208e6ae55abd261ee0",
+    "semantic_hash": "3ef0a511664b0a208e6ae55abd261ee0"
+  },
+  "models/report_erp_source_change/stg/stg_resc_mail_message.sql": {
+    "mtime": 1789973324.2388372,
+    "seen": 1796019529.4438531,
+    "ast_hash": "ba2e72fce28258f339d8db7ec4a91adf",
+    "semantic_hash": "ba2e72fce28258f339d8db7ec4a91adf"
+  },
+  "models/report_erp_source_change/stg/stg_resc_payment_transfer.sql": {
+    "mtime": 1789973324.2389426,
+    "seen": 1796019529.443854,
+    "ast_hash": "6a7158045ea8933e6707f6c94206842b",
+    "semantic_hash": "6a7158045ea8933e6707f6c94206842b"
+  },
+  "models/report_erp_source_change/stg/stg_resc_products.sql": {
+    "mtime": 1789973324.239047,
+    "seen": 1796019529.4438558,
+    "ast_hash": "2f277346b54b6c5f5d78b974d103bb9b",
+    "semantic_hash": "2f277346b54b6c5f5d78b974d103bb9b"
+  },
+  "models/report_erp_source_change/stg/stg_resc_res_brand.sql": {
+    "mtime": 1789973324.239158,
+    "seen": 1796019529.443857,
+    "ast_hash": "cf1ea957c2b3ca764ed60d36e2651eab",
+    "semantic_hash": "cf1ea957c2b3ca764ed60d36e2651eab"
+  },
+  "models/report_erp_source_change/stg/stg_resc_sources.sql": {
+    "mtime": 1789973324.2392564,
+    "seen": 1796019529.4438589,
+    "ast_hash": "eb2b9a2b417700416597e5d8acb0d25b",
+    "semantic_hash": "eb2b9a2b417700416597e5d8acb0d25b"
+  },
+  "models/report_erp_source_change/stg/stg_resc_trans_field.sql": {
+    "mtime": 1789973324.2393477,
+    "seen": 1796019529.443861,
+    "ast_hash": "febd293a8e60fc54a9cda944e98cd3a0",
+    "semantic_hash": "febd293a8e60fc54a9cda944e98cd3a0"
+  },
+  "models/report_hh_revenue/int/rhh_ehc_payment_service.sql": {
+    "mtime": 1789973324.2396421,
+    "seen": 1796019529.4438632,
+    "ast_hash": "6fcb39acc7c917c8974dd7e8cf6b6b93",
+    "semantic_hash": "6fcb39acc7c917c8974dd7e8cf6b6b93"
+  },
+  "models/report_hh_revenue/stag/rhh_doanh_so_lgbt.sql": {
+    "mtime": 1789973324.2399068,
+    "seen": 1796019529.44403,
+    "ast_hash": "4e6e116232a3ecb3e4e7680c66cb7e70",
+    "semantic_hash": "4e6e116232a3ecb3e4e7680c66cb7e70"
+  },
+  "models/report_hh_revenue/stag/rhh_doanh_so_pttm.sql": {
+    "mtime": 1789973324.2400088,
+    "seen": 1796019529.444032,
+    "ast_hash": "9bc093d3c738de72143f8434bc4fee63",
+    "semantic_hash": "9bc093d3c738de72143f8434bc4fee63"
+  },
+  "models/report_hh_revenue/stag/rhh_doanh_so_tpm.sql": {
+    "mtime": 1789973324.2401252,
+    "seen": 1796019529.444034,
+    "ast_hash": "6e9d50f9126d03c08b49a45c3e07d12d",
+    "semantic_hash": "6e9d50f9126d03c08b49a45c3e07d12d"
+  },
+  "models/report_hh_sale_online/int/hso_cline.sql": {
+    "mtime": 1789973324.2403483,
+    "seen": 1796019529.444035,
+    "ast_hash": "defcb2a54539e9956e80ea230789b0ac",
+    "semantic_hash": "defcb2a54539e9956e80ea230789b0ac"
+  },
+  "models/report_hh_sale_online/int/hso_company.sql": {
+    "mtime": 1789973324.2404373,
+    "seen": 1796019529.4440372,
+    "ast_hash": "2b90aadf07cf4c2b99ba22692af34cae",
+    "semantic_hash": "2b90aadf07cf4c2b99ba22692af34cae"
+  },
+  "models/report_hh_sale_online/int/hso_contact.sql": {
+    "mtime": 1789973324.240529,
+    "seen": 1796019529.4440389,
+    "ast_hash": "2acad0a393de9b3e09303f639d0a28ba",
+    "semantic_hash": "2acad0a393de9b3e09303f639d0a28ba"
+  },
+  "models/report_hh_sale_online/int/hso_country_state.sql": {
+    "mtime": 1789973324.2406228,
+    "seen": 1796019529.4440398,
+    "ast_hash": "e037aa2ec42050ad6c6952f2f32e9948",
+    "semantic_hash": "e037aa2ec42050ad6c6952f2f32e9948"
+  },
+  "models/report_hh_sale_online/int/hso_ehc_payment.sql": {
+    "mtime": 1789973324.2407176,
+    "seen": 1796019529.444042,
+    "ast_hash": "4b343665c2f061b08e8ac5281b313fb1",
+    "semantic_hash": "4b343665c2f061b08e8ac5281b313fb1"
+  },
+  "models/report_hh_sale_online/int/hso_lead.sql": {
+    "mtime": 1789973324.240812,
+    "seen": 1796019529.444044,
+    "ast_hash": "44ef6141e03ef4e4dd3e114c9d7f3361",
+    "semantic_hash": "44ef6141e03ef4e4dd3e114c9d7f3361"
+  },
+  "models/report_hh_sale_online/int/hso_payment.sql": {
+    "mtime": 1789973324.240905,
+    "seen": 1796019529.444046,
+    "ast_hash": "3f7063c5a52f89f0e32fe02d5f29028d",
+    "semantic_hash": "3f7063c5a52f89f0e32fe02d5f29028d"
+  },
+  "models/report_hh_sale_online/int/hso_se.sql": {
+    "mtime": 1789973324.2409952,
+    "seen": 1796019529.4440472,
+    "ast_hash": "ee35c6428753142caae92c755d59f45d",
+    "semantic_hash": "ee35c6428753142caae92c755d59f45d"
+  },
+  "models/report_hh_sale_online/mart/report_hh_sale_online.sql": {
+    "mtime": 1789973324.241248,
+    "seen": 1796019529.4442399,
+    "ast_hash": "7604d9a6936c9d47227b0872c3b21b1b",
+    "semantic_hash": "7604d9a6936c9d47227b0872c3b21b1b"
+  },
+  "models/report_hh_sale_online/stag/hso_combine.sql": {
+    "mtime": 1789973324.241425,
+    "seen": 1796019529.4442408,
+    "ast_hash": "bd5e80768254570a5454eaad56a04d5d",
+    "semantic_hash": "bd5e80768254570a5454eaad56a04d5d"
+  },
+  "models/report_hqcd_page/int/int_rhp_page_cost.sql": {
+    "mtime": 1789973324.2418242,
+    "seen": 1796019529.4442492,
+    "ast_hash": "f01af2d7565c56264b78f403410bb1eb",
+    "semantic_hash": "f01af2d7565c56264b78f403410bb1eb"
+  },
+  "models/report_hqcd_page/int/int_rhp_page_deal.sql": {
+    "mtime": 1789973324.2419245,
+    "seen": 1796019529.44425,
+    "ast_hash": "27beafa0f23f3c02ef8f98df861ee237",
+    "semantic_hash": "27beafa0f23f3c02ef8f98df861ee237"
+  },
+  "models/report_hqcd_page/int/int_rhp_page_ds.sql": {
+    "mtime": 1789973324.2420971,
+    "seen": 1796019529.444252,
+    "ast_hash": "357f31dca04fdf5bb38ddf6d5093d945",
+    "semantic_hash": "357f31dca04fdf5bb38ddf6d5093d945"
+  },
+  "models/report_hqcd_page/int/int_rhp_page_inbox.sql": {
+    "mtime": 1789973324.2421916,
+    "seen": 1796019529.444253,
+    "ast_hash": "6dd876cd03c24d6b522c45f61b32e935",
+    "semantic_hash": "6dd876cd03c24d6b522c45f61b32e935"
+  },
+  "models/report_hqcd_page/int/int_rhp_page_lead.sql": {
+    "mtime": 1789973324.242292,
+    "seen": 1796019529.4442549,
+    "ast_hash": "d7d77d6a398062f374c2bd2feb9da888",
+    "semantic_hash": "d7d77d6a398062f374c2bd2feb9da888"
+  },
+  "models/report_hqcd_page/mart/mart_rhp_page.sql": {
+    "mtime": 1789973324.2424545,
+    "seen": 1796019529.444257,
+    "ast_hash": "a427e1ebb2407b7e9a2d34e7ce50ea67",
+    "semantic_hash": "a427e1ebb2407b7e9a2d34e7ce50ea67"
+  },
+  "models/report_hqcd_page/stg/stg_rhp_mv_cline.sql": {
+    "mtime": 1789973324.2427406,
+    "seen": 1796019529.444423,
+    "ast_hash": "71575fa3701cbf0e2c39fded1d27900c",
+    "semantic_hash": "71575fa3701cbf0e2c39fded1d27900c"
+  },
+  "models/report_hqcd_page/stg/stg_rhp_mv_ecl.sql": {
+    "mtime": 1789973324.2429392,
+    "seen": 1796019529.4444249,
+    "ast_hash": "710eb8c3c68d9873467d7d24b8567c79",
+    "semantic_hash": "710eb8c3c68d9873467d7d24b8567c79"
+  },
+  "models/report_hqcd_page/stg/stg_rhp_mv_lead_mb.sql": {
+    "mtime": 1789973324.2431152,
+    "seen": 1796019529.444426,
+    "ast_hash": "e2cd99404c007b6068ac18e4b343016c",
+    "semantic_hash": "e2cd99404c007b6068ac18e4b343016c"
+  },
+  "models/report_hqcd_page/stg/stg_rhp_page_service_map.sql": {
+    "mtime": 1789973324.2432187,
+    "seen": 1796019529.444428,
+    "ast_hash": "6c0f19867169fd645ea353c8d86f760f",
+    "semantic_hash": "6c0f19867169fd645ea353c8d86f760f"
+  },
+  "models/report_hqcd_page/stg/stg_rhp_product_ctg_map.sql": {
+    "mtime": 1789973324.2433202,
+    "seen": 1796019529.44443,
+    "ast_hash": "d04669f18ea27e4e60ca9531fd8a4d2b",
+    "semantic_hash": "d04669f18ea27e4e60ca9531fd8a4d2b"
+  },
+  "models/report_kn_sale_online/int/kn_sale_online/kso_cline.sql": {
+    "mtime": 1789973324.24361,
+    "seen": 1796019529.444431,
+    "ast_hash": "4f81dbef437550e96f9b590e2c5ae382",
+    "semantic_hash": "4f81dbef437550e96f9b590e2c5ae382"
+  },
+  "models/report_kn_sale_online/int/kn_sale_online/kso_cline_product.sql": {
+    "mtime": 1789973324.2437146,
+    "seen": 1796019529.444433,
+    "ast_hash": "7b25c7cbec0ec8a690c2eaa6d2889171",
+    "semantic_hash": "7b25c7cbec0ec8a690c2eaa6d2889171"
+  },
+  "models/report_kn_sale_online/int/kn_sale_online/kso_company.sql": {
+    "mtime": 1789973324.2438197,
+    "seen": 1796019529.444435,
+    "ast_hash": "20fba13be18e080f01999ca0013f6707",
+    "semantic_hash": "20fba13be18e080f01999ca0013f6707"
+  },
+  "models/report_kn_sale_online/int/kn_sale_online/kso_country_state.sql": {
+    "mtime": 1789973324.243922,
+    "seen": 1796019529.444436,
+    "ast_hash": "c159cfcc79a18b450d605c2edf7ebda1",
+    "semantic_hash": "c159cfcc79a18b450d605c2edf7ebda1"
+  },
+  "models/report_kn_sale_online/int/kn_sale_online/kso_crm_lead.sql": {
+    "mtime": 1789973324.2440152,
+    "seen": 1796019529.444438,
+    "ast_hash": "adf37a05cf5356b77185d9a0342fe993",
+    "semantic_hash": "adf37a05cf5356b77185d9a0342fe993"
+  },
+  "models/report_kn_sale_online/int/kn_sale_online/kso_crm_stage.sql": {
+    "mtime": 1789973324.2441053,
+    "seen": 1796019529.4444401,
+    "ast_hash": "5644fc36a1277d7c5e08ef4080f22899",
+    "semantic_hash": "5644fc36a1277d7c5e08ef4080f22899"
+  },
+  "models/report_kn_sale_online/int/kn_sale_online/kso_employees.sql": {
+    "mtime": 1789973324.2442071,
+    "seen": 1796019529.444441,
+    "ast_hash": "32265a47a2e32d5b255e9642796759a4",
+    "semantic_hash": "32265a47a2e32d5b255e9642796759a4"
+  },
+  "models/report_kn_sale_online/int/kn_sale_online/kso_page.sql": {
+    "mtime": 1789973324.2443092,
+    "seen": 1796019529.444443,
+    "ast_hash": "f1a18d45e32897ba42b330d109071af9",
+    "semantic_hash": "f1a18d45e32897ba42b330d109071af9"
+  },
+  "models/report_kn_sale_online/int/kn_sale_online/kso_product.sql": {
+    "mtime": 1789973324.2444077,
+    "seen": 1796019529.444444,
+    "ast_hash": "d83670da7efaee8052a1c09b1d8c47a9",
+    "semantic_hash": "d83670da7efaee8052a1c09b1d8c47a9"
+  },
+  "models/report_kn_sale_online/int/kn_sale_online/kso_source.sql": {
+    "mtime": 1789973324.2445009,
+    "seen": 1796019529.4444458,
+    "ast_hash": "0b100f7c56cc664658522961c1ab89f5",
+    "semantic_hash": "0b100f7c56cc664658522961c1ab89f5"
+  },
+  "models/report_kn_sale_online/int/kn_sale_online/kso_spt.sql": {
+    "mtime": 1789973324.2445986,
+    "seen": 1796019529.444448,
+    "ast_hash": "92a80866633c8702403b0bff2475e740",
+    "semantic_hash": "92a80866633c8702403b0bff2475e740"
+  },
+  "models/report_kn_sale_online/mart/report_kn_sale_online.sql": {
+    "mtime": 1789973324.24486,
+    "seen": 1796019529.444449,
+    "ast_hash": "3da83001b42b1b9fd474ca3c5f1d4197",
+    "semantic_hash": "3da83001b42b1b9fd474ca3c5f1d4197"
+  },
+  "models/report_kn_sale_online/stg/kn_sale_online/stg_kso_bk.sql": {
+    "mtime": 1789973324.2450864,
+    "seen": 1796019529.444451,
+    "ast_hash": "b35a49f7fb86bc6d9ad55141c9c6a877",
+    "semantic_hash": "b35a49f7fb86bc6d9ad55141c9c6a877"
+  },
+  "models/report_kn_sale_online/stg/kn_sale_online/stg_kso_dc.sql": {
+    "mtime": 1789973324.2451935,
+    "seen": 1796019529.444452,
+    "ast_hash": "da06b97fe8240644c1b9be7723cee944",
+    "semantic_hash": "da06b97fe8240644c1b9be7723cee944"
+  },
+  "models/report_kn_sale_online/stg/kn_sale_online/stg_kso_ds.sql": {
+    "mtime": 1789973324.2453544,
+    "seen": 1796019529.444454,
+    "ast_hash": "9b4b7453342964006b54bdcba73e37b8",
+    "semantic_hash": "9b4b7453342964006b54bdcba73e37b8"
+  },
+  "models/report_kn_sale_online/stg/kn_sale_online/stg_kso_hl.sql": {
+    "mtime": 1789973324.2455566,
+    "seen": 1796019529.444455,
+    "ast_hash": "9d919606289fa20493aff1a705227ad6",
+    "semantic_hash": "9d919606289fa20493aff1a705227ad6"
+  },
+  "models/report_kn_sale_online/stg/kn_sale_online/stg_kso_lead.sql": {
+    "mtime": 1789973324.2456727,
+    "seen": 1796019529.444457,
+    "ast_hash": "966a2c763110ecb5d225898b44f20050",
+    "semantic_hash": "966a2c763110ecb5d225898b44f20050"
+  },
+  "models/report_kn_sale_online/stg/kn_sale_online/stg_kso_map.sql": {
+    "mtime": 1789973324.2457793,
+    "seen": 1796019529.444459,
+    "ast_hash": "cdd6cdc942b1841e423d8febe7e91b5c",
+    "semantic_hash": "cdd6cdc942b1841e423d8febe7e91b5c"
+  },
+  "models/report_kn_sale_online/stg/kn_sale_online/stg_kso_tc.sql": {
+    "mtime": 1789973324.2458766,
+    "seen": 1796019529.44446,
+    "ast_hash": "43b347ef2cf2f8bf64bf85df0c77bf23",
+    "semantic_hash": "43b347ef2cf2f8bf64bf85df0c77bf23"
+  },
+  "models/report_kn_sale_online/stg/kn_sale_online/stg_kso_tongquan_kh_sm.sql": {
+    "mtime": 1789973324.245984,
+    "seen": 1796019529.444462,
+    "ast_hash": "9075d0022d13c5473fa441d6980ef058",
+    "semantic_hash": "9075d0022d13c5473fa441d6980ef058"
+  },
+  "models/report_kn_tele_transfer/int/ktt_ad_page.sql": {
+    "mtime": 1789973324.246407,
+    "seen": 1796019529.444463,
+    "ast_hash": "e444ab0ac5c187c3cd3e3bd4a1890fa7",
+    "semantic_hash": "e444ab0ac5c187c3cd3e3bd4a1890fa7"
+  },
+  "models/report_kn_tele_transfer/int/ktt_cline.sql": {
+    "mtime": 1789973324.2464998,
+    "seen": 1796019529.444465,
+    "ast_hash": "1485d4efce2b3120dfd5db2eab01cb24",
+    "semantic_hash": "1485d4efce2b3120dfd5db2eab01cb24"
+  },
+  "models/report_kn_tele_transfer/int/ktt_company.sql": {
+    "mtime": 1789973324.246584,
+    "seen": 1796019529.4444659,
+    "ast_hash": "a23bc88c9fa7ed494cc62e24fd0977a0",
+    "semantic_hash": "a23bc88c9fa7ed494cc62e24fd0977a0"
+  },
+  "models/report_kn_tele_transfer/int/ktt_contact.sql": {
+    "mtime": 1789973324.2466683,
+    "seen": 1796019529.444468,
+    "ast_hash": "439efd24fd3ced9e1f845165be9a6428",
+    "semantic_hash": "439efd24fd3ced9e1f845165be9a6428"
+  },
+  "models/report_kn_tele_transfer/int/ktt_country_state.sql": {
+    "mtime": 1789973324.2467563,
+    "seen": 1796019529.44447,
+    "ast_hash": "1d4f62275863eb523397cbfa9deee7b0",
+    "semantic_hash": "1d4f62275863eb523397cbfa9deee7b0"
+  },
+  "models/report_kn_tele_transfer/int/ktt_deal.sql": {
+    "mtime": 1789973324.246844,
+    "seen": 1796019529.444472,
+    "ast_hash": "3742d27e852461d16f1c67211f0e4bdc",
+    "semantic_hash": "3742d27e852461d16f1c67211f0e4bdc"
+  },
+  "models/report_kn_tele_transfer/int/ktt_first_headsale.sql": {
+    "mtime": 1789973324.246935,
+    "seen": 1796019529.444473,
+    "ast_hash": "bdb7c67538b642df388543340fe42028",
+    "semantic_hash": "bdb7c67538b642df388543340fe42028"
+  },
+  "models/report_kn_tele_transfer/int/ktt_lead.sql": {
+    "mtime": 1789973324.2470174,
+    "seen": 1796019529.444475,
+    "ast_hash": "1c4bf00f12867496b5e902252d333f0b",
+    "semantic_hash": "1c4bf00f12867496b5e902252d333f0b"
+  },
+  "models/report_kn_tele_transfer/int/ktt_payment.sql": {
+    "mtime": 1789973324.2471,
+    "seen": 1796019529.444476,
+    "ast_hash": "292249299ac060d61853b94509aaf64f",
+    "semantic_hash": "292249299ac060d61853b94509aaf64f"
+  },
+  "models/report_kn_tele_transfer/int/ktt_se.sql": {
+    "mtime": 1789973324.247332,
+    "seen": 1796019529.444478,
+    "ast_hash": "daeecf378924e4e9260f297fcee0433d",
+    "semantic_hash": "daeecf378924e4e9260f297fcee0433d"
+  },
+  "models/report_kn_tele_transfer/mart/report_kn_tele_transfer.sql": {
+    "mtime": 1789973324.247588,
+    "seen": 1796019529.4446342,
+    "ast_hash": "725520a7c1484029a198e9c6660b8ed8",
+    "semantic_hash": "725520a7c1484029a198e9c6660b8ed8"
+  },
+  "models/report_kn_tele_transfer/stag/ktt_combine.sql": {
+    "mtime": 1789973324.247736,
+    "seen": 1796019529.444635,
+    "ast_hash": "cc0d34db18553bc8d71995c1303b08a9",
+    "semantic_hash": "cc0d34db18553bc8d71995c1303b08a9"
+  },
+  "models/report_marketing_kn_dvda/int/int_rmkd_bk.sql": {
+    "mtime": 1789973324.2479594,
+    "seen": 1796019529.4446368,
+    "ast_hash": "44aa3b862ab8aacfdb1a41d05cca5426",
+    "semantic_hash": "44aa3b862ab8aacfdb1a41d05cca5426"
+  },
+  "models/report_marketing_kn_dvda/int/int_rmkd_cfb.sql": {
+    "mtime": 1789973324.2480595,
+    "seen": 1796019529.444639,
+    "ast_hash": "9e1a076ddb9a8cf60774b9ec94c410ee",
+    "semantic_hash": "9e1a076ddb9a8cf60774b9ec94c410ee"
+  },
+  "models/report_marketing_kn_dvda/int/int_rmkd_dc.sql": {
+    "mtime": 1789973324.2481577,
+    "seen": 1796019529.44464,
+    "ast_hash": "e9e7fd7f7d29187905bb30fa1ab5f332",
+    "semantic_hash": "e9e7fd7f7d29187905bb30fa1ab5f332"
+  },
+  "models/report_marketing_kn_dvda/int/int_rmkd_ds.sql": {
+    "mtime": 1789973324.2482548,
+    "seen": 1796019529.444642,
+    "ast_hash": "9b36d972fd6eef2692a1525d3f751d01",
+    "semantic_hash": "9b36d972fd6eef2692a1525d3f751d01"
+  },
+  "models/report_marketing_kn_dvda/int/int_rmkd_hl.sql": {
+    "mtime": 1789973324.2483528,
+    "seen": 1796019529.4446442,
+    "ast_hash": "ea5296cfb1219951fe9fd3ad57eb4ec1",
+    "semantic_hash": "ea5296cfb1219951fe9fd3ad57eb4ec1"
+  },
+  "models/report_marketing_kn_dvda/int/int_rmkd_inbox.sql": {
+    "mtime": 1789973324.2484627,
+    "seen": 1796019529.4446452,
+    "ast_hash": "2654f8fb1865364a5fb2e86036b9c68a",
+    "semantic_hash": "2654f8fb1865364a5fb2e86036b9c68a"
+  },
+  "models/report_marketing_kn_dvda/int/int_rmkd_lead.sql": {
+    "mtime": 1789973324.2485645,
+    "seen": 1796019529.4446468,
+    "ast_hash": "fc4f599ab17e7ea1d1c37dcc98bc4ed8",
+    "semantic_hash": "fc4f599ab17e7ea1d1c37dcc98bc4ed8"
+  },
+  "models/report_marketing_kn_dvda/int/int_rmkd_tc.sql": {
+    "mtime": 1789973324.248673,
+    "seen": 1796019529.444648,
+    "ast_hash": "76ea512f2ab8dc311f706df4a3b1040d",
+    "semantic_hash": "76ea512f2ab8dc311f706df4a3b1040d"
+  },
+  "models/report_marketing_kn_dvda/mart/mart_rmkd_dvda.sql": {
+    "mtime": 1789973324.248836,
+    "seen": 1796019529.44465,
+    "ast_hash": "734f8c96f20fc2d70d75fdd5b93b0441",
+    "semantic_hash": "734f8c96f20fc2d70d75fdd5b93b0441"
+  },
+  "models/report_marketing_kn_dvda/stg/stg_rmkd_cline.sql": {
+    "mtime": 1789973324.2490911,
+    "seen": 1796019529.4448042,
+    "ast_hash": "0b4f84262e1ca69ea8339949d3e9ad11",
+    "semantic_hash": "0b4f84262e1ca69ea8339949d3e9ad11"
+  },
+  "models/report_marketing_kn_dvda/stg/stg_rmkd_ecl.sql": {
+    "mtime": 1789973324.249213,
+    "seen": 1796019529.4448059,
+    "ast_hash": "fae87bbaedb7cd5af0c44a3e287dbfa8",
+    "semantic_hash": "fae87bbaedb7cd5af0c44a3e287dbfa8"
+  },
+  "models/report_marketing_kn_dvda/stg/stg_rmkd_fb_insight_v1.sql": {
+    "mtime": 1789973324.2494411,
+    "seen": 1796019529.444808,
+    "ast_hash": "d264768f8acc775d10d17f39c078059a",
+    "semantic_hash": "d264768f8acc775d10d17f39c078059a"
+  },
+  "models/report_marketing_kn_dvda/stg/stg_rmkd_fb_insight_v2.sql": {
+    "mtime": 1789973324.24969,
+    "seen": 1796019529.444809,
+    "ast_hash": "b33bbe027fee9583928a5900e8c54ad4",
+    "semantic_hash": "b33bbe027fee9583928a5900e8c54ad4"
+  },
+  "models/report_marketing_kn_dvda/stg/stg_rmkd_fb_insight_v3.sql": {
+    "mtime": 1789973324.24987,
+    "seen": 1796019529.444811,
+    "ast_hash": "21c4367c606fc4dbc081423bae4580bf",
+    "semantic_hash": "21c4367c606fc4dbc081423bae4580bf"
+  },
+  "models/report_marketing_kn_dvda_tq/mart/mart_rmkdt_chi_tieu.sql": {
+    "mtime": 1789973324.2501056,
+    "seen": 1796019529.444813,
+    "ast_hash": "e9db7cd37e85bff2c4bb9fb3a223a927",
+    "semantic_hash": "e9db7cd37e85bff2c4bb9fb3a223a927"
+  },
+  "models/report_marketing_kn_dvda_tq/mart/mart_rmkdt_dspq.sql": {
+    "mtime": 1789973324.250207,
+    "seen": 1796019529.444814,
+    "ast_hash": "9c341ec2c037069b6da1ce7f54ee9f25",
+    "semantic_hash": "9c341ec2c037069b6da1ce7f54ee9f25"
+  },
+  "models/report_marketing_kn_dvda_tq/mart/mart_rmkdt_m_res_company.sql": {
+    "mtime": 1789973324.2503023,
+    "seen": 1796019529.4448159,
+    "ast_hash": "7ee549d7a80004f9f28d75955179870c",
+    "semantic_hash": "7ee549d7a80004f9f28d75955179870c"
+  },
+  "models/report_marketing_kn_dvda_tq/mart/mart_rmkdt_smpq.sql": {
+    "mtime": 1789973324.2504835,
+    "seen": 1796019529.4448168,
+    "ast_hash": "57b20b5b68d789aff85bea7a18ff783b",
+    "semantic_hash": "57b20b5b68d789aff85bea7a18ff783b"
+  },
+  "models/report_phone_call_after_service/int/int_rpcas_ps.sql": {
+    "mtime": 1789973324.2507946,
+    "seen": 1796019529.444959,
+    "ast_hash": "5c09da530ae9bae3bdac89b134c0ab63",
+    "semantic_hash": "5c09da530ae9bae3bdac89b134c0ab63"
+  },
+  "models/report_phone_call_after_service/mart/report_rpcas_phone_call_final.sql": {
+    "mtime": 1789973324.2510417,
+    "seen": 1796019529.444961,
+    "ast_hash": "d64d6d565b2fc22b6de794b5b70f4f28",
+    "semantic_hash": "d64d6d565b2fc22b6de794b5b70f4f28"
+  },
+  "models/report_phone_call_after_service/stg/stg_rpcas_crm_line_info.sql": {
+    "mtime": 1789973324.2514524,
+    "seen": 1796019529.445271,
+    "ast_hash": "325dff228b174c8b7ee2f7d4324ec4f2",
+    "semantic_hash": "325dff228b174c8b7ee2f7d4324ec4f2"
+  },
+  "models/report_phone_call_after_service/stg/stg_rpcas_crm_line_product_info.sql": {
+    "mtime": 1789973324.2515552,
+    "seen": 1796019529.4452732,
+    "ast_hash": "b5dcd22978e1103f29f86de2092fde27",
+    "semantic_hash": "b5dcd22978e1103f29f86de2092fde27"
+  },
+  "models/report_phone_call_after_service/stg/stg_rpcas_data_pk.sql": {
+    "mtime": 1789973324.251662,
+    "seen": 1796019529.445274,
+    "ast_hash": "2f4b4462380921b0c6b5f74a117297bb",
+    "semantic_hash": "2f4b4462380921b0c6b5f74a117297bb"
+  },
+  "models/report_phone_call_after_service/stg/stg_rpcas_data_tk.sql": {
+    "mtime": 1789973324.2517676,
+    "seen": 1796019529.445276,
+    "ast_hash": "827ae38b26ea97d48b6142dd99c4c50f",
+    "semantic_hash": "827ae38b26ea97d48b6142dd99c4c50f"
+  },
+  "models/report_phone_call_after_service/stg/stg_rpcas_phone_call_history.sql": {
+    "mtime": 1789973324.2518754,
+    "seen": 1796019529.445277,
+    "ast_hash": "842ca2049eb1f5467d390692a21f6046",
+    "semantic_hash": "842ca2049eb1f5467d390692a21f6046"
+  },
+  "models/report_portal_usage/int/int_rpu_employees.sql": {
+    "mtime": 1789973324.2521334,
+    "seen": 1796019529.445279,
+    "ast_hash": "56a91b7e8d3481d569d81c36959a265d",
+    "semantic_hash": "56a91b7e8d3481d569d81c36959a265d"
+  },
+  "models/report_portal_usage/int/int_rpu_reports.sql": {
+    "mtime": 1789973324.2522397,
+    "seen": 1796019529.445281,
+    "ast_hash": "85135559b88abd30637011f748073a8a",
+    "semantic_hash": "85135559b88abd30637011f748073a8a"
+  },
+  "models/report_portal_usage/mart/mart_rpu_usage.sql": {
+    "mtime": 1789973324.2527554,
+    "seen": 1796019529.445282,
+    "ast_hash": "e337f539b174148655e12a09ea7841a2",
+    "semantic_hash": "e337f539b174148655e12a09ea7841a2"
+  },
+  "models/report_portal_usage/stg/stg_rpu_core_employee.sql": {
+    "mtime": 1789973324.2530477,
+    "seen": 1796019529.445438,
+    "ast_hash": "625957db9e9e11b521dbd441f5e7deea",
+    "semantic_hash": "625957db9e9e11b521dbd441f5e7deea"
+  },
+  "models/report_portal_usage/stg/stg_rpu_employees.sql": {
+    "mtime": 1789973324.2531443,
+    "seen": 1796019529.4454389,
+    "ast_hash": "d64a8bfce97c879c4174ed806a177798",
+    "semantic_hash": "d64a8bfce97c879c4174ed806a177798"
+  },
+  "models/report_portal_usage/stg/stg_rpu_portal_report.sql": {
+    "mtime": 1789973324.2532449,
+    "seen": 1796019529.445441,
+    "ast_hash": "b2dd84abc03b5bcfbb19f202a39557c0",
+    "semantic_hash": "b2dd84abc03b5bcfbb19f202a39557c0"
+  },
+  "models/report_portal_usage/stg/stg_rpu_report_folder.sql": {
+    "mtime": 1789973324.253336,
+    "seen": 1796019529.4454432,
+    "ast_hash": "f96328ebe42466dc7671bd9908ef1c47",
+    "semantic_hash": "f96328ebe42466dc7671bd9908ef1c47"
+  },
+  "models/report_portal_usage/stg/stg_rpu_report_type.sql": {
+    "mtime": 1789973324.2534356,
+    "seen": 1796019529.445444,
+    "ast_hash": "eec0352f11feb09d9249c160fcfc0ebc",
+    "semantic_hash": "eec0352f11feb09d9249c160fcfc0ebc"
+  },
+  "models/report_portal_usage/stg/stg_rpu_user_views.sql": {
+    "mtime": 1789973324.2537034,
+    "seen": 1796019529.4454458,
+    "ast_hash": "4b290ea53a53dfd16e6ae89ff91ec9e9",
+    "semantic_hash": "4b290ea53a53dfd16e6ae89ff91ec9e9"
+  },
+  "models/report_pr_consultant/int/pr_consultant/prs_cline.sql": {
+    "mtime": 1789973324.2550025,
+    "seen": 1796019529.445448,
+    "ast_hash": "97406dfe3056565659c5a5a80d4969e6",
+    "semantic_hash": "97406dfe3056565659c5a5a80d4969e6"
+  },
+  "models/report_pr_consultant/int/pr_consultant/prs_convert_case_when.sql": {
+    "mtime": 1789973324.2552555,
+    "seen": 1796019529.4454489,
+    "ast_hash": "264285cebd58ed83e778a3fdc1054c79",
+    "semantic_hash": "264285cebd58ed83e778a3fdc1054c79"
+  },
+  "models/report_pr_consultant/int/pr_consultant/prs_crm_lead.sql": {
+    "mtime": 1789973324.2553709,
+    "seen": 1796019529.445451,
+    "ast_hash": "daacff105487a9bb6c18d3fe5be086f3",
+    "semantic_hash": "daacff105487a9bb6c18d3fe5be086f3"
+  },
+  "models/report_pr_consultant/int/pr_consultant/prs_payment.sql": {
+    "mtime": 1789973324.2554674,
+    "seen": 1796019529.4454532,
+    "ast_hash": "6a7116d6a50cda114c5617773ba2ac82",
+    "semantic_hash": "6a7116d6a50cda114c5617773ba2ac82"
+  },
+  "models/report_pr_consultant/int/pr_consultant/prs_source.sql": {
+    "mtime": 1789973324.2557027,
+    "seen": 1796019529.4454541,
+    "ast_hash": "194ffb65f6933e3f382ea50696fcede2",
+    "semantic_hash": "194ffb65f6933e3f382ea50696fcede2"
+  },
+  "models/report_pr_consultant/mart/report_prs_consultant.sql": {
+    "mtime": 1789973324.2559862,
+    "seen": 1796019529.4454558,
+    "ast_hash": "81e9ed15c53cbc955f5f7cb43f1cfd6e",
+    "semantic_hash": "81e9ed15c53cbc955f5f7cb43f1cfd6e"
+  },
+  "models/report_pr_consultant/stg/pr_consultant/stg_prs_combine.sql": {
+    "mtime": 1789973324.2562144,
+    "seen": 1796019529.445458,
+    "ast_hash": "d5c6c505d99a7192a164a473f27b78cf",
+    "semantic_hash": "d5c6c505d99a7192a164a473f27b78cf"
+  },
+  "models/report_pr_consultant/stg/pr_consultant/stg_prs_test.sql": {
+    "mtime": 1789973324.2563145,
+    "seen": 1796019529.44546,
+    "ast_hash": "81e9ed15c53cbc955f5f7cb43f1cfd6e",
+    "semantic_hash": "81e9ed15c53cbc955f5f7cb43f1cfd6e"
+  },
+  "models/report_pr_daily_chinhanh/mart/report_pr_daily_chinhanh.sql": {
+    "mtime": 1789973324.2565563,
+    "seen": 1796019529.445461,
+    "ast_hash": "b4cdbbdb05fc7d9095f43545d87b023a",
+    "semantic_hash": "b4cdbbdb05fc7d9095f43545d87b023a"
+  },
+  "models/report_pr_daily_chinhanh/stag/stg_rpdc_cost_fb.sql": {
+    "mtime": 1789973324.256946,
+    "seen": 1796019529.445618,
+    "ast_hash": "78b221d84ff1e3ce5140bdc2c8e30dab",
+    "semantic_hash": "78b221d84ff1e3ce5140bdc2c8e30dab"
+  },
+  "models/report_pr_daily_chinhanh/stag/stg_rpdc_cost_gg.sql": {
+    "mtime": 1789973324.2570434,
+    "seen": 1796019529.44562,
+    "ast_hash": "ec027d08e5469ba4724e8e2d84f85b39",
+    "semantic_hash": "ec027d08e5469ba4724e8e2d84f85b39"
+  },
+  "models/report_pr_daily_chinhanh/stag/stg_rpdc_cost_tiktok.sql": {
+    "mtime": 1789973324.2571425,
+    "seen": 1796019529.445621,
+    "ast_hash": "95cc58c377b4816c523fb5a519a89350",
+    "semantic_hash": "95cc58c377b4816c523fb5a519a89350"
+  },
+  "models/report_pr_daily_chinhanh/stag/stg_rpdc_den_cua.sql": {
+    "mtime": 1789973324.2573724,
+    "seen": 1796019529.445623,
+    "ast_hash": "8aafdc83252e6c9b0b313f6a1a46acb0",
+    "semantic_hash": "8aafdc83252e6c9b0b313f6a1a46acb0"
+  },
+  "models/report_pr_daily_chinhanh/stag/stg_rpdc_doanh_so.sql": {
+    "mtime": 1789973324.2578535,
+    "seen": 1796019529.445625,
+    "ast_hash": "55af1a54a332e7d7becb3c614121638b",
+    "semantic_hash": "55af1a54a332e7d7becb3c614121638b"
+  },
+  "models/report_pr_daily_chinhanh/stag/stg_rpdc_hen_lich.sql": {
+    "mtime": 1789973324.2579763,
+    "seen": 1796019529.445626,
+    "ast_hash": "612672181197801f0fabffab2208d4f6",
+    "semantic_hash": "612672181197801f0fabffab2208d4f6"
+  },
+  "models/report_pr_daily_chinhanh/stag/stg_rpdc_lead_book.sql": {
+    "mtime": 1789973324.2582104,
+    "seen": 1796019529.445628,
+    "ast_hash": "d102be6486de443341eca655c0023a46",
+    "semantic_hash": "d102be6486de443341eca655c0023a46"
+  },
+  "models/report_pr_trust_360_TG/mart/pr_trust_360_data_thoi_gian_phuc_vu.sql": {
+    "mtime": 1789973324.2584727,
+    "seen": 1796019529.445629,
+    "ast_hash": "233421dc10c07456f1ca2b3a2add5265",
+    "semantic_hash": "233421dc10c07456f1ca2b3a2add5265"
+  },
+  "models/report_pr_trust_360_TG/stg/percentile_values.sql": {
+    "mtime": 1789973324.2586644,
+    "seen": 1796019529.445631,
+    "ast_hash": "7ad8cf659ed3bca8380b826f498fef5f",
+    "semantic_hash": "7ad8cf659ed3bca8380b826f498fef5f"
+  },
+  "models/report_pt_dbds_paris/int/int_ptdbdsp_facebook_ads.sql": {
+    "mtime": 1789973324.2590241,
+    "seen": 1796019529.445786,
+    "ast_hash": "be6deca63e7b93a6617c2ed2a4610c1e",
+    "semantic_hash": "be6deca63e7b93a6617c2ed2a4610c1e"
+  },
+  "models/report_pt_dbds_paris/int/int_ptdbdsp_facebook_ads_v2.sql": {
+    "mtime": 1789973324.2591448,
+    "seen": 1796019529.445788,
+    "ast_hash": "12c5bf4fdd3fba48089d6da521455964",
+    "semantic_hash": "12c5bf4fdd3fba48089d6da521455964"
+  },
+  "models/report_pt_dbds_paris/int/int_ptdbdsp_google_ads.sql": {
+    "mtime": 1789973324.2592647,
+    "seen": 1796019529.44579,
+    "ast_hash": "5836b3592a33cf8d4a223b9e7fdfe34b",
+    "semantic_hash": "5836b3592a33cf8d4a223b9e7fdfe34b"
+  },
+  "models/report_pt_dbds_paris/int/int_ptdbdsp_revenue.sql": {
+    "mtime": 1789973324.2593987,
+    "seen": 1796019529.445791,
+    "ast_hash": "c31b385e787f82f67fc5bbf50c9a858e",
+    "semantic_hash": "c31b385e787f82f67fc5bbf50c9a858e"
+  },
+  "models/report_pt_dbds_paris/mart/mart_ptdbdsp_paris.sql": {
+    "mtime": 1789973324.2596774,
+    "seen": 1796019529.445793,
+    "ast_hash": "a366ea1e5789de89a09d0f534036f4b1",
+    "semantic_hash": "a366ea1e5789de89a09d0f534036f4b1"
+  },
+  "models/report_pt_dbds_paris_chinhanh/int/int_ptdbdspc_facebook_ads.sql": {
+    "mtime": 1789973324.2601187,
+    "seen": 1796019529.445951,
+    "ast_hash": "6791fe5fbc6e411ffd1705a9c6b5f95f",
+    "semantic_hash": "6791fe5fbc6e411ffd1705a9c6b5f95f"
+  },
+  "models/report_pt_dbds_paris_chinhanh/int/int_ptdbdspc_facebook_ads_v2.sql": {
+    "mtime": 1789973324.2603486,
+    "seen": 1796019529.4459531,
+    "ast_hash": "d3efe685fb4eabdc4a265dcf4b2cdac7",
+    "semantic_hash": "d3efe685fb4eabdc4a265dcf4b2cdac7"
+  },
+  "models/report_pt_dbds_paris_chinhanh/int/int_ptdbdspc_google_ads.sql": {
+    "mtime": 1789973324.260471,
+    "seen": 1796019529.445955,
+    "ast_hash": "ff4e22fbc0719b91ed02160591049d22",
+    "semantic_hash": "ff4e22fbc0719b91ed02160591049d22"
+  },
+  "models/report_pt_dbds_paris_chinhanh/int/int_ptdbdspc_revenue.sql": {
+    "mtime": 1789973324.2606254,
+    "seen": 1796019529.4459572,
+    "ast_hash": "bafba2f9278461a2b766ea05e10f4567",
+    "semantic_hash": "bafba2f9278461a2b766ea05e10f4567"
+  },
+  "models/report_pt_dbds_paris_chinhanh/mart/mart_ptdbdspc_paris_chinhanh.sql": {
+    "mtime": 1789973324.260872,
+    "seen": 1796019529.4459589,
+    "ast_hash": "512e3a8c58c66ed905352c50b9b05ed9",
+    "semantic_hash": "512e3a8c58c66ed905352c50b9b05ed9"
+  },
+  "models/report_thv_convert/int/rtc_chat.sql": {
+    "mtime": 1789973324.2614107,
+    "seen": 1796019529.446126,
+    "ast_hash": "eba1e18f623c50882b5d395f5b5995b2",
+    "semantic_hash": "eba1e18f623c50882b5d395f5b5995b2"
+  },
+  "models/report_thv_convert/int/rtc_crm_lead.sql": {
+    "mtime": 1789973324.2615445,
+    "seen": 1796019529.4461281,
+    "ast_hash": "86016ff842c73c98b82abfc803f9d38a",
+    "semantic_hash": "86016ff842c73c98b82abfc803f9d38a"
+  },
+  "models/report_thv_convert/int/rtc_custom_fields.sql": {
+    "mtime": 1789973324.261666,
+    "seen": 1796019529.4461288,
+    "ast_hash": "1d99f4ee64d818594ca3d103beaed66f",
+    "semantic_hash": "1d99f4ee64d818594ca3d103beaed66f"
+  },
+  "models/report_thv_convert/int/rtc_deal.sql": {
+    "mtime": 1789973324.2617908,
+    "seen": 1796019529.446131,
+    "ast_hash": "09e0aa3a8f43f4647667d4e8819c6ed4",
+    "semantic_hash": "09e0aa3a8f43f4647667d4e8819c6ed4"
+  },
+  "models/report_thv_convert/int/rtc_dv_moi.sql": {
+    "mtime": 1789973324.261901,
+    "seen": 1796019529.446133,
+    "ast_hash": "b561ce5ff85fbc6db78f91e67eeb9710",
+    "semantic_hash": "b561ce5ff85fbc6db78f91e67eeb9710"
+  },
+  "models/report_thv_convert/int/rtc_employees.sql": {
+    "mtime": 1789973324.2620065,
+    "seen": 1796019529.446135,
+    "ast_hash": "7c7248175268daf6f2304321fbf15dfb",
+    "semantic_hash": "7c7248175268daf6f2304321fbf15dfb"
+  },
+  "models/report_thv_convert/int/rtc_inbox_all.sql": {
+    "mtime": 1789973324.262113,
+    "seen": 1796019529.446136,
+    "ast_hash": "e89365c6ac86b82d9a133d8cead1aafe",
+    "semantic_hash": "e89365c6ac86b82d9a133d8cead1aafe"
+  },
+  "models/report_thv_convert/int/rtc_new_cus.sql": {
+    "mtime": 1789973324.2622247,
+    "seen": 1796019529.4461381,
+    "ast_hash": "685e8b16316ef47e2b5f9bbc0971fe56",
+    "semantic_hash": "685e8b16316ef47e2b5f9bbc0971fe56"
+  },
+  "models/report_thv_convert/int/rtc_page.sql": {
+    "mtime": 1789973324.262344,
+    "seen": 1796019529.4461398,
+    "ast_hash": "ee1a910dac437a1e220aa9d2904ae9f2",
+    "semantic_hash": "ee1a910dac437a1e220aa9d2904ae9f2"
+  },
+  "models/report_thv_convert/mart/report_thv_convert.sql": {
+    "mtime": 1789973324.2626355,
+    "seen": 1796019529.446325,
+    "ast_hash": "b8ae210afda9ddcca652b422f2feff35",
+    "semantic_hash": "b8ae210afda9ddcca652b422f2feff35"
+  },
+  "models/report_thv_convert/stag/rtc_combine.sql": {
+    "mtime": 1789973324.2629032,
+    "seen": 1796019529.446327,
+    "ast_hash": "60bdeabb52845a3042e704c25f15901c",
+    "semantic_hash": "60bdeabb52845a3042e704c25f15901c"
+  },
+  "models/report_thv_convert/stag/rtc_v_dv_moi.sql": {
+    "mtime": 1789973324.263048,
+    "seen": 1796019529.446329,
+    "ast_hash": "95d28e15c2d2612be4766e375410dc41",
+    "semantic_hash": "95d28e15c2d2612be4766e375410dc41"
+  },
+  "models/report_thv_convert/stag/rtc_v_inbox_all.sql": {
+    "mtime": 1789973324.2631743,
+    "seen": 1796019529.4463308,
+    "ast_hash": "4f6f383718a6ff5c9e7b19183ab0d78b",
+    "semantic_hash": "4f6f383718a6ff5c9e7b19183ab0d78b"
+  },
+  "models/report_thv_convert/stag/rtc_v_new_customer.sql": {
+    "mtime": 1789973324.2632947,
+    "seen": 1796019529.446333,
+    "ast_hash": "160e106d1d2918b0dcf29cf2afeb183f",
+    "semantic_hash": "160e106d1d2918b0dcf29cf2afeb183f"
+  },
+  "models/report_thv_revenue/int/rtr_ehc_payment_medicine.sql": {
+    "mtime": 1789973324.2635894,
+    "seen": 1796019529.446334,
+    "ast_hash": "5493c558325b823755196db53fd2ae0d",
+    "semantic_hash": "5493c558325b823755196db53fd2ae0d"
+  },
+  "models/report_thv_revenue/int/rtr_ehc_payment_service.sql": {
+    "mtime": 1789973324.2637155,
+    "seen": 1796019529.446336,
+    "ast_hash": "d001b99bd3091e9648fe259d21757f27",
+    "semantic_hash": "d001b99bd3091e9648fe259d21757f27"
+  },
+  "models/report_thv_revenue/int/rtr_lead.sql": {
+    "mtime": 1789973324.263833,
+    "seen": 1796019529.446338,
+    "ast_hash": "38bbddf0973afc4c508111f7bce73113",
+    "semantic_hash": "38bbddf0973afc4c508111f7bce73113"
+  },
+  "models/report_thv_revenue/int/rtr_nguoigioithieu.sql": {
+    "mtime": 1789973324.2640061,
+    "seen": 1796019529.4463391,
+    "ast_hash": "d8e1b8097469e73b70243546d0ed2d0d",
+    "semantic_hash": "d8e1b8097469e73b70243546d0ed2d0d"
+  },
+  "models/report_thv_revenue/int/rtr_nhom_nguoigioithieu.sql": {
+    "mtime": 1789973324.264178,
+    "seen": 1796019529.446341,
+    "ast_hash": "0275a91d03252118fe17055a0e876652",
+    "semantic_hash": "0275a91d03252118fe17055a0e876652"
+  },
+  "models/report_thv_revenue/int/rtr_target_latest.sql": {
+    "mtime": 1789973324.2643545,
+    "seen": 1796019529.446343,
+    "ast_hash": "47b72e82f81ac03ead5cf3686fc3b39f",
+    "semantic_hash": "47b72e82f81ac03ead5cf3686fc3b39f"
+  },
+  "models/report_thv_revenue/mart/report_thv_revenue.sql": {
+    "mtime": 1789973324.2646854,
+    "seen": 1796019529.446497,
+    "ast_hash": "de75421d3aa7da1bb5bd6a3d9ba37eab",
+    "semantic_hash": "de75421d3aa7da1bb5bd6a3d9ba37eab"
+  },
+  "models/report_thv_revenue/mart/report_thv_revenue_target.sql": {
+    "mtime": 1789973324.2650013,
+    "seen": 1796019529.4464982,
+    "ast_hash": "9ff4848c04183794480781427aa86ea0",
+    "semantic_hash": "9ff4848c04183794480781427aa86ea0"
+  },
+  "models/report_thv_revenue/stag/rtr_combine.sql": {
+    "mtime": 1789973324.2652576,
+    "seen": 1796019529.4465,
+    "ast_hash": "66be955c11eb68683f879a2cbebd4c6c",
+    "semantic_hash": "66be955c11eb68683f879a2cbebd4c6c"
+  },
+  "models/report_thv_sale_online/int/tso_cline.sql": {
+    "mtime": 1789973324.265786,
+    "seen": 1796019529.446657,
+    "ast_hash": "fc2545b19147b49a637386d15cdad50a",
+    "semantic_hash": "fc2545b19147b49a637386d15cdad50a"
+  },
+  "models/report_thv_sale_online/int/tso_company.sql": {
+    "mtime": 1789973324.265895,
+    "seen": 1796019529.446659,
+    "ast_hash": "fdf554a155af682d996180274066a381",
+    "semantic_hash": "fdf554a155af682d996180274066a381"
+  },
+  "models/report_thv_sale_online/int/tso_contact.sql": {
+    "mtime": 1789973324.2660089,
+    "seen": 1796019529.4466612,
+    "ast_hash": "c8b78b73a3cfe6db351fc65a9d2e118c",
+    "semantic_hash": "c8b78b73a3cfe6db351fc65a9d2e118c"
+  },
+  "models/report_thv_sale_online/int/tso_country_state.sql": {
+    "mtime": 1789973324.2661142,
+    "seen": 1796019529.446663,
+    "ast_hash": "95e8890afa16ed3e9b5fbbe87d4440e9",
+    "semantic_hash": "95e8890afa16ed3e9b5fbbe87d4440e9"
+  },
+  "models/report_thv_sale_online/int/tso_ehc_payment.sql": {
+    "mtime": 1789973324.2662342,
+    "seen": 1796019529.4466639,
+    "ast_hash": "7297e32b7babd78b8c5dd72414ac54b9",
+    "semantic_hash": "7297e32b7babd78b8c5dd72414ac54b9"
+  },
+  "models/report_thv_sale_online/int/tso_lead.sql": {
+    "mtime": 1789973324.266344,
+    "seen": 1796019529.446666,
+    "ast_hash": "d757dee0f1752ef1bd86b3a38c636e7d",
+    "semantic_hash": "d757dee0f1752ef1bd86b3a38c636e7d"
+  },
+  "models/report_thv_sale_online/int/tso_payment.sql": {
+    "mtime": 1789973324.2665672,
+    "seen": 1796019529.446667,
+    "ast_hash": "0289b8be37d282aefb2ef0ce1246596a",
+    "semantic_hash": "0289b8be37d282aefb2ef0ce1246596a"
+  },
+  "models/report_thv_sale_online/int/tso_se.sql": {
+    "mtime": 1789973324.2666876,
+    "seen": 1796019529.446669,
+    "ast_hash": "3d3b408ed11a0d930c84544635c40ba2",
+    "semantic_hash": "3d3b408ed11a0d930c84544635c40ba2"
+  },
+  "models/report_thv_sale_online/mart/report_thv_sale_online.sql": {
+    "mtime": 1789973324.2668648,
+    "seen": 1796019529.446671,
+    "ast_hash": "89449964eae52f75e53e062c6c58dfa1",
+    "semantic_hash": "89449964eae52f75e53e062c6c58dfa1"
+  },
+  "models/report_thv_sale_online/stag/tso_combine.sql": {
+    "mtime": 1789973324.267048,
+    "seen": 1796019529.446672,
+    "ast_hash": "20eb8745fe695c547a146d105b7526cc",
+    "semantic_hash": "20eb8745fe695c547a146d105b7526cc"
+  },
+  "models/report_tong_quan_ds_kn/int/int_rtqdk_cline.sql": {
+    "mtime": 1789973324.267314,
+    "seen": 1796019529.4466739,
+    "ast_hash": "9def2b2178ea3d65e622c7654e83dd97",
+    "semantic_hash": "9def2b2178ea3d65e622c7654e83dd97"
+  },
+  "models/report_tong_quan_ds_kn/mart/mart_rtqdk_chi_tieu.sql": {
+    "mtime": 1789973324.2675073,
+    "seen": 1796019529.446676,
+    "ast_hash": "18e38e806ad767618b9b7e8fd9bebeb1",
+    "semantic_hash": "18e38e806ad767618b9b7e8fd9bebeb1"
+  },
+  "models/report_tong_quan_ds_kn/mart/mart_rtqdk_dspq.sql": {
+    "mtime": 1789973324.2676382,
+    "seen": 1796019529.446677,
+    "ast_hash": "1b82cd9635888dd0a8e6dd3c52c0d9a3",
+    "semantic_hash": "1b82cd9635888dd0a8e6dd3c52c0d9a3"
+  },
+  "models/report_tong_quan_ds_kn/mart/mart_rtqdk_m_res_company.sql": {
+    "mtime": 1789973324.2677627,
+    "seen": 1796019529.446679,
+    "ast_hash": "8c1e8a564dbf9162e693b970b4614eb6",
+    "semantic_hash": "8c1e8a564dbf9162e693b970b4614eb6"
+  },
+  "models/report_tong_quan_ds_kn/mart/mart_rtqdk_smpq.sql": {
+    "mtime": 1789973324.2679389,
+    "seen": 1796019529.44668,
+    "ast_hash": "d26f1339f6ef9f743579a45b04db4aa9",
+    "semantic_hash": "d26f1339f6ef9f743579a45b04db4aa9"
+  },
+  "models/report_tong_quan_ds_kn/stg/stg_rtqdk_crm_lead.sql": {
+    "mtime": 1789973324.2682104,
+    "seen": 1796019529.446833,
+    "ast_hash": "2654886662e37900c147ff03f1f7378c",
+    "semantic_hash": "2654886662e37900c147ff03f1f7378c"
+  },
+  "models/report_tong_quan_ds_kn/stg/stg_rtqdk_crm_line.sql": {
+    "mtime": 1789973324.268313,
+    "seen": 1796019529.446835,
+    "ast_hash": "7771f7ce540f4591877fe25afa584b08",
+    "semantic_hash": "7771f7ce540f4591877fe25afa584b08"
+  },
+  "models/report_tong_quan_ds_kn/stg/stg_rtqdk_crm_line_product.sql": {
+    "mtime": 1789973324.2684183,
+    "seen": 1796019529.446837,
+    "ast_hash": "a7f87775208f49a8ca22574c12ad81f9",
+    "semantic_hash": "a7f87775208f49a8ca22574c12ad81f9"
+  },
+  "models/report_tong_quan_ds_kn/stg/stg_rtqdk_crm_stage.sql": {
+    "mtime": 1789973324.2685297,
+    "seen": 1796019529.446839,
+    "ast_hash": "3c4228a94551f74c20f83edc482881a1",
+    "semantic_hash": "3c4228a94551f74c20f83edc482881a1"
+  },
+  "models/report_tong_quan_ds_kn/stg/stg_rtqdk_crm_type.sql": {
+    "mtime": 1789973324.2687495,
+    "seen": 1796019529.44684,
+    "ast_hash": "cb37ad3d0af071e5fe655e9324c8493d",
+    "semantic_hash": "cb37ad3d0af071e5fe655e9324c8493d"
+  },
+  "models/report_tong_quan_ds_kn/stg/stg_rtqdk_employees.sql": {
+    "mtime": 1789973324.2688873,
+    "seen": 1796019529.4468422,
+    "ast_hash": "deb900ec0114d44fa2f8b0a67ae77163",
+    "semantic_hash": "deb900ec0114d44fa2f8b0a67ae77163"
+  },
+  "models/report_tong_quan_ds_kn/stg/stg_rtqdk_kangnam_chitieu.sql": {
+    "mtime": 1789973324.2690043,
+    "seen": 1796019529.4468439,
+    "ast_hash": "f05b79a6afe298211b36bf732b96dc0d",
+    "semantic_hash": "f05b79a6afe298211b36bf732b96dc0d"
+  },
+  "models/report_tong_quan_ds_kn/stg/stg_rtqdk_m_res_company.sql": {
+    "mtime": 1789973324.2691119,
+    "seen": 1796019529.446846,
+    "ast_hash": "1c1d8c39561eaa6b959ef0f5eb39a570",
+    "semantic_hash": "1c1d8c39561eaa6b959ef0f5eb39a570"
+  },
+  "models/report_tong_quan_ds_kn/stg/stg_rtqdk_payment_transfer.sql": {
+    "mtime": 1789973324.2692263,
+    "seen": 1796019529.446847,
+    "ast_hash": "2e31ef3f0a4cb6e064bc27bb8f696309",
+    "semantic_hash": "2e31ef3f0a4cb6e064bc27bb8f696309"
+  },
+  "models/report_tong_quan_ds_kn/stg/stg_rtqdk_products.sql": {
+    "mtime": 1789973324.2693663,
+    "seen": 1796019529.446849,
+    "ast_hash": "e32c138a7678f6dd009bd3b333ce9983",
+    "semantic_hash": "e32c138a7678f6dd009bd3b333ce9983"
+  },
+  "models/report_tong_quan_ds_kn/stg/stg_rtqdk_res_brand.sql": {
+    "mtime": 1789973324.26948,
+    "seen": 1796019529.446851,
+    "ast_hash": "d8e0944924eefc7a56dcd7bf7d4b0416",
+    "semantic_hash": "d8e0944924eefc7a56dcd7bf7d4b0416"
+  },
+  "models/report_tong_quan_ds_kn/stg/stg_rtqdk_sources.sql": {
+    "mtime": 1789973324.269584,
+    "seen": 1796019529.4468522,
+    "ast_hash": "5098b35565f7e4e69ae92e58b90af68a",
+    "semantic_hash": "5098b35565f7e4e69ae92e58b90af68a"
+  },
+  "models/report_tong_quan_ds_kn/stg/stg_rtqdk_target_company.sql": {
+    "mtime": 1789973324.2696896,
+    "seen": 1796019529.4468539,
+    "ast_hash": "06fbdaaab12e2d5b2d3fdef682b41a22",
+    "semantic_hash": "06fbdaaab12e2d5b2d3fdef682b41a22"
+  },
+  "models/report_tong_quan_ds_kn/stg/stg_rtqdk_utm_campaign.sql": {
+    "mtime": 1789973324.269801,
+    "seen": 1796019529.446856,
+    "ast_hash": "83868506f143510534a1f33dd9103fe2",
+    "semantic_hash": "83868506f143510534a1f33dd9103fe2"
+  },
+  "models/report_tong_quan_ds_pr/mart/mart_rtqdp_ds.sql": {
+    "mtime": 1789973324.2701216,
+    "seen": 1796019529.446858,
+    "ast_hash": "4dc81ceae118a6f678530e79c897c9a9",
+    "semantic_hash": "4dc81ceae118a6f678530e79c897c9a9"
+  },
+  "models/report_tong_quan_ds_pr/mart/mart_rtqdp_sm.sql": {
+    "mtime": 1789973324.270301,
+    "seen": 1796019529.4468591,
+    "ast_hash": "bce0dbc3332d147401e2b574e4a2c0ba",
+    "semantic_hash": "bce0dbc3332d147401e2b574e4a2c0ba"
+  },
+  "models/report_tong_quan_ds_pr/mart/mart_rtqdp_target.sql": {
+    "mtime": 1789973324.2705557,
+    "seen": 1796019529.446861,
+    "ast_hash": "289cdec80b464604d347a8761b15f15f",
+    "semantic_hash": "289cdec80b464604d347a8761b15f15f"
+  },
+  "models/report_tong_quan_ds_pr/stg/stg_rtqdp_crm_lead.sql": {
+    "mtime": 1789973324.2709875,
+    "seen": 1796019529.4470642,
+    "ast_hash": "4f37cdb135daddfcc33f60bc7dfa0bd8",
+    "semantic_hash": "4f37cdb135daddfcc33f60bc7dfa0bd8"
+  },
+  "models/report_tong_quan_ds_pr/stg/stg_rtqdp_crm_line.sql": {
+    "mtime": 1789973324.2720177,
+    "seen": 1796019529.447065,
+    "ast_hash": "5fdaa48e1cd1f88709304c612645bcac",
+    "semantic_hash": "5fdaa48e1cd1f88709304c612645bcac"
+  },
+  "models/report_tong_quan_ds_pr/stg/stg_rtqdp_crm_stage.sql": {
+    "mtime": 1789973324.272137,
+    "seen": 1796019529.4470668,
+    "ast_hash": "523cf8d97f1a7b69cfa592957c9613c3",
+    "semantic_hash": "523cf8d97f1a7b69cfa592957c9613c3"
+  },
+  "models/report_tong_quan_ds_pr/stg/stg_rtqdp_crm_type.sql": {
+    "mtime": 1789973324.2722435,
+    "seen": 1796019529.447069,
+    "ast_hash": "f08c0eedc6eaee578ef3946bd1751656",
+    "semantic_hash": "f08c0eedc6eaee578ef3946bd1751656"
+  },
+  "models/report_tong_quan_ds_pr/stg/stg_rtqdp_employees.sql": {
+    "mtime": 1789973324.2723887,
+    "seen": 1796019529.447071,
+    "ast_hash": "b2df8bfea5c0662ce1fbc01e3b8da2ec",
+    "semantic_hash": "b2df8bfea5c0662ce1fbc01e3b8da2ec"
+  },
+  "models/report_tong_quan_ds_pr/stg/stg_rtqdp_hr_department.sql": {
+    "mtime": 1789973324.2725086,
+    "seen": 1796019529.447072,
+    "ast_hash": "0e94666f9555b03e66263b89fae82ff0",
+    "semantic_hash": "0e94666f9555b03e66263b89fae82ff0"
+  },
+  "models/report_tong_quan_ds_pr/stg/stg_rtqdp_m_res_company.sql": {
+    "mtime": 1789973324.2726176,
+    "seen": 1796019529.447074,
+    "ast_hash": "264ef3431ae865fdfe434fd6dccb6747",
+    "semantic_hash": "264ef3431ae865fdfe434fd6dccb6747"
+  },
+  "models/report_tong_quan_ds_pr/stg/stg_rtqdp_payment_transfer.sql": {
+    "mtime": 1789973324.2727358,
+    "seen": 1796019529.447076,
+    "ast_hash": "19f239fc23a3b3ed84706856223e2879",
+    "semantic_hash": "19f239fc23a3b3ed84706856223e2879"
+  },
+  "models/report_tong_quan_ds_pr/stg/stg_rtqdp_products.sql": {
+    "mtime": 1789973324.2728443,
+    "seen": 1796019529.447077,
+    "ast_hash": "9504648b1b2f925de8d0ab13d62e431c",
+    "semantic_hash": "9504648b1b2f925de8d0ab13d62e431c"
+  },
+  "models/report_tong_quan_ds_pr/stg/stg_rtqdp_res_brand.sql": {
+    "mtime": 1789973324.2729511,
+    "seen": 1796019529.447079,
+    "ast_hash": "540dbc4e091f95d8fc42f6c2152ac2b8",
+    "semantic_hash": "540dbc4e091f95d8fc42f6c2152ac2b8"
+  },
+  "models/report_tong_quan_ds_pr/stg/stg_rtqdp_res_partner.sql": {
+    "mtime": 1789973324.2730665,
+    "seen": 1796019529.4470809,
+    "ast_hash": "5b08b520e97b780f3818c5a78455e3e6",
+    "semantic_hash": "5b08b520e97b780f3818c5a78455e3e6"
+  },
+  "models/report_tong_quan_ds_pr/stg/stg_rtqdp_res_users.sql": {
+    "mtime": 1789973324.273221,
+    "seen": 1796019529.447082,
+    "ast_hash": "0d37257c01e3f552670aabd15f9b6109",
+    "semantic_hash": "0d37257c01e3f552670aabd15f9b6109"
+  },
+  "models/report_tong_quan_ds_pr/stg/stg_rtqdp_sources.sql": {
+    "mtime": 1789973324.273366,
+    "seen": 1796019529.447084,
+    "ast_hash": "01dc0a2257ee42b9ae0029bafe4e556f",
+    "semantic_hash": "01dc0a2257ee42b9ae0029bafe4e556f"
+  },
+  "models/report_tong_quan_ds_pr/stg/stg_rtqdp_target_kangnam_chitieu.sql": {
+    "mtime": 1789973324.2734745,
+    "seen": 1796019529.447086,
+    "ast_hash": "50e4aae44308bbbfc698a82b2f3c60f4",
+    "semantic_hash": "50e4aae44308bbbfc698a82b2f3c60f4"
+  },
+  "models/report_tong_quan_ds_pr/stg/stg_rtqdp_target_paris_chitieu.sql": {
+    "mtime": 1789973324.2735996,
+    "seen": 1796019529.447087,
+    "ast_hash": "35a532f86262a2da8d5f6503b07b0c9b",
+    "semantic_hash": "35a532f86262a2da8d5f6503b07b0c9b"
+  },
+  "models/report_tong_quan_ds_pr/stg/stg_rtqdp_utm_campaign.sql": {
+    "mtime": 1789973324.2737563,
+    "seen": 1796019529.447089,
+    "ast_hash": "59396f6fafdca107a87f8e110fac7dee",
+    "semantic_hash": "59396f6fafdca107a87f8e110fac7dee"
+  },
+  "models/report_tong_quan_ds_pr/stg/stg_rtqdp_utm_source.sql": {
+    "mtime": 1789973324.2739089,
+    "seen": 1796019529.4470909,
+    "ast_hash": "f184ce686fbb82d6e778a642901082fc",
+    "semantic_hash": "f184ce686fbb82d6e778a642901082fc"
+  },
+  "models/report_vong_doi_kh_kn/int/int_rvdkk_data1.sql": {
+    "mtime": 1789973324.2743149,
+    "seen": 1796019529.447092,
+    "ast_hash": "47ff82e8a83519cbbfbc9ff483dc595a",
+    "semantic_hash": "47ff82e8a83519cbbfbc9ff483dc595a"
+  },
+  "models/report_vong_doi_kh_kn/int/int_rvdkk_data2.sql": {
+    "mtime": 1789973324.2744617,
+    "seen": 1796019529.447094,
+    "ast_hash": "83d3116238ffe03b6a1c514500edeaa5",
+    "semantic_hash": "83d3116238ffe03b6a1c514500edeaa5"
+  },
+  "models/report_vong_doi_kh_kn/int/int_rvdkk_data3.sql": {
+    "mtime": 1789973324.2745721,
+    "seen": 1796019529.447096,
+    "ast_hash": "f3a63c1d6c8b85ff4eaf37cb35fa8d56",
+    "semantic_hash": "f3a63c1d6c8b85ff4eaf37cb35fa8d56"
+  },
+  "models/report_vong_doi_kh_kn/int/int_rvdkk_data3_1111.sql": {
+    "mtime": 1789973324.2746801,
+    "seen": 1796019529.447097,
+    "ast_hash": "e4925a3dd27ba0b9f2918c631b796461",
+    "semantic_hash": "e4925a3dd27ba0b9f2918c631b796461"
+  },
+  "models/report_vong_doi_kh_kn/int/int_rvdkk_data4.sql": {
+    "mtime": 1789973324.2747917,
+    "seen": 1796019529.447099,
+    "ast_hash": "0162a70e903d7733d6051d6e7fd1077b",
+    "semantic_hash": "0162a70e903d7733d6051d6e7fd1077b"
+  },
+  "models/report_vong_doi_kh_kn/int/int_rvdkk_data5.sql": {
+    "mtime": 1789973324.274938,
+    "seen": 1796019529.4471,
+    "ast_hash": "33279810104eda5d0be8c0772517b3a7",
+    "semantic_hash": "33279810104eda5d0be8c0772517b3a7"
+  },
+  "models/report_vong_doi_kh_kn/int/int_rvdkk_data_dv_tc.sql": {
+    "mtime": 1789973324.2750468,
+    "seen": 1796019529.447102,
+    "ast_hash": "f4508954c1d1301cff48d21350827c9d",
+    "semantic_hash": "f4508954c1d1301cff48d21350827c9d"
+  },
+  "models/report_vong_doi_kh_kn/int/int_rvdkk_data_final.sql": {
+    "mtime": 1789973324.2752175,
+    "seen": 1796019529.447104,
+    "ast_hash": "377935458b12c2f1b44084655052d0c3",
+    "semantic_hash": "377935458b12c2f1b44084655052d0c3"
+  },
+  "models/report_vong_doi_kh_kn/int/int_rvdkk_min_false.sql": {
+    "mtime": 1789973324.2753322,
+    "seen": 1796019529.447105,
+    "ast_hash": "cf8a99cad6f2d57f51fc875beab5089b",
+    "semantic_hash": "cf8a99cad6f2d57f51fc875beab5089b"
+  },
+  "models/report_vong_doi_kh_kn/int/int_rvdkk_stt_table.sql": {
+    "mtime": 1789973324.2754512,
+    "seen": 1796019529.447107,
+    "ast_hash": "cc5c829c21c6368ce2c7521cd90de8f7",
+    "semantic_hash": "cc5c829c21c6368ce2c7521cd90de8f7"
+  },
+  "models/report_vong_doi_kh_kn/int/int_rvdkk_tu_van1.sql": {
+    "mtime": 1789973324.275563,
+    "seen": 1796019529.4471092,
+    "ast_hash": "c2d89a3471ad887db6ba230e5e31465d",
+    "semantic_hash": "c2d89a3471ad887db6ba230e5e31465d"
+  },
+  "models/report_vong_doi_kh_kn/int/int_rvdkk_tv_rnk1.sql": {
+    "mtime": 1789973324.275675,
+    "seen": 1796019529.447111,
+    "ast_hash": "0648377457d841326876cabbea753177",
+    "semantic_hash": "0648377457d841326876cabbea753177"
+  },
+  "models/report_vong_doi_kh_kn/mart/mart_rvdkk_data_sankey.sql": {
+    "mtime": 1789973324.2758522,
+    "seen": 1796019529.4471118,
+    "ast_hash": "700c691e66bbdc6ec426b651c3c9ea14",
+    "semantic_hash": "700c691e66bbdc6ec426b651c3c9ea14"
+  },
+  "models/report_vong_doi_kh_kn/mart/mart_rvdkk_data_vong_doi.sql": {
+    "mtime": 1789973324.275972,
+    "seen": 1796019529.447114,
+    "ast_hash": "986c313186cf1a98854fc967d8b43c74",
+    "semantic_hash": "986c313186cf1a98854fc967d8b43c74"
+  },
+  "models/report_vong_doi_kh_kn/mart/mart_rvdkk_vong_doi.sql": {
+    "mtime": 1789973324.2761157,
+    "seen": 1796019529.447115,
+    "ast_hash": "f11b18c10efdacf2652bf3f51fa24089",
+    "semantic_hash": "f11b18c10efdacf2652bf3f51fa24089"
+  },
+  "models/report_vong_doi_kh_kn/stg/stg_rvdkk_crm_category_source.sql": {
+    "mtime": 1789973324.2763903,
+    "seen": 1796019529.447328,
+    "ast_hash": "865aa53dd11c624c22a6ed939db40a2b",
+    "semantic_hash": "865aa53dd11c624c22a6ed939db40a2b"
+  },
+  "models/report_vong_doi_kh_kn/stg/stg_rvdkk_crm_information_consultant.sql": {
+    "mtime": 1789973324.2765048,
+    "seen": 1796019529.447329,
+    "ast_hash": "70d129bfcca44417544e58be561888d0",
+    "semantic_hash": "70d129bfcca44417544e58be561888d0"
+  },
+  "models/report_vong_doi_kh_kn/stg/stg_rvdkk_crm_lead.sql": {
+    "mtime": 1789973324.2766213,
+    "seen": 1796019529.4473312,
+    "ast_hash": "c04ba9c0594b6954c5116307d6f2f47a",
+    "semantic_hash": "c04ba9c0594b6954c5116307d6f2f47a"
+  },
+  "models/report_vong_doi_kh_kn/stg/stg_rvdkk_crm_line.sql": {
+    "mtime": 1789973324.2767384,
+    "seen": 1796019529.447333,
+    "ast_hash": "fa404d8cd04921977b63491bcb13522b",
+    "semantic_hash": "fa404d8cd04921977b63491bcb13522b"
+  },
+  "models/report_vong_doi_kh_kn/stg/stg_rvdkk_crm_stage.sql": {
+    "mtime": 1789973324.2768536,
+    "seen": 1796019529.4473338,
+    "ast_hash": "38f1ed25c3a7f92d2e27b459954acdca",
+    "semantic_hash": "38f1ed25c3a7f92d2e27b459954acdca"
+  },
+  "models/report_vong_doi_kh_kn/stg/stg_rvdkk_crm_type.sql": {
+    "mtime": 1789973324.2769608,
+    "seen": 1796019529.447344,
+    "ast_hash": "52267c7e29ee4b4b71af4295d498076b",
+    "semantic_hash": "52267c7e29ee4b4b71af4295d498076b"
+  },
+  "models/report_vong_doi_kh_kn/stg/stg_rvdkk_hr_department.sql": {
+    "mtime": 1789973324.2770686,
+    "seen": 1796019529.447346,
+    "ast_hash": "d2c73706954b4955a6e8b9719651f229",
+    "semantic_hash": "d2c73706954b4955a6e8b9719651f229"
+  },
+  "models/report_vong_doi_kh_kn/stg/stg_rvdkk_hr_employee.sql": {
+    "mtime": 1789973324.2771738,
+    "seen": 1796019529.4473479,
+    "ast_hash": "8e25444743dc75a02afa54021332ff50",
+    "semantic_hash": "8e25444743dc75a02afa54021332ff50"
+  },
+  "models/report_vong_doi_kh_kn/stg/stg_rvdkk_m_res_company.sql": {
+    "mtime": 1789973324.277284,
+    "seen": 1796019529.447349,
+    "ast_hash": "2891dc43f5c8b987a3b5794e4723b43f",
+    "semantic_hash": "2891dc43f5c8b987a3b5794e4723b43f"
+  },
+  "models/report_vong_doi_kh_kn/stg/stg_rvdkk_res_brand.sql": {
+    "mtime": 1789973324.2773955,
+    "seen": 1796019529.447351,
+    "ast_hash": "b874db323111b72f68775c970732c8cd",
+    "semantic_hash": "b874db323111b72f68775c970732c8cd"
+  },
+  "models/report_vong_doi_kh_kn/stg/stg_rvdkk_res_partner.sql": {
+    "mtime": 1789973324.2775006,
+    "seen": 1796019529.4473531,
+    "ast_hash": "d49fe172ef699f597502284e72adc416",
+    "semantic_hash": "d49fe172ef699f597502284e72adc416"
+  },
+  "models/report_vong_doi_kh_kn/stg/stg_rvdkk_res_users.sql": {
+    "mtime": 1789973324.2776074,
+    "seen": 1796019529.447354,
+    "ast_hash": "f08686b2b80374bd66543d4ef8df19ce",
+    "semantic_hash": "f08686b2b80374bd66543d4ef8df19ce"
+  },
+  "models/report_vong_doi_kh_kn/stg/stg_rvdkk_stag_payment_transfer.sql": {
+    "mtime": 1789973324.2777212,
+    "seen": 1796019529.447356,
+    "ast_hash": "4e6d6005a2fe804f849c46b2c5dcfe5c",
+    "semantic_hash": "4e6d6005a2fe804f849c46b2c5dcfe5c"
+  },
+  "models/report_vong_doi_kh_kn/stg/stg_rvdkk_stag_products.sql": {
+    "mtime": 1789973324.2778325,
+    "seen": 1796019529.447358,
+    "ast_hash": "5e303f5b64004acbd8b9c8e6dc3962e8",
+    "semantic_hash": "5e303f5b64004acbd8b9c8e6dc3962e8"
+  },
+  "models/report_vong_doi_kh_kn/stg/stg_rvdkk_stag_sources.sql": {
+    "mtime": 1789973324.277943,
+    "seen": 1796019529.44736,
+    "ast_hash": "296f4c56c899642ed44249274ffb84d5",
+    "semantic_hash": "296f4c56c899642ed44249274ffb84d5"
+  },
+  "models/stag_his_supply/int/int_shs_evaluation_supply.sql": {
+    "mtime": 1789973324.2783203,
+    "seen": 1796019529.447362,
+    "ast_hash": "04bb235ed2dc5a157b0bebdf7ea85ddd",
+    "semantic_hash": "04bb235ed2dc5a157b0bebdf7ea85ddd"
+  },
+  "models/stag_his_supply/int/int_shs_form_supply.sql": {
+    "mtime": 1789973324.278436,
+    "seen": 1796019529.4473631,
+    "ast_hash": "6fcacf1ce000005e9611ec3db190e974",
+    "semantic_hash": "6fcacf1ce000005e9611ec3db190e974"
+  },
+  "models/stag_his_supply/int/int_shs_inpatient_supply.sql": {
+    "mtime": 1789973324.2785833,
+    "seen": 1796019529.447365,
+    "ast_hash": "3caed29054ef0626e9bae00d1e0366f7",
+    "semantic_hash": "3caed29054ef0626e9bae00d1e0366f7"
+  },
+  "models/stag_his_supply/int/int_shs_lab_test_supply.sql": {
+    "mtime": 1789973324.2786956,
+    "seen": 1796019529.447367,
+    "ast_hash": "7a831f2c7cb8517c2be473dac109b9d5",
+    "semantic_hash": "7a831f2c7cb8517c2be473dac109b9d5"
+  },
+  "models/stag_his_supply/int/int_shs_specialty_supply.sql": {
+    "mtime": 1789973324.2788074,
+    "seen": 1796019529.4473689,
+    "ast_hash": "46c9d0a6b22bd372b7121021f9c43e24",
+    "semantic_hash": "46c9d0a6b22bd372b7121021f9c43e24"
+  },
+  "models/stag_his_supply/int/int_shs_supplies_union.sql": {
+    "mtime": 1789973324.278919,
+    "seen": 1796019529.44737,
+    "ast_hash": "cf0e6429b7e5505049182a8d43e9f4a2",
+    "semantic_hash": "cf0e6429b7e5505049182a8d43e9f4a2"
+  },
+  "models/stag_his_supply/int/int_shs_surgery_supply.sql": {
+    "mtime": 1789973324.2790437,
+    "seen": 1796019529.447372,
+    "ast_hash": "bc3d7263a64c2aa44b8bb2c92922b6a8",
+    "semantic_hash": "bc3d7263a64c2aa44b8bb2c92922b6a8"
+  },
+  "models/stag_his_supply/mart/mart_shs_form_supply.sql": {
+    "mtime": 1789973324.2792244,
+    "seen": 1796019529.447374,
+    "ast_hash": "6158aebf0b0ed628e3b4b7f44182fdd1",
+    "semantic_hash": "6158aebf0b0ed628e3b4b7f44182fdd1"
+  },
+  "models/stag_his_supply/stg/stg_shs_crm_lead.sql": {
+    "mtime": 1789973324.2795248,
+    "seen": 1796019529.4475808,
+    "ast_hash": "2dead07f71fcc6f7080093d57d483bc3",
+    "semantic_hash": "2dead07f71fcc6f7080093d57d483bc3"
+  },
+  "models/stag_his_supply/stg/stg_shs_sh_evaluation_supply_service_rel.sql": {
+    "mtime": 1789973324.2796319,
+    "seen": 1796019529.447582,
+    "ast_hash": "7bb10d2f1073a19225fb1b55436f47e3",
+    "semantic_hash": "7bb10d2f1073a19225fb1b55436f47e3"
+  },
+  "models/stag_his_supply/stg/stg_shs_sh_medical_appointment_register_walkin.sql": {
+    "mtime": 1789973324.2797444,
+    "seen": 1796019529.447584,
+    "ast_hash": "0f9f96a51df90de691c227a9edbe7e07",
+    "semantic_hash": "0f9f96a51df90de691c227a9edbe7e07"
+  },
+  "models/stag_his_supply/stg/stg_shs_sh_medical_evaluation.sql": {
+    "mtime": 1789973324.2798486,
+    "seen": 1796019529.447586,
+    "ast_hash": "515eb1682159c26041e7f979b2023b24",
+    "semantic_hash": "515eb1682159c26041e7f979b2023b24"
+  },
+  "models/stag_his_supply/stg/stg_shs_sh_medical_evaluation_supply.sql": {
+    "mtime": 1789973324.2799516,
+    "seen": 1796019529.4475882,
+    "ast_hash": "a2ef0d8bb17cc36caf3c2dd27bf51d2c",
+    "semantic_hash": "a2ef0d8bb17cc36caf3c2dd27bf51d2c"
+  },
+  "models/stag_his_supply/stg/stg_shs_sh_medical_health_center.sql": {
+    "mtime": 1789973324.2800648,
+    "seen": 1796019529.4475892,
+    "ast_hash": "bfd0032b9c5746dd0de1dd2edbe4b713",
+    "semantic_hash": "bfd0032b9c5746dd0de1dd2edbe4b713"
+  },
+  "models/stag_his_supply/stg/stg_shs_sh_medical_health_center_service.sql": {
+    "mtime": 1789973324.280188,
+    "seen": 1796019529.4475908,
+    "ast_hash": "c412064fe906122d7f5aacdfedb9f958",
+    "semantic_hash": "c412064fe906122d7f5aacdfedb9f958"
+  },
+  "models/stag_his_supply/stg/stg_shs_sh_medical_inpatient.sql": {
+    "mtime": 1789973324.2803035,
+    "seen": 1796019529.447593,
+    "ast_hash": "97a1c369c2b4ec277908f752db060fee",
+    "semantic_hash": "97a1c369c2b4ec277908f752db060fee"
+  },
+  "models/stag_his_supply/stg/stg_shs_sh_medical_lab_test.sql": {
+    "mtime": 1789973324.2804184,
+    "seen": 1796019529.447594,
+    "ast_hash": "115a21b6da62ad82930c788ebd44e9d2",
+    "semantic_hash": "115a21b6da62ad82930c788ebd44e9d2"
+  },
+  "models/stag_his_supply/stg/stg_shs_sh_medical_lab_test_material.sql": {
+    "mtime": 1789973324.280532,
+    "seen": 1796019529.447596,
+    "ast_hash": "7cf0ef36f497d3c08496d4f4063de235",
+    "semantic_hash": "7cf0ef36f497d3c08496d4f4063de235"
+  },
+  "models/stag_his_supply/stg/stg_shs_sh_medical_medicines.sql": {
+    "mtime": 1789973324.2809565,
+    "seen": 1796019529.447598,
+    "ast_hash": "9225886c717e8e7cc56ba224eddf675e",
+    "semantic_hash": "9225886c717e8e7cc56ba224eddf675e"
+  },
+  "models/stag_his_supply/stg/stg_shs_sh_medical_patient_rounding.sql": {
+    "mtime": 1789973324.2810984,
+    "seen": 1796019529.4475992,
+    "ast_hash": "aef8aa63c36181788b8569e0f7c58fdc",
+    "semantic_hash": "aef8aa63c36181788b8569e0f7c58fdc"
+  },
+  "models/stag_his_supply/stg/stg_shs_sh_medical_patient_rounding_medicines.sql": {
+    "mtime": 1789973324.281227,
+    "seen": 1796019529.4476008,
+    "ast_hash": "a7a3e78939f00267fbdd3374d8feed39",
+    "semantic_hash": "a7a3e78939f00267fbdd3374d8feed39"
+  },
+  "models/stag_his_supply/stg/stg_shs_sh_medical_specialty.sql": {
+    "mtime": 1789973324.2813642,
+    "seen": 1796019529.447603,
+    "ast_hash": "67377daab5546a30117aeacd9f87cc8a",
+    "semantic_hash": "67377daab5546a30117aeacd9f87cc8a"
+  },
+  "models/stag_his_supply/stg/stg_shs_sh_medical_specialty_supply.sql": {
+    "mtime": 1789973324.2814803,
+    "seen": 1796019529.447604,
+    "ast_hash": "051283f3ce5a2e72d1572472ddc3db3d",
+    "semantic_hash": "051283f3ce5a2e72d1572472ddc3db3d"
+  },
+  "models/stag_his_supply/stg/stg_shs_sh_medical_surgery.sql": {
+    "mtime": 1789973324.2816062,
+    "seen": 1796019529.447606,
+    "ast_hash": "636ceabfb215a9f7ebbc4566b480e8fd",
+    "semantic_hash": "636ceabfb215a9f7ebbc4566b480e8fd"
+  },
+  "models/stag_his_supply/stg/stg_shs_sh_medical_surgery_supply.sql": {
+    "mtime": 1789973324.2817388,
+    "seen": 1796019529.447608,
+    "ast_hash": "94bedbb9984e98b43506b8f11ba4d2ba",
+    "semantic_hash": "94bedbb9984e98b43506b8f11ba4d2ba"
+  },
+  "models/stag_his_supply/stg/stg_shs_sh_rounding_service_rel.sql": {
+    "mtime": 1789973324.281858,
+    "seen": 1796019529.4476092,
+    "ast_hash": "569da59c46bb3064e5db13bc36ff8c0a",
+    "semantic_hash": "569da59c46bb3064e5db13bc36ff8c0a"
+  },
+  "models/stag_his_supply/stg/stg_shs_sh_surgery_specialty_service_rel.sql": {
+    "mtime": 1789973324.2819712,
+    "seen": 1796019529.4476109,
+    "ast_hash": "a0bb338ca94e9a7d982b71f3193e8b67",
+    "semantic_hash": "a0bb338ca94e9a7d982b71f3193e8b67"
+  },
+  "models/stag_his_supply/stg/stg_shs_sh_surgery_supply_service_rel.sql": {
+    "mtime": 1789973324.282088,
+    "seen": 1796019529.4476118,
+    "ast_hash": "b566d6b012268f7f26d57516bbf0178d",
+    "semantic_hash": "b566d6b012268f7f26d57516bbf0178d"
+  },
+  "models/stag_his_supply/stg/stg_shs_stock_location.sql": {
+    "mtime": 1789973324.2822073,
+    "seen": 1796019529.447614,
+    "ast_hash": "445508e7c97843b156ec6c09a8b8da07",
+    "semantic_hash": "445508e7c97843b156ec6c09a8b8da07"
+  },
+  "models/stag_his_supply/stg/stg_shs_stock_picking.sql": {
+    "mtime": 1789973324.2823236,
+    "seen": 1796019529.447616,
+    "ast_hash": "a3dd44779a892269000c195d9ea480b9",
+    "semantic_hash": "a3dd44779a892269000c195d9ea480b9"
+  },
+  "models/stag_his_supply/stg/stg_shs_uom_uom.sql": {
+    "mtime": 1789973324.282437,
+    "seen": 1796019529.447617,
+    "ast_hash": "c70c82b427ed1c1ebf336a69544de427",
+    "semantic_hash": "c70c82b427ed1c1ebf336a69544de427"
+  },
+  "queries/account_account.sql": {
+    "mtime": 1790233893.4277484,
+    "seen": 1796019529.447619,
+    "ast_hash": "b66b263dcc2881b11a32a8ccda172f7b",
+    "semantic_hash": "b66b263dcc2881b11a32a8ccda172f7b"
+  },
+  "models/report_kn_sale_online/int/kn_sale_online/source.yml": {
+    "mtime": 1796019797.0473895,
+    "seen": 1796019798.670561,
+    "ast_hash": "75ebfbb56ae589074dadac27ad2ca4af",
+    "semantic_hash": "75ebfbb56ae589074dadac27ad2ca4af"
+  },
+  "models/report_pr_consultant/int/pr_consultant/source.yml": {
+    "mtime": 1796019797.0477636,
+    "seen": 1796019798.673813,
+    "ast_hash": "04c95cc06cf42a1e2216fec4c5230b50",
+    "semantic_hash": "04c95cc06cf42a1e2216fec4c5230b50"
+  }
+}

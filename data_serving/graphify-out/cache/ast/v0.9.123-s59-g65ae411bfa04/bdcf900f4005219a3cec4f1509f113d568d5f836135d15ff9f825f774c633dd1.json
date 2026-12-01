@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_models_erp_staging_products_int_int_stps_flags_sql", "label": "int_stps_flags.sql", "file_type": "code", "source_file": "models/erp_staging/products/int/int_stps_flags.sql", "source_location": null}], "edges": []}

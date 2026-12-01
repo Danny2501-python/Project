@@ -1,0 +1,1 @@
+select * from "new_product"."public"."stag_payment_transfer"

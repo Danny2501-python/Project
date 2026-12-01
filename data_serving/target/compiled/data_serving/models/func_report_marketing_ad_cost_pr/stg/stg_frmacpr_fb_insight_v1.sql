@@ -1,0 +1,1 @@
+SELECT * FROM "new_product"."public"."stg_fb_insight_old_pr"

@@ -1,0 +1,549 @@
+id,csv_start,csv_end,name_as_stored,legacy_method,mentions_lon_dtls_fact,coverage,next_dependency
+CV_0001,4464,4464,Cho vay-D? n? n?i b?ng ngày quy ??i,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC else 0 end),True,PARTIAL_MAPPING,"report grain, cutoff and reconciliation evidence"
+CV_0002,4465,4465,Cho vay-D? n? n?i b?ng ngày nguyên t?,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_TC else 0 end),True,PARTIAL_MAPPING,"report grain, cutoff and reconciliation evidence"
+CV_0003,4466,4466,Cho vay-D? n? ngo?i b?ng ngày quy ??i,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 2 then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC else 0 end),True,PARTIAL_MAPPING,"report grain, cutoff and reconciliation evidence"
+CV_0004,4467,4467,Cho vay-D? n? ngo?i b?ng ngày nguyên t?,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 2 then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_TC else 0 end),True,PARTIAL_MAPPING,"report grain, cutoff and reconciliation evidence"
+CV_0005,4468,4468,Cho vay-D? n? trái phi?u ngày quy ??i,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 3 then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC else 0 end),True,PARTIAL_MAPPING,"report grain, cutoff and reconciliation evidence"
+CV_0006,4469,4469,Cho vay-D? n? trái phi?u ngày nguyên t?,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 3 then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_TC else 0 end),True,PARTIAL_MAPPING,"report grain, cutoff and reconciliation evidence"
+CV_0007,4470,4470,Cho vay-D? n? CVUT ngày quy ??i,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 4 then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0008,4471,4471,Cho vay-D? n? CVUT ngày nguyên t?,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 4 then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_TC else 0 end),True,NOT_TESTED,requirement review
+CV_0009,4472,4472,Cho vay-D? n? cho vay h?p v?n ngày quy ??i,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 5 then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0010,4473,4473,Cho vay-D? n? cho vay h?p v?n ngày nguyên t?,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 5 then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_TC else 0 end),True,NOT_TESTED,requirement review
+CV_0011,4474,4474,Cho vay-D? n? có TSB? quy ??i,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.SECRD_OSTD_BAL_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0012,4475,4475,Cho vay-D? n? có TSB? nguyên t?,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.SECRD_OSTD_BAL_AMT_IN_TC else 0 end),True,NOT_TESTED,requirement review
+CV_0013,4476,4476,Cho vay-D? n? không TSB? quy ??i,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.UNSECRD_OSTD_BAL_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0014,4477,4477,Cho vay-D? n? không TSB? nguyên t?,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.UNSECRD_OSTD_BAL_AMT_IN_TC else 0 end),True,NOT_TESTED,requirement review
+CV_0015,4478,4478,Cho vay-D? n? hôm tr??c quy ??i,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.PREV_DAY_END_OSTD_BAL_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0016,4479,4479,Cho vay-D? n? hôm tr??c nguyên t?,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.PREV_DAY_END_OSTD_BAL_AMT_IN_TC else 0 end),True,NOT_TESTED,requirement review
+CV_0017,4480,4480,Cho vay-D? n? cu?i tháng tr??c quy ??i,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.PREV_MTH_END_OSTD_BAL_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0018,4481,4481,Cho vay-D? n? cu?i tháng tr??c nguyên t?,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.PREV_MTH_END_OSTD_BAL_AMT_IN_TC else 0 end),True,NOT_TESTED,requirement review
+CV_0019,4482,4482,Cho vay-D? n? cu?i quý tr??c quy ??i,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.PREV_QTR_END_OSTD_BAL_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0020,4483,4483,Cho vay-D? n? cu?i quý tr??c nguyên t?,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.PREV_QTR_END_OSTD_BAL_AMT_IN_TC else 0 end),True,NOT_TESTED,requirement review
+CV_0021,4484,4484,Cho vay-D? n? cu?i n?m tr??c quy ??i,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.PREV_YR_END_OSTD_BAL_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0022,4485,4485,Cho vay-D? n? cu?i n?m tr??c nguyên t?,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.PREV_YR_END_OSTD_BAL_AMT_IN_TC else 0 end),True,NOT_TESTED,requirement review
+CV_0023,4486,4486,Cho vay-D? n? BQ tháng quy ??i,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.MTD_AVG_BAL_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0024,4487,4487,Cho vay-D? n? BQ tháng nguyên t?,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.MTD_AVG_BAL_AMT_IN_TC else 0 end),True,NOT_TESTED,requirement review
+CV_0025,4488,4488,Cho vay-D? n? BQ quý quy ??i,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.QTD_AVG_BAL_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0026,4489,4489,Cho vay-D? n? BQ quý nguyên t?,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.QTD_AVG_BAL_AMT_IN_TC else 0 end),True,NOT_TESTED,requirement review
+CV_0027,4490,4490,Cho vay-D? n? BQ n?m quy ??i,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.YTD_AVG_BAL_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0028,4491,4491,Cho vay-D? n? BQ n?m nguyên t?,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.YTD_AVG_BAL_AMT_IN_TC else 0 end),True,NOT_TESTED,requirement review
+CV_0029,4492,4492,Cho vay-Gi?i ngân n?m quy ??i,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.YTD_RLSE_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0030,4493,4493,Cho vay-Gi?i ngân n?m nguyên t?,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.YTD_RLSE_AMT_IN_TC else 0 end),True,NOT_TESTED,requirement review
+CV_0031,4494,4494,Cho vay-S? ti?n tr? n? g?c trong n?m quy ??i,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.YTD_PRNCPL_PD_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0032,4495,4495,Cho vay-S? ti?n tr? n? g?c trong n?m nguyên t?,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.YTD_PRNCPL_PD_AMT_IN_TC else 0 end),True,NOT_TESTED,requirement review
+CV_0033,4496,4496,Cho vay-D? n? ng?n h?n quy ??i,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 and edw_dtm.LON_DTLS_FACT.LON_TRM_TYP_SR_KEY = 1 then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0034,4497,4497,Cho vay-D? n? trung h?n quy ??i,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 and edw_dtm.LON_DTLS_FACT.LON_TRM_TYP_SR_KEY = 2 then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0035,4498,4498,Cho vay-D? n? dài h?n quy ??i,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 and edw_dtm.LON_DTLS_FACT.LON_TRM_TYP_SR_KEY = 3 then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0036,4499,4499,Cho vay-D? n? x?u quy ??i,"sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 and edw_dtm.LON_DTLS_FACT.LON_GRP_ACT_LVL_SR_KEY in(3,4,5) then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC else 0 end)",True,NOT_TESTED,requirement review
+CV_0037,4500,4500,Cho vay-D? n? nhóm 2 quy ??i,sum(case when edw_dtm.LON_DTLS_FACT.DATA_SRC_SR_KEY = 1 and edw_dtm.LON_DTLS_FACT.LON_GRP_ACT_LVL_SR_KEY in(2) then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0038,4501,4501,Cho vay-Gi?i ngân tháng ng?n h?n quy ??i,sum(case when edw_dtm.LON_DTLS_FACT.LON_TRM_MTH  <=  12 then edw_dtm.LON_DTLS_FACT.MTD_RLSE_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0039,4502,4502,Cho vay-Gi?i ngân tháng ng?n h?n VND quy ??i,sum( case when edw_dtm.LON_DTLS_FACT.TRNS_CUR_CD = 'VND' then case when edw_dtm.LON_DTLS_FACT.LON_TRM_MTH  <=  12 then edw_dtm.LON_DTLS_FACT.MTD_RLSE_AMT_IN_LC else 0 end end),True,NOT_TESTED,requirement review
+CV_0040,4503,4503,Cho vay-Gi?i ngân tháng ng?n h?n USD quy ??i,sum( case when edw_dtm.LON_DTLS_FACT.TRNS_CUR_CD = 'USD' then case when edw_dtm.LON_DTLS_FACT.LON_TRM_MTH  <=  12 then edw_dtm.LON_DTLS_FACT.MTD_RLSE_AMT_IN_LC else 0 end end),True,NOT_TESTED,requirement review
+CV_0049,4619,4619,Cho vay-S? ngày trong tu?n,edw_dtm.TM_DIM.CLNDR_DAY_NBR_IN_WK,False,NOT_TESTED,requirement review
+CV_0053,4620,4620,Cho vay-S? tu?n trong n?m,edw_dtm.TM_DIM.CLNDR_WK_NBR_IN_YR,False,NOT_TESTED,requirement review
+CV_0057,4621,4621,Cho vay-Tên PGD,"COALESCE(edw_dtm.BRNCH_DIM.BRNCH_NM_2,edw_dtm.BRNCH_DIM.BRNCH_NM)",False,NOT_TESTED,requirement review
+CV_0058,4622,4622,Cho vay-Mã - Tên PGD,"edw_dtm.BRNCH_DIM.BRNCH_CD || '-' || COALESCE(edw_dtm.BRNCH_DIM.BRNCH_NM_2,edw_dtm.BRNCH_DIM.BRNCH_NM)",False,NOT_TESTED,requirement review
+CV_0061,4623,4623,Cho vay-Mã - Tên chi nhánh,edw_dtm.BRNCH_DIM.PRI_BRNCH_CD || '-' || edw_dtm.BRNCH_DIM.PRI_BRNCH_NM,False,NOT_TESTED,requirement review
+CV_0072,4624,4624,Cho vay-Mã CN TK th? h??ng,BRNCH_DIM_BEN.PRI_BRNCH_CD,False,NOT_TESTED,requirement review
+CV_0073,4625,4625,Cho vay-Tên chi nhánh TK th? h??ng,BRNCH_DIM_BEN.PRI_BRNCH_NM,False,NOT_TESTED,requirement review
+CV_0074,4626,4626,Cho vay-S? CIF,edw_dtm.CUS_DTLS_DIM.CUS_CIF_NBR,False,NOT_TESTED,requirement review
+CV_0076,4627,4627,Cho vay-Mã PGD t?o CIF,edw_dtm.CUS_DTLS_DIM.BRNCH_CD,False,NOT_TESTED,requirement review
+CV_0077,4628,4628,Cho vay-Mã CN t?o CIF,"substring(edw_dtm.CUS_DTLS_DIM.BRNCH_CD,1,3)",False,NOT_TESTED,requirement review
+CV_0078,4629,4629,Cho vay-S? ID,edw_dtm.CUS_DIM.CUS_ID_NBR,False,NOT_TESTED,requirement review
+CV_0079,4630,4630,Cho vay-Mã lo?i ID,edw_dtm.CUS_DIM.CUS_ID_TYP_CD,False,NOT_TESTED,requirement review
+CV_0080,4631,4631,Cho vay-Tên lo?i ID,edw_dtm.CUS_DIM.CUS_ID_TYP_DSC,False,NOT_TESTED,requirement review
+CV_0081,4632,4632,Cho vay-Ngày c?p ID,edw_dtm.CUS_DIM.CUS_ID_ISSU_DT,False,NOT_TESTED,requirement review
+CV_0082,4633,4633,Cho vay-N?i c?p ID,edw_dtm.CUS_DIM.CUS_ID_ISSU_PLC,False,NOT_TESTED,requirement review
+CV_0083,4634,4634,Cho vay-Ngày t?o CIF,edw_dtm.CUS_DIM.CUS_CREA_DT,False,NOT_TESTED,requirement review
+CV_0084,4635,4635,Cho vay-Mã s? thu?,edw_dtm.CUS_DIM.CUS_TAX_CD,False,NOT_TESTED,requirement review
+CV_0085,4636,4636,Cho vay-Mã tr?ng thái khách hàng,edw_dtm.CUS_STS_DIM.CUS_STS_CD,False,NOT_TESTED,requirement review
+CV_0086,4637,4637,Cho vay-Tên tr?ng thái khách hàng,edw_dtm.CUS_STS_DIM.CUS_STS_DSC,False,NOT_TESTED,requirement review
+CV_0087,4638,4638,Cho vay-H?n m?c khách hàng,edw_dtm.CUS_DTLS_DIM.CUS_LMT_AMT_IN_LC,False,NOT_TESTED,requirement review
+CV_0088,4639,4639,Cho vay-Ngày h?t h?n m?c khách hàng,edw_dtm.CUS_DTLS_DIM.CUS_LMT_EXPRY_DT,False,NOT_TESTED,requirement review
+CV_0089,4640,4640,Cho vay-H?n m?c lo?i tr?,edw_dtm.CUS_DTLS_DIM.EXMPTN_AMT,False,NOT_TESTED,requirement review
+CV_0090,4641,4641,Cho vay-Nhóm n? khách hàng,edw_dtm.CUS_DTLS_DIM.LON_GRP,False,NOT_TESTED,requirement review
+CV_0091,4642,4642,Cho vay-Nhóm n? khách hàng hôm qua,edw_dtm.CUS_DTLS_DIM.PREV_LON_GRP,False,NOT_TESTED,requirement review
+CV_0092,4643,4643,Cho vay-Mã cán b? t?o CIF,edw_dtm.CUS_DTLS_DIM.OFFCR_CD,False,NOT_TESTED,requirement review
+CV_0093,4644,4644,Cho vay-Mã lý do chuy?n nhóm n?,LON_RSN_DEBT_DIM.LON_RSN_CD,False,NOT_TESTED,requirement review
+CV_0094,4645,4645,Cho vay-Tên lý do chuy?n nhóm n?,LON_RSN_DEBT_DIM.LON_RSN_DSC,False,NOT_TESTED,requirement review
+CV_0095,4646,4646,Cho vay-Nhóm n? theo h?ng r?i ro,edw_dtm.CUS_DTLS_DIM.CUS_CRDT_RTNG,False,NOT_TESTED,requirement review
+CV_0096,4647,4647,Cho vay-Nhóm n? theo CIC,edw_dtm.CUS_DTLS_DIM.LON_GRP_CIC,False,NOT_TESTED,requirement review
+CV_0097,4648,4648,Cho vay-Thông tin v? Khách hàng t? vong,edw_dtm.CUS_DIM.LON_DD_NOTE,False,NOT_TESTED,requirement review
+CV_0098,4649,4649,Cho vay-Tình tr?ng hôn nhân,edw_dtm.CUS_MRTL_STS_DIM.CUS_MRTL_STS_DSC,False,NOT_TESTED,requirement review
+CV_0099,4650,4650,Cho vay-Gi?i tính,edw_dtm.CUS_DTLS_DIM.CUS_GEN,False,NOT_TESTED,requirement review
+CV_0100,4651,4651,Cho vay-Ngày sinh,cast(edw_dtm.CUS_DTLS_DIM.CUS_DOB as varchar),False,NOT_TESTED,requirement review
+CV_0101,4652,4652,Cho vay-N?m sinh,"cast(substr(cast(edw_dtm.CUS_DTLS_DIM.CUS_DOB as varchar),1,4) as int)",False,NOT_TESTED,requirement review
+CV_0102,4653,4653,Cho vay-N?i sinh,edw_dtm.CUS_DTLS_DIM.CUS_PLC_OF_BRTH,False,NOT_TESTED,requirement review
+CV_0103,4654,4654,Cho vay-Qu?c t?ch,edw_dtm.CUS_DTLS_DIM.CUS_CTZ,False,NOT_TESTED,requirement review
+CV_0104,4655,4655,Cho vay-C? c? trú,edw_dtm.CUS_DTLS_DIM.RESDN_FLAG,False,NOT_TESTED,requirement review
+CV_0105,4656,4656,Cho vay-Mã qu?c gia ho?t ??ng,edw_dtm.CUS_DTLS_DIM.CUS_OPR_CTRY_CD,False,NOT_TESTED,requirement review
+CV_0106,4657,4657,Cho vay-V?n ch? s? h?u,edw_dtm.CUS_DTLS_DIM.CUS_AUTHRSD_CPTL,False,NOT_TESTED,requirement review
+CV_0107,4658,4658,Cho vay-Doanh thu,edw_dtm.CUS_DTLS_DIM.SGMNT_NET_REV,False,NOT_TESTED,requirement review
+CV_0108,4659,4659,Cho vay-L?i nhu?n,edw_dtm.CUS_DTLS_DIM.TOT_NET_INCM,False,NOT_TESTED,requirement review
+CV_0109,4660,4660,Cho vay-Ngày thành l?p,edw_dtm.CUS_DTLS_DIM.CUS_INCN_DT,False,NOT_TESTED,requirement review
+CV_0110,4661,4661,Cho vay-Mã lo?i khách hàng,edw_dtm.CUS_TYP_DIM.CUS_TYP_CD,False,NOT_TESTED,requirement review
+CV_0111,4662,4662,Cho vay-Tên lo?i khách hàng,edw_dtm.CUS_TYP_DIM.CUS_TYP_DSC,False,NOT_TESTED,requirement review
+CV_0112,4663,4663,Cho vay-Mã phân khúc,edw_dtm.CUS_SGMNT_DIM.CUS_SGMNT_CD,False,NOT_TESTED,requirement review
+CV_0113,4664,4664,Cho vay-Tên phân khúc,edw_dtm.CUS_SGMNT_DIM.CUS_SGMNT_DSC,False,NOT_TESTED,requirement review
+CV_0114,4665,4665,Cho vay-Mã- tên phân khúc,edw_dtm.CUS_SGMNT_DIM.CUS_SGMNT_CD|| '-' ||edw_dtm.CUS_SGMNT_DIM.CUS_SGMNT_DSC,False,NOT_TESTED,requirement review
+CV_0115,4666,4666,Cho vay-Lo?i KH (Cá nhân/T? ch?c/Khác),edw_dtm.CUS_SGMNT_DIM.CUS_TYP_CD,False,NOT_TESTED,requirement review
+CV_0116,4667,4667,Cho vay-Tên nhóm khách hàng,edw_dtm.CUS_SGMNT_DIM.SGMNT_GRP1_DSC,False,NOT_TESTED,requirement review
+CV_0117,4668,4668,Cho vay-Nhóm phân khúc (KHDN),edw_dtm.CUS_SGMNT_DIM.SGMNT_GRP3_DSC,False,NOT_TESTED,requirement review
+CV_0118,4669,4669,Cho vay-Mã phân khúc (DA),CUS_DMN_DIM.CUS_SGMNT_DMN_SR_KEY,False,NOT_TESTED,requirement review
+CV_0119,4670,4676,Cho vay-Nhóm phân khúc (KHDN 2),"case
+
+when edw_dtm.CUS_SGMNT_DIM.CUS_SGMNT_CD in ( '06','07','08') then 'KHDN L?N'
+
+when edw_dtm.CUS_SGMNT_DIM.CUS_SGMNT_CD in ( '01','02','03','05', '89','99') then 'KHDN VVN'
+
+when edw_dtm.CUS_SGMNT_DIM.CUS_SGMNT_CD in ( '04','09') then 'KHDN FDI' end",False,NOT_TESTED,requirement review
+CV_0120,4677,4677,Cho vay-Phân khúc d? ki?n,Case when edw_dtm.CUS_DIM.CUS_SGMNT_EXPECTED is null then edw_dtm.CUS_SGMNT_DIM.CUS_SGMNT_CD else  edw_dtm.CUS_DIM.CUS_SGMNT_EXPECTED end,False,NOT_TESTED,requirement review
+CV_0121,4678,4678,Cho vay-??a ch?,"edw_dtm.CNTCT_DIM.MALG_CUS_ADDR_LINE_1  ||  ', ' || edw_dtm.CNTCT_DIM.MALG_CUS_ADDR_LINE_2 || ', ' || edw_dtm.CNTCT_DIM.MALG_CUS_ADDR_LINE_3 || ', ' || edw_dtm.CNTCT_DIM.MALG_CUS_ADDR_LINE_4",False,NOT_TESTED,requirement review
+CV_0122,4679,4679,Cho vay-Huy?n,edw_dtm.CNTCT_DIM.MALG_DIST_NM,False,NOT_TESTED,requirement review
+CV_0123,4680,4680,Cho vay-Tên t?nh,A_GLOB_PRVNCE.PRVNCE_DSC,False,NOT_TESTED,requirement review
+CV_0124,4681,4681,Cho vay-Mã t?nh,edw_dtm.CNTCT_DIM.MALG_PRVNCE_CD,False,NOT_TESTED,requirement review
+CV_0125,4682,4682,Cho vay-N??c,edw_dtm.CNTCT_DIM.MALG_CTRY_CD,False,NOT_TESTED,requirement review
+CV_0126,4683,4683,Cho vay-Qu?c gia,edw_dtm.CNTCT_DIM.NATN_CD,False,NOT_TESTED,requirement review
+CV_0127,4684,4684,Cho vay-Mã c? trú,edw_dtm.CNTCT_DIM.RESIDENCY_CD,False,NOT_TESTED,requirement review
+CV_0128,4685,4685,Cho vay-Qu?c gia c? trú,edw_dtm.CNTCT_DIM.RESIDENCY_CTRY,False,NOT_TESTED,requirement review
+CV_0129,4686,4686,Cho vay-S? ?i?n tho?i,"COALESCE(edw_dtm.CNTCT_DIM.ALTR_TEL,edw_dtm.CNTCT_DIM.HOME_TEL,edw_dtm.CNTCT_DIM.EMPR_TEL,edw_dtm.CNTCT_DIM.BUSS_TEL)",False,NOT_TESTED,requirement review
+CV_0130,4687,4687,Cho vay-Email,"COALESCE(edw_dtm.CNTCT_DIM.EMAIL, edw_dtm.CNTCT_DIM.WRK_EMAIL)",False,NOT_TESTED,requirement review
+CV_0131,4688,4688,Cho vay-Fax,edw_dtm.CNTCT_DIM.FAX,False,NOT_TESTED,requirement review
+CV_0132,4689,4689,Cho vay-X?p h?ng khách hàng k? tr??c,edw_dtm.CUS_DTLS_DIM.PREV_CUS_GRE,False,NOT_TESTED,requirement review
+CV_0133,4690,4690,Cho vay-X?p h?ng khách hàng,edw_dtm.CUS_DTLS_DIM.CUS_GRE,False,NOT_TESTED,requirement review
+CV_0134,4691,4691,Cho vay-T?ng ?i?m tài chính,edw_dtm.CUS_DTLS_DIM.TOT_FIN_MRK_SCRD,False,NOT_TESTED,requirement review
+CV_0135,4692,4692,Cho vay-T?ng ?i?m phi tài chính,edw_dtm.CUS_DTLS_DIM.TOT_NON_FIN_MRK_SCRD,False,NOT_TESTED,requirement review
+CV_0136,4693,4693,Cho vay-Mã lo?i hình khách hàng,edw_dtm.CUS_CLS_DIM.CUS_CLS_CD,False,NOT_TESTED,requirement review
+CV_0137,4694,4694,Cho vay-Tên lo?i hình khách hàng,edw_dtm.CUS_CLS_DIM.CUS_CLS_DSC,False,NOT_TESTED,requirement review
+CV_0138,4695,4695,Cho vay-Mã nhóm lo?i hình khách hàng,edw_dtm.CUS_CLS_DIM.GRP1_CD,False,NOT_TESTED,requirement review
+CV_0139,4696,4696,Cho vay-Tên nhóm lo?i hình khách hàng,edw_dtm.CUS_CLS_DIM.GRP1_DSC,False,NOT_TESTED,requirement review
+CV_0140,4697,4697,Cho vay-Mã ngành kinh t? c?p 1,edw_dtm.CUS_BUSS_LINE_DIM.INDUS_CLSF_LVL_1_CD,False,NOT_TESTED,requirement review
+CV_0141,4698,4698,Cho vay-Tên ngành kinh t? c?p 1,edw_dtm.CUS_BUSS_LINE_DIM.INDUS_CLSF_LVL_1_DSC,False,NOT_TESTED,requirement review
+CV_0142,4699,4699,Cho vay-Mã ngành kinh t? c?p 2,edw_dtm.CUS_BUSS_LINE_DIM.BUSS_LINE_CD,False,NOT_TESTED,requirement review
+CV_0143,4700,4700,Cho vay-Tên ngành kinh t? c?p 2,edw_dtm.CUS_BUSS_LINE_DIM.BUSS_LINE_DSC,False,NOT_TESTED,requirement review
+CV_0144,4701,4701,Cho vay-Mã thành ph?n kinh t?,SBV_CUS_SECTR_DIM.SBV_CUS_SECTR_CD,False,NOT_TESTED,requirement review
+CV_0145,4702,4702,Cho vay-Tên thành ph?n kinh t?,SBV_CUS_SECTR_DIM.CUS_SECTR_DSC,False,NOT_TESTED,requirement review
+CV_0146,4703,4703,Cho vay-S? CIF nhóm KHLQ,edw_dtm.CUS_RELTNS_DIM.MAIN_CIF_NBR,False,NOT_TESTED,requirement review
+CV_0147,4704,4704,Cho vay-Tên nhóm KHLQ,edw_dtm.CUS_RELTNS_DIM.MAIN_CUS_NM,False,NOT_TESTED,requirement review
+CV_0148,4705,4705,Cho vay-Mã KHLQ,edw_dtm.CUS_RELTNS_DIM.RELTNS_CD,False,NOT_TESTED,requirement review
+CV_0149,4706,4706,Cho vay-Tên KHLQ,edw_dtm.CUS_RELTNS_DIM.RELTNS_DSC,False,NOT_TESTED,requirement review
+CV_0150,4707,4707,Cho vay-Lo?i khách hàng trung tâm,edw_dtm.CUS_RELTNS_DIM.MAIN_CUS_TYP_CD,False,NOT_TESTED,requirement review
+CV_0151,4708,4708,Cho vay-Lo?i khách hàng thành viên,edw_dtm.CUS_RELTNS_DIM.RLTD_CUS_TYP_CD,False,NOT_TESTED,requirement review
+CV_0152,4709,4709,Cho vay-C? SMS nh?c n? t? ??ng,edw_dtm.CUS_DTLS_DIM.SIGN_UP_SMS_AUTO_RED_FLAG,False,NOT_TESTED,requirement review
+CV_0153,4710,4710,Cho vay-C? IPAY,case when edw_dtm.CUS_SVC_FLAG_DIM.IPAY_FLAG > 0 then 1 else 0 end,False,NOT_TESTED,requirement review
+CV_0154,4711,4711,Cho vay-C? SMS B?SD,edw_dtm.CUS_SVC_FLAG_DIM.SMS_BDSD_FLAG,False,NOT_TESTED,requirement review
+CV_0155,4712,4712,Cho vay-C? chi l??ng t?i VTB,edw_dtm.CUS_SVC_FLAG_DIM.SAL_FAG,False,NOT_TESTED,requirement review
+CV_0156,4713,4713,Cho vay-C? th? Epartner,edw_dtm.CUS_SVC_FLAG_DIM.EPARTNER_FLAG,False,NOT_TESTED,requirement review
+CV_0157,4714,4714,Cho vay-C? th? Visa Credit,edw_dtm.CUS_SVC_FLAG_DIM.VISA_CRDT_FLAG,False,NOT_TESTED,requirement review
+CV_0158,4715,4715,Cho vay-C? th? Visa Debit,edw_dtm.CUS_SVC_FLAG_DIM.VISA_DEBT_FLAG,False,NOT_TESTED,requirement review
+CV_0159,4716,4716,Cho vay-C? th? Master Credit,edw_dtm.CUS_SVC_FLAG_DIM.MASTER_CRDT_FLAG,False,NOT_TESTED,requirement review
+CV_0160,4717,4717,Cho vay-C? th? Master Debit,edw_dtm.CUS_SVC_FLAG_DIM.MASTER_DEBT_FLAG,False,NOT_TESTED,requirement review
+CV_0161,4718,4718,Cho vay-C? th? Jcb,edw_dtm.CUS_SVC_FLAG_DIM.JCB_FLAG,False,NOT_TESTED,requirement review
+CV_0162,4719,4719,Cho vay-C? KH t? vong,edw_dtm.CUS_DIM.LON_DD_FLG,False,NOT_TESTED,requirement review
+CV_0163,4720,4720,Cho vay-C? IPay có GDTC 3 tháng g?n nh?t,edw_dtm.CUS_HQ_FLAG_DIM.GDTC_3M_FLG,False,NOT_TESTED,requirement review
+CV_0164,4721,4721,Cho vay-C? t?o VietQR trong 12 tháng g?n nh?t,edw_dtm.CUS_HQ_FLAG_DIM.VIETQR_FLG,False,NOT_TESTED,requirement review
+CV_0165,4722,4722,Cho vay-C? giao d?ch VietQR 3 tháng g?n nh?t,case when edw_dtm.CUS_HQ_FLAG_DIM.VIETQR_3M = 1 or edw_dtm.CUS_HQ_FLAG_DIM.VIETQR_OUT_3M =1 then 1 else 0 end,False,NOT_TESTED,requirement review
+CV_0166,4723,4723,Cho vay-C? giao d?ch VietQR 12 tháng g?n nh?t,case when edw_dtm.CUS_HQ_FLAG_DIM.VIETQR_12M = 1 or edw_dtm.CUS_HQ_FLAG_DIM.VIETQR_OUT_12M =1 then 1 else 0 end,False,NOT_TESTED,requirement review
+CV_0167,4724,4724,Cho vay-S? CIF KH th? h??ng,CUS_DIM_BEN.CUS_CIF_NBR,False,NOT_TESTED,requirement review
+CV_0168,4725,4725,Cho vay-Tên khách hàng th? h??ng,CUS_DIM_BEN.CUS_FULL_NM,False,NOT_TESTED,requirement review
+CV_0169,4726,4726,Cho vay-Mã phân khúc KH th? h??ng,CUS_SGMNT_DIM_LON_BEN.CUS_SGMNT_CD,False,NOT_TESTED,requirement review
+CV_0170,4727,4727,Cho vay-Mã ngành kinh t? c?p 1 KH th? h??ng,CUS_BUSS_LINE_DIM_LON_BEN.INDUS_CLSF_LVL_1_CD,False,NOT_TESTED,requirement review
+CV_0171,4728,4728,Cho vay-Mã ngành kinh t? c?p 2 KH th? h??ng,CUS_BUSS_LINE_DIM_LON_BEN.BUSS_LINE_CD,False,NOT_TESTED,requirement review
+CV_0172,4729,4729,Cho vay-S? CIF chính,"case when CUS_DTLS_DIM_MAIN.CUS_CIF_NBR in ('@DG','N/A','@DM') then edw_dtm.CUS_DTLS_DIM.CUS_CIF_NBR else CUS_DTLS_DIM_MAIN.CUS_CIF_NBR end",False,NOT_TESTED,requirement review
+CV_0173,4730,4730,Cho vay-Tên khách hàng chính,"case when CUS_DIM_MAIN.CUS_FULL_NM in ('Dummy Record','Not Applicable','Data Gap') then edw_dtm.CUS_DIM.CUS_FULL_NM else CUS_DIM_MAIN.CUS_FULL_NM end",False,NOT_TESTED,requirement review
+CV_0174,4731,4731,Cho vay-H?n m?c khách hàng chính,CUS_DTLS_DIM_MAIN.CUS_LMT_AMT_IN_LC,False,NOT_TESTED,requirement review
+CV_0175,4732,4732,Cho vay-Nhóm n? khách hàng chính,CUS_DTLS_DIM_MAIN.LON_GRP,False,NOT_TESTED,requirement review
+CV_0176,4733,4733,Cho vay-Mã- tên phân khúc chính,CUS_SGMNT_DIM_MAIN.CUS_SGMNT_CD|| '-' ||CUS_SGMNT_DIM_MAIN.CUS_SGMNT_DSC,False,NOT_TESTED,requirement review
+CV_0177,4734,4734,Cho vay-Ngành/l?nh v?c ki?m soát HMRR,"""LOS_COM_STRGC_CUS"".""ETRY_NM""",False,NOT_TESTED,requirement review
+CV_0178,4735,4735,Cho vay-Lý do trình TSC v? ?i?u ki?n tín d?ng v?i khách hàng,LOS_COM_TN_TENOR_CND.ETRY_NM,False,NOT_TESTED,requirement review
+CV_0179,4736,4736,Cho vay-Trình/Không trình TSC v? m?c/?i?u ki?n tín d?ng v?i KH,edw_dtm.LON_FAC_APP_DIM.APPR_EXCEP_AA,False,NOT_TESTED,requirement review
+CV_0180,4737,4737,Cho vay-S? h?p ??ng,edw_dtm.LON_FAC_APP_DIM.CMTMNT_NBR,False,NOT_TESTED,requirement review
+CV_0181,4738,4738,Cho vay-S? CIF,edw_dtm.LON_FAC_APP_DIM.FAC_CIF_NBR,False,NOT_TESTED,requirement review
+CV_0182,4739,4739,Cho vay-Mã chi nhánh,edw_dtm.LON_FAC_APP_DIM.BRNCH_CD,False,NOT_TESTED,requirement review
+CV_0183,4740,4740,Cho vay-Ngày t?o h?p ??ng,edw_dtm.LON_FAC_APP_DIM.FAC_CREA_DT,False,NOT_TESTED,requirement review
+CV_0184,4741,4741,Cho vay-Ngày h?t h?n h?p ??ng,edw_dtm.LON_FAC_APP_DIM.FAC_EXPRY_DT,False,NOT_TESTED,requirement review
+CV_0185,4742,4742,Cho vay-S? h?p ??ng FAC0,edw_dtm.LON_FAC_APP_DIM.FAC0_CMTMNT_NBR,False,NOT_TESTED,requirement review
+CV_0186,4743,4743,Cho vay-C?p h?p ??ng,edw_dtm.LON_FAC_APP_DIM.FAC_LVL,False,NOT_TESTED,requirement review
+CV_0187,4744,4744,Cho vay-C? tu?n hoàn (m?c H?),edw_dtm.LON_FAC_APP_DIM.RVLV_NON_RVLV,False,NOT_TESTED,requirement review
+CV_0188,4745,4745,Cho vay-C? b?o ??m,edw_dtm.LON_FAC_APP_DIM.LON_SECRD_IND,False,NOT_TESTED,requirement review
+CV_0189,4746,4746,Cho vay-Ngày nh?p,edw_dtm.LON_FAC_APP_DIM.DT_ENTR,False,NOT_TESTED,requirement review
+CV_0190,4747,4747,Cho vay-Ngày nh?n,edw_dtm.LON_FAC_APP_DIM.DT_OF_OFFR,False,NOT_TESTED,requirement review
+CV_0191,4748,4748,Cho vay-Ngày phê duy?t,edw_dtm.LON_FAC_APP_DIM.DT_APRV,False,NOT_TESTED,requirement review
+CV_0192,4749,4749,Cho vay-Tr?ng thái h?p ??ng,edw_dtm.LON_FAC_APP_DIM.FAC_STS,False,NOT_TESTED,requirement review
+CV_0193,4750,4750,Cho vay-Mã CBTD,edw_dtm.LON_FAC_APP_DIM.FAC_OFFCR_CD,False,NOT_TESTED,requirement review
+CV_0194,4751,4751,Cho vay-H?n m?c h?p ??ng qui ??i,edw_dtm.LON_FAC_APP_DIM.DRWNG_LMT_AMT_IN_LC,False,NOT_TESTED,requirement review
+CV_0195,4752,4752,Cho vay-H?n m?c h?p ??ng nguyên t?,edw_dtm.LON_FAC_APP_DIM.DRWNG_LMT_AMT_IN_TC,False,NOT_TESTED,requirement review
+CV_0196,4753,4753,Cho vay-H?n m?c còn l?i h?p ??ng quy ??i,edw_dtm.LON_FAC_APP_DIM.UNDRWN_LMT_AMT_LC,False,NOT_TESTED,requirement review
+CV_0197,4754,4754,Cho vay-Mã h?p ??ng,edw_dtm.LON_FAC_APP_DIM.FAC_REF_NBR,False,NOT_TESTED,requirement review
+CV_0198,4755,4755,Cho vay-Lý do trình TSC v? ?i?u ki?n v?i kho?n tín d?ng,LOS_COM_EXCD_CRDT_LMT.ETRY_NM,False,NOT_TESTED,requirement review
+CV_0199,4756,4756,Cho vay-Ngày h?t h?n gi?i ngân,edw_dtm.LON_FAC_APP_DIM.DT_RCVED_DEC,False,NOT_TESTED,requirement review
+CV_0200,4757,4757,Cho vay-Trình/Không trình TSC v? m?c/?i?u ki?n kho?n tín d?ng,edw_dtm.LON_FAC_APP_DIM.APPR_EXCEP_FAC,False,NOT_TESTED,requirement review
+CV_0201,4758,4758,Cho vay-S? CAR,edw_dtm.LON_FAC_APP_DIM.CAR_NBR,False,NOT_TESTED,requirement review
+CV_0202,4759,4759,Cho vay-S? Fac LOS,edw_dtm.LON_FAC_APP_DIM.FAC_NBR,False,NOT_TESTED,requirement review
+CV_0203,4760,4760,Cho vay-Ngày duy?t Fac,edw_dtm.LON_FAC_APP_DIM.FAC_APRV_DT,False,NOT_TESTED,requirement review
+CV_0204,4761,4761,Cho vay-Ng??i phê duy?t h? s?,edw_dtm.LON_FAC_APP_DIM.STF_ID,False,NOT_TESTED,requirement review
+CV_0205,4762,4770,Cho vay-C?p phê duy?t h? s?,"case
+
+when edw_dtm.LON_FAC_APP_DIM.STF_ID =  'hoidongtd' then 'hoidongtd'
+
+when edw_dtm.LON_FAC_APP_DIM.STF_ID = 'hoidongtdcc' then 'hoidongtdcc'
+
+when edw_dtm.LON_FAC_APP_DIM.STF_ID = 'hoidongqt' then 'hoidongqt'
+
+else edw_dtm.LON_FAC_APP_DIM.IBSY_POST_DESCR end",False,NOT_TESTED,requirement review
+CV_0206,4771,4771,Cho vay-S? tài kho?n,edw_dtm.LON_DTLS_FACT.LON_ACT_NBR,True,NOT_TESTED,requirement review
+CV_0207,4772,4772,Cho vay-S? tài kho?n c? (INCAS),edw_dtm.LON_DTLS_FACT.LON_CNVRTD_ACT_NBR,True,NOT_TESTED,requirement review
+CV_0208,4773,4773,Cho vay-Lo?i ti?n,edw_dtm.LON_DTLS_FACT.TRNS_CUR_CD,True,NOT_TESTED,requirement review
+CV_0209,4774,4774,Cho vay-Mã cán b? tín d?ng,Upper(edw_dtm.LON_DTLS_FACT.OFFCR_CD),True,NOT_TESTED,requirement review
+CV_0210,4775,4775,Cho vay-Tên cán b? tín d?ng,Upper(edw_dtm.EMP_DIM.EMP_NM),False,NOT_TESTED,requirement review
+CV_0211,4776,4776,Cho vay-Ngày thay ??i tr?ng thái,edw_dtm.LON_DTLS_FACT.LAST_STS_CHNG_DT,True,NOT_TESTED,requirement review
+CV_0212,4777,4777,Cho vay-Ngày ?áo h?n,edw_dtm.LON_DTLS_FACT.MTURE_DT,True,NOT_TESTED,requirement review
+CV_0213,4778,4778,Cho vay-Ngày ?áo h?n cu?i cùng,edw_dtm.LON_DTLS_FACT.FNL_MTURE_DT,True,NOT_TESTED,requirement review
+CV_0214,4779,4779,Cho vay-Ngày gi?i ngân ??u tiên,edw_dtm.LON_DTLS_FACT.FRST_RLSED_DT,True,NOT_TESTED,requirement review
+CV_0215,4780,4780,Cho vay-Ngày gi?i ngân g?n nh?t,edw_dtm.LON_DTLS_FACT.LAST_RLSED_DT,True,NOT_TESTED,requirement review
+CV_0216,4781,4781,Cho vay-Ngày m? tài kho?n,edw_dtm.LON_DTLS_FACT.LON_ACT_OPEN_DT,True,NOT_TESTED,requirement review
+CV_0217,4782,4782,Cho vay-Ngày ?óng tài kho?n,edw_dtm.LON_DTLS_FACT.LON_ACT_CLSD_DT,True,NOT_TESTED,requirement review
+CV_0218,4783,4783,Cho vay-K? h?n ban ??u (Tháng),edw_dtm.LON_DTLS_FACT.LON_TRM_MTH,True,NOT_TESTED,requirement review
+CV_0219,4784,4784,Cho vay-H?n m?c t?m th?i,edw_dtm.LON_ACT_DIM.TMP_CRDT_LMT,False,NOT_TESTED,requirement review
+CV_0220,4785,4785,Cho vay-Th?i gian h?t h?n h?n m?c t?m th?i,edw_dtm.LON_ACT_DIM.TMP_CRDT_LMT_EXPRY_DT,False,NOT_TESTED,requirement review
+CV_0221,4786,4786,Cho vay-S? l?n ?i?u ch?nh l?ch thanh toán,edw_dtm.LON_ACT_DIM.PMT_SCH_ADJ_CNTR,False,NOT_TESTED,requirement review
+CV_0222,4787,4787,Cho vay-S? l?n ?i?u ch?nh ngày ?áo h?n,edw_dtm.LON_ACT_DIM.MTURE_DT_EXTN_CNTR,False,NOT_TESTED,requirement review
+CV_0223,4788,4788,Cho vay-Ngày tr? n? ti?p theo,edw_dtm.LON_DTLS_FACT.NEXT_PMT_DUE_DT,True,NOT_TESTED,requirement review
+CV_0224,4789,4789,Cho vay-Ngày tr? lãi ti?p theo,edw_dtm.LON_DTLS_FACT.NEXT_INTRST_PMT_DUE_DT,True,NOT_TESTED,requirement review
+CV_0225,4790,4790,Cho vay-Ngày tr? n? g?n nh?t,edw_dtm.LON_DTLS_FACT.LAST_PMT_DT,True,NOT_TESTED,requirement review
+CV_0226,4791,4791,Cho vay-S? Tài kho?n TF (REF_No),edw_dtm.LON_DTLS_FACT.REF_NUM_TF,True,NOT_TESTED,requirement review
+CV_0227,4792,4792,Cho vay-Tài kho?n TF,edw_dtm.LON_DTLS_FACT.MLT_CUR_LON_CD,True,NOT_TESTED,requirement review
+CV_0228,4793,4793,Cho vay-S? ngày quá h?n g?c,edw_dtm.LON_DTLS_FACT.PRNCPL_PMT_ODUE_DAY,True,NOT_TESTED,requirement review
+CV_0229,4794,4794,Cho vay-S? ngày quá h?n lãi,edw_dtm.LON_DTLS_FACT.INTRST_PMT_ODUE_DAY,True,NOT_TESTED,requirement review
+CV_0230,4795,4795,Cho vay-S? ngày quá h?n,edw_dtm.LON_DTLS_FACT.LON_NO_OF_DPD,True,NOT_TESTED,requirement review
+CV_0231,4796,4796,Cho vay-Lo?i lãi su?t-c? ??nh/th? n?i,case when  edw_dtm.LON_DTLS_FACT.RTE_TYP_IND = 'V' then 'Th? N?i' when edw_dtm.LON_DTLS_FACT.RTE_TYP_IND ='F' Then 'C? ??nh' end,True,NOT_TESTED,requirement review
+CV_0232,4797,4797,Cho vay-Ngày chuy?n n? x?u,edw_dtm.LON_DTLS_FACT.NPL_DT,True,NOT_TESTED,requirement review
+CV_0233,4798,4798,Cho vay-Tên nhóm ngày quá h?n,edw_dtm.DLNQCY_BND_DIM.DLNQCY_BND_DSC,False,NOT_TESTED,requirement review
+CV_0234,4799,4799,Cho vay-Nhóm n? c?p nh?t th? công,edw_dtm.LON_ACT_DIM.ASST_CLS_MANL_UPDT,False,NOT_TESTED,requirement review
+CV_0237,4800,4800,Cho vay-T? giá,edw_dtm.LON_DTLS_FACT.EXCHG_RTE,True,NOT_TESTED,requirement review
+CV_0238,4801,4801,Cho vay-Mã phòng ban g?c (VCRM),DEPT_DIM.DEPT_CD,False,NOT_TESTED,requirement review
+CV_0239,4802,4802,Cho vay-Tên phòng ban/PGD,DEPT_DIM.DEPT_DSC,False,NOT_TESTED,requirement review
+CV_0240,4803,4803,Cho vay-Mã cán b? g?c (VCRM),edw_dtm.LON_ACT_DIM.VCRM_OFFCR_CD,False,NOT_TESTED,requirement review
+CV_0241,4804,4804,Cho vay-Ph??ng th?c thu n? t? ??ng,edw_dtm.LON_ACT_DIM.AUTO_PAY_TYP,False,NOT_TESTED,requirement review
+CV_0242,4805,4805,Cho vay-Tài kho?n ngu?n thu n?,edw_dtm.LON_ACT_DIM.AUTO_DEBT_ACT,False,NOT_TESTED,requirement review
+CV_0243,4806,4806,Cho vay-Ngày h?t h?n th?i gian th? thách,edw_dtm.LON_ACT_DIM.CHLG_EXPIR_DT,False,NOT_TESTED,requirement review
+CV_0244,4807,4807,Cho vay-Tài kho?n gi? l?i covid,edw_dtm.LON_ACT_DIM.TTL_CVD,False,NOT_TESTED,requirement review
+CV_0245,4808,4808,Cho vay-S? l?n quá h?n d??i 10 ngày trong 12 tháng,edw_dtm.LON_DTLS_FACT.NBR_DAY_LESS_10D_YTD,True,NOT_TESTED,requirement review
+CV_0246,4809,4809,Cho vay-S? l?n quá h?n d??i 10 ngày trong vòng ??i kho?n vay,edw_dtm.LON_DTLS_FACT.NBR_DAY_LESS_10D_LTD,True,NOT_TESTED,requirement review
+CV_0247,4810,4820,Cho vay-Mã - Tên ??nh h??ng tín d?ng,"Case when edw_dtm.LON_ACT_DIM.CRDT_ORT_CD = 1 then '1. Uu tien cap tin dung'
+
+         when edw_dtm.LON_ACT_DIM.CRDT_ORT_CD = 2 then '2. Ung xu binh thuong'
+
+         when edw_dtm.LON_ACT_DIM.CRDT_ORT_CD = 3 then '3. Tang cuong kiem soat'
+
+         when edw_dtm.LON_ACT_DIM.CRDT_ORT_CD = 4 then '4. Kiem soat dac biet'
+
+         when edw_dtm.LON_ACT_DIM.CRDT_ORT_CD = 5 then '5. Khong cap tin dung'
+
+Else 'N/A' End",False,NOT_TESTED,requirement review
+CV_0248,4821,4821,Cho vay-M?c ?ích ?T & SXKD l?nh v?c xanh,edw_dtm.LON_ACT_DIM.GRFCO ||'-'||edw_dwh.LON_PARM_GRFC.DESCC  ,False,NOT_TESTED,requirement review
+CV_0249,4822,4822,Cho vay-C? tu?n hoàn (m?c TK),edw_dtm.LON_DTLS_FACT.RVLV_FLAG,True,NOT_TESTED,requirement review
+CV_0250,4823,4823,Cho vay-C? n? x?u,edw_dtm.LON_DTLS_FACT.NPL_STS,True,NOT_TESTED,requirement review
+CV_0251,4824,4824,Cho vay-C? tài kho?n ?óng tr??c h?n,edw_dtm.LON_DTLS_FACT.ACT_PRE_CLSRE_FLAG,True,NOT_TESTED,requirement review
+CV_0252,4825,4825,Cho vay-C? trích n? t? ??ng,edw_dtm.LON_ACT_DIM.AUTO_DEBT_ACT_FLAG,False,NOT_TESTED,requirement review
+CV_0253,4826,4826,Cho vay-C? tài kho?n m? trong tháng,edw_dtm.LON_DTLS_FACT.MTD_ACT_OPNG_FLAG,True,NOT_TESTED,requirement review
+CV_0254,4827,4827,Cho vay-C? tài kho?n ?óng trong tháng,edw_dtm.LON_DTLS_FACT.MTD_ACT_CLS_FLAG,True,NOT_TESTED,requirement review
+CV_0255,4828,4828,Cho vay-C? tái tài tr?,edw_dtm.LON_DTLS_FACT.REFFLG,True,NOT_TESTED,requirement review
+CV_0256,4829,4829,Cho vay-C? nh?n l??ng 12 tháng,edw_dtm.LON_DTLS_FACT.SAL_12M_FLG,True,NOT_TESTED,requirement review
+CV_0257,4830,4830,Cho vay-C? nh?n l??ng trong n?m,edw_dtm.LON_DTLS_FACT.YTD_SAL_FLG,True,NOT_TESTED,requirement review
+CV_0258,4831,4831,Cho vay-C? gi?m/ mi?n lãi,edw_dtm.LON_ACT_DIM.RTE_INCNTV_FLG,False,NOT_TESTED,requirement review
+CV_0259,4832,4832,Cho vay-S? tài kho?n th? h??ng,edw_dtm.LON_ACT_DIM.DEPST_ACT_NBR_BEN,False,NOT_TESTED,requirement review
+CV_0260,4833,4833,Cho vay-S? ti?n th? h??ng,sum(edw_dtm.LON_ACT_DIM.AMT_BEN),False,NOT_TESTED,requirement review
+CV_0261,4834,4834,Cho vay-Mã tr?ng thái,edw_dtm.LON_ACT_STS_DIM.ACT_STS_CD,False,NOT_TESTED,requirement review
+CV_0262,4835,4835,Cho vay-Tên tr?ng thái,edw_dtm.LON_ACT_STS_DIM.ACT_STS_DSC,False,NOT_TESTED,requirement review
+CV_0263,4836,4836,Cho vay-Lãi su?t th?c,edw_dtm.LON_DTLS_FACT.LON_INTRST_RTE*100,True,NOT_TESTED,requirement review
+CV_0264,4837,4837,Cho vay-Lãi su?t khuy?n m?i,edw_dtm.LON_DTLS_FACT.PROMO_RTE,True,NOT_TESTED,requirement review
+CV_0265,4838,4838,Cho vay-Th?i gian ?u ?ãi lãi su?t,edw_dtm.LON_DTLS_FACT.PROMO_PERD,True,NOT_TESTED,requirement review
+CV_0266,4839,4839,Cho vay-Ngày h?t h?n lãi su?t cho vay ?u ?ãi,edw_dtm.LON_DTLS_FACT.PROMO_RTE_EXPRN_DT,True,NOT_TESTED,requirement review
+CV_0267,4840,4840,Cho vay-Ngày h?t h?n ?u ?ãi lãi su?t FTP,edw_dtm.LON_DTLS_FACT.PROMO_RTE_EXPRN_FTP_DT,True,NOT_TESTED,requirement review
+CV_0268,4841,4841,Cho vay-Th?i gian ?u ?ãi lãi su?t FTP,edw_dtm.LON_DTLS_FACT.PROMO_PERD_FTP,True,NOT_TESTED,requirement review
+CV_0269,4842,4842,Cho vay-Lãi su?t theo h?p ??ng,edw_dtm.LON_DTLS_FACT.ORG_RTE,True,NOT_TESTED,requirement review
+CV_0270,4843,4843,Cho vay-Lãi su?t c?,edw_dtm.LON_DTLS_FACT.OLD_RTE,True,NOT_TESTED,requirement review
+CV_0271,4844,4844,Cho vay-Lãi su?t m?i,edw_dtm.LON_DTLS_FACT.NEW_RTE,True,NOT_TESTED,requirement review
+CV_0272,4845,4845,Cho vay-Ngày thay ??i lãi su?t,edw_dtm.LON_DTLS_FACT.CHNG_RTE_DT,True,NOT_TESTED,requirement review
+CV_0273,4846,4846,Cho vay-Lãi su?t sàn,edw_dtm.LON_DTLS_FACT.PRIM_RTE_FLR,True,NOT_TESTED,requirement review
+CV_0274,4847,4847,Cho vay-Lãi su?t tr?n,edw_dtm.LON_DTLS_FACT.PRIM_RTE_CEILG,True,NOT_TESTED,requirement review
+CV_0275,4848,4848,Cho vay-Biên ?? lãi su?t,edw_dtm.LON_DTLS_FACT.INTRST_RTE_RNGE,True,NOT_TESTED,requirement review
+CV_0276,4849,4849,Cho vay-Mã lo?i lãi su?t,edw_dtm.LON_DTLS_FACT.INTRST_CD,True,NOT_TESTED,requirement review
+CV_0277,4850,4850,Cho vay-Lãi su?t FTP,edw_dtm.LON_DTLS_FACT.DLY_FTP_RTE,True,NOT_TESTED,requirement review
+CV_0278,4851,4851,Cho vay-Ngày thay ??i lãi su?t ti?p theo,edw_dtm.LON_DTLS_FACT.PRIM_RVW_DT,True,NOT_TESTED,requirement review
+CV_0279,4852,4852,Cho vay-Ngày thay ??i lãi su?t v?a qua,edw_dtm.LON_DTLS_FACT.LAST_CHNG_RATE_DT,True,NOT_TESTED,requirement review
+CV_0280,4853,4853,Cho vay-Lãi su?t thanh kho?n bán v?n,edw_dtm.LON_DTLS_FACT.LON_FTP_LQDY,True,NOT_TESTED,requirement review
+CV_0281,4854,4854,Cho vay-Mã lãi ph?t cho g?c,LON_RTE_PENCOD_DIM.LON_RTE_PEN_CD,False,NOT_TESTED,requirement review
+CV_0282,4855,4855,Cho vay-Tên lãi ph?t cho g?c,LON_RTE_PENCOD_DIM.LON_RTE_PEN_DSC,False,NOT_TESTED,requirement review
+CV_0283,4856,4856,Cho vay-Mã lãi ph?t cho lãi,LON_RTE_PENCOD_DIM_INT.LON_RTE_PEN_CD,False,NOT_TESTED,requirement review
+CV_0284,4857,4857,Cho vay-Tên lãi ph?t cho lãi,LON_RTE_PENCOD_DIM_INT.LON_RTE_PEN_DSC,False,NOT_TESTED,requirement review
+CV_0285,4858,4858,Cho vay-Lãi su?t ch?m tr? lãi c? ??nh,edw_dtm.LON_DTLS_FACT.FIX_RTE_LATE_INT,True,NOT_TESTED,requirement review
+CV_0286,4859,4859,Cho vay-Lãi su?t ch?m tr? lãi c? ??nh thay th?,edw_dtm.LON_DTLS_FACT.REP_FIX_RTE_LATE_INT,True,NOT_TESTED,requirement review
+CV_0287,4860,4860,Cho vay-Lãi su?t FTP (STD),edw_dtm.LON_DTLS_FACT.DLY_FTP_STNDR_RTE,True,NOT_TESTED,requirement review
+CV_0288,4861,4861,Cho vay-Giá bán v?n FTP,edw_dtm.LON_DTLS_FACT.LON_FTP_PRC,True,NOT_TESTED,requirement review
+CV_0290,4862,4862,Cho vay-Thanh kho?n FTP (STD),edw_dtm.LON_DTLS_FACT.LON_FTP_STNDR_LQDY,True,NOT_TESTED,requirement review
+CV_0291,4863,4863,Cho vay-Giá bán v?n FTP (STD),edw_dtm.LON_DTLS_FACT.LON_FTP_STNDR_PRC,True,NOT_TESTED,requirement review
+CV_0292,4864,4864,Cho vay-T?n su?t thay ??i lãi su?t,edw_dtm.LON_ACT_DIM.INTRST_RVW_TRM,False,NOT_TESTED,requirement review
+CV_0293,4865,4865,Cho vay-Lãi su?t BQ n?m,"edw_dtm.LON_DTLS_FACT.YTD_AVG_INTRST_AMT_IN_TC/NULLIF(edw_dtm.LON_DTLS_FACT.YTD_OSTD_BAL_AMT_IN_TC,0)*360*100",True,NOT_TESTED,requirement review
+CV_0294,4866,4866,Cho vay-Lãi su?t BQ quý,"edw_dtm.LON_DTLS_FACT.QTD_AVG_INTRST_AMT_IN_TC/NULLIF(edw_dtm.LON_DTLS_FACT.QTD_OSTD_BAL_AMT_IN_TC,0)*360*100",True,NOT_TESTED,requirement review
+CV_0295,4867,4867,Cho vay-Mã bi?u lãi su?t FTP,edw_dtm.LON_DTLS_FACT.INTRST_FORM_ID,True,NOT_TESTED,requirement review
+CV_0296,4868,4868,Cho vay-Mã bi?u thanh kho?n FTP,edw_dtm.LON_DTLS_FACT.LQDY_FORM_ID,True,NOT_TESTED,requirement review
+CV_0297,4869,4869,Cho vay-T?n su?t nh?c thay ??i lãi su?t,edw_dtm.LON_ACT_DIM.INTRST_CHG_FREQ,False,NOT_TESTED,requirement review
+CV_0299,4870,4870,Cho vay-Mã gói s?n ph?m,edw_dtm.PRD_PKG_DIM.PRD_PKG_CD,False,NOT_TESTED,requirement review
+CV_0300,4871,4871,Cho vay-Tên gói s?n ph?m,edw_dtm.PRD_PKG_DIM.PKG_DSC_DTLS,False,NOT_TESTED,requirement review
+CV_0301,4872,4872,Cho vay-Mô t? gói s?n ph?m,edw_dtm.PRD_PKG_DIM.PRD_PKG_DSC,False,NOT_TESTED,requirement review
+CV_0302,4873,4873,Cho vay-Mã chi?n d?ch,edw_dtm.PRD_PKG_DIM.CMPGN_CD,False,NOT_TESTED,requirement review
+CV_0303,4874,4874,Cho vay-C? khuy?n m?i ??c bi?t,edw_dtm.PRD_PKG_DIM.SPCL_PROMO_FLG,False,NOT_TESTED,requirement review
+CV_0304,4875,4875,Cho vay-Mã s?n ph?m,edw_dtm.PRD_DIM.PRD_CD,False,NOT_TESTED,requirement review
+CV_0305,4876,4876,Cho vay-Tên s?n ph?m,edw_dtm.PRD_DIM.PRD_DSC,False,NOT_TESTED,requirement review
+CV_0306,4877,4877,Cho vay-Mã - Tên s?n ph?m,edw_dtm.PRD_DIM.PRD_CD|| '-' ||edw_dtm.PRD_DIM.PRD_DSC,False,NOT_TESTED,requirement review
+CV_0307,4878,4878,Cho vay-Mã nhóm s?n ph?m,edw_dtm.PRD_DIM.PRD_GRP1_CD,False,NOT_TESTED,requirement review
+CV_0308,4879,4879,Cho vay-Tên nhóm s?n ph?m,edw_dtm.PRD_DIM.PRD_GRP1_DSC,False,NOT_TESTED,requirement review
+CV_0309,4880,4880,Cho vay-Mã s?n ph?m,edw_dtm.PRD_X_SELL_DIM.PRD_CD,False,NOT_TESTED,requirement review
+CV_0310,4881,4881,Cho vay-Gói s?n ph?m,edw_dtm.PRD_X_SELL_DIM.GOI_SP,False,NOT_TESTED,requirement review
+CV_0311,4882,4882,Cho vay-Lo?i hình,edw_dtm.PRD_X_SELL_DIM.LOAI_HINH,False,NOT_TESTED,requirement review
+CV_0312,4883,4883,Cho vay-Mã s?n ph?m FTP,edw_dtm.LON_DTLS_FACT.FTP_PRD_CD,True,NOT_TESTED,requirement review
+CV_0313,4884,4884,Cho vay-Tên mã s?n ph?m FTP,edw_dwh.FTP_PRD_PARM.FTP_PRD_NM,False,NOT_TESTED,requirement review
+CV_0314,4885,4885,Cho vay-Mã s?n ph?m chi ti?t,edw_dtm.LON_SUB_PRD_DIM.LON_SUB_PRD_CD,False,NOT_TESTED,requirement review
+CV_0315,4886,4886,Cho vay-Tên s?n ph?m chi ti?t,edw_dtm.LON_SUB_PRD_DIM.LON_SUB_PRD_DSC,False,NOT_TESTED,requirement review
+CV_0316,4887,4887,Cho vay-Mã d? án,edw_dtm.LON_ACT_DIM.PRJ_CD,False,NOT_TESTED,requirement review
+CV_0317,4888,4888,Cho vay-Tên d? án,edw_dwh.LON_PRJ_MSTR.PRJ_DSC,False,NOT_TESTED,requirement review
+CV_0318,4889,4889,Cho vay-Kho?ng lãi su?t,edw_dtm.INTRST_RTE_TYP_DIM.INTRST_RTE_TYP_DSC,False,NOT_TESTED,requirement review
+CV_0319,4890,4890,Cho vay-Lo?i ti?n,edw_dtm.INTRST_RTE_TYP_DIM.CUR_CD,False,NOT_TESTED,requirement review
+CV_0320,4891,4891,Cho vay-T?ng s? d? tài kho?n,edw_dtm.BAL_TIER_DIM.BAL_TIER_TYP_DSC,False,NOT_TESTED,requirement review
+CV_0321,4892,4892,Cho vay-Mã nhóm n?,edw_dtm.LON_GRP_DIM.LON_GRP_CD,False,NOT_TESTED,requirement review
+CV_0322,4893,4893,Cho vay-Tên nhóm n?,edw_dtm.LON_GRP_DIM.LON_GRP_DSC2,False,NOT_TESTED,requirement review
+CV_0323,4894,4894,Cho vay-Mô t? nhóm n?,edw_dtm.LON_GRP_DIM.LON_GRP_DSC,False,NOT_TESTED,requirement review
+CV_0326,4895,4895,Cho vay-Mã - Tên ngành kinh t? c?p 1,CUS_BUSS_LINE_DIM_LINK_SUB_BUSS.INDUS_CLSF_LVL_1_CD|| '-' ||CUS_BUSS_LINE_DIM_LINK_SUB_BUSS.INDUS_CLSF_LVL_1_DSC,False,NOT_TESTED,requirement review
+CV_0329,4896,4896,Cho vay-Mã - Tên ngành kinh t? c?p 2,CUS_BUSS_LINE_DIM_LINK_SUB_BUSS.BUSS_LINE_CD|| '-' ||CUS_BUSS_LINE_DIM_LINK_SUB_BUSS.BUSS_LINE_DSC,False,NOT_TESTED,requirement review
+CV_0333,4897,4897,Cho vay-Mã m?c ?ích,edw_dtm.LON_PURP2_DIM.LON_PURP2_CD,False,NOT_TESTED,requirement review
+CV_0334,4898,4898,Cho vay-Tên m?c ?ích,edw_dtm.LON_PURP2_DIM.LON_PURP2_DSC,False,NOT_TESTED,requirement review
+CV_0335,4899,4899,Cho vay-Mã - Tên m?c ?ích,edw_dtm.LON_PURP2_DIM.LON_PURP2_CD|| '-' ||edw_dtm.LON_PURP2_DIM.LON_PURP2_DSC,False,NOT_TESTED,requirement review
+CV_0336,4900,4900,Cho vay-Nhóm,edw_dtm.LON_PURP2_DIM.GRP,False,NOT_TESTED,requirement review
+CV_0337,4901,4901,Cho vay-Mã CTTD,edw_dtm.LON_PURP_DIM.LON_PURP_CD,False,NOT_TESTED,requirement review
+CV_0338,4902,4902,Cho vay-Tên CTTD,edw_dtm.LON_PURP_DIM.LON_PURP_DSC,False,NOT_TESTED,requirement review
+CV_0339,4903,4903,Cho vay-Mã nhóm CTTD,edw_dtm.LON_PURP_DIM.LON_PURP_GRP_CD,False,NOT_TESTED,requirement review
+CV_0340,4904,4904,Cho vay-Tên nhóm CTTD,edw_dtm.LON_PURP_DIM.LON_PURP_GRP_DSC,False,NOT_TESTED,requirement review
+CV_0341,4905,4905,Cho vay-Ngày c? c?u g?n nh?t,edw_dtm.LON_ACT_DIM.LAST_EXTN_DT,False,NOT_TESTED,requirement review
+CV_0342,4906,4906,Cho vay-S? d? n? c? c?u,edw_dtm.LON_ACT_DIM.TOT_AMT_OF_EXTN_PMTS,False,NOT_TESTED,requirement review
+CV_0343,4907,4907,Cho vay-S? l?n c? c?u n?,edw_dtm.LON_ACT_DIM.TOT_NBR_OF_TM_RSTRCD,False,NOT_TESTED,requirement review
+CV_0344,4908,4908,Cho vay-Ngày c? c?u n?,edw_dtm.LON_ACT_DIM.ACT_MNTANCE_MTURE_DT,False,NOT_TESTED,requirement review
+CV_0347,4909,4909,Cho vay-Mã ph??ng th?c tính lãi,edw_dtm.IACML_REF_DIM.IACML_REF_CD,False,NOT_TESTED,requirement review
+CV_0348,4910,4910,Cho vay-Tên ph??ng th?c tính lãi,edw_dtm.IACML_REF_DIM.IACML_REF_DSC,False,NOT_TESTED,requirement review
+CV_0349,4911,4911,Cho vay-Mã tài s?n,edw_dtm.ASST_TYP_DIM.ASST_TYP_CD,False,NOT_TESTED,requirement review
+CV_0350,4912,4912,Cho vay-Tên tài s?n,edw_dtm.ASST_TYP_DIM.ASST_TYP_DSC,False,NOT_TESTED,requirement review
+CV_0351,4913,4913,Cho vay-C? n?i b?ng/ngo?i b?ng,edw_dtm.ASST_TYP_DIM.ON_OFF_BAL_IND,False,NOT_TESTED,requirement review
+CV_0352,4914,4914,Cho vay-Mã m?c ?ích cho vay ngo?i t?,"""GL_CTGRY_VAL_DIM_CAT2"".""GL_CTGRY_VAL""",False,NOT_TESTED,requirement review
+CV_0353,4915,4915,Cho vay-Tên m?c ?ích cho vay ngo?i t?,"""GL_CTGRY_VAL_DIM_CAT2"".""G_L_CTGRY_DSC""",False,NOT_TESTED,requirement review
+CV_0354,4916,4916,Cho vay-Mã CV thanh toán LC,GL_CTGRY_VAL_DIM_CAT3.GL_CTGRY_VAL,False,NOT_TESTED,requirement review
+CV_0355,4917,4917,Cho vay-Tên cho vay thanh toán LC,GL_CTGRY_VAL_DIM_CAT3.G_L_CTGRY_DSC,False,NOT_TESTED,requirement review
+CV_0356,4918,4918,Cho vay-Mã phát hành trái phi?u,GL_CTGRY_VAL_DIM_CAT4.GL_CTGRY_VAL,False,NOT_TESTED,requirement review
+CV_0357,4919,4919,Cho vay-Tên m?c ?ích phát hành trái phi?u,GL_CTGRY_VAL_DIM_CAT4.G_L_CTGRY_DSC,False,NOT_TESTED,requirement review
+CV_0358,4920,4920,Cho vay-Mã c? ch? ??c bi?t,GL_CTGRY_VAL_DIM_CAT5.GL_CTGRY_VAL,False,NOT_TESTED,requirement review
+CV_0359,4921,4921,Cho vay-Tên c? ch? ??c bi?t,GL_CTGRY_VAL_DIM_CAT5.G_L_CTGRY_DSC,False,NOT_TESTED,requirement review
+CV_0360,4922,4922,Cho vay-Mã m?c ?ích KHDN,GL_CTGRY_VAL_DIM_CAT6.GL_CTGRY_VAL,False,NOT_TESTED,requirement review
+CV_0361,4923,4923,Cho vay-Tên m?c ?ích KHDN,GL_CTGRY_VAL_DIM_CAT6.G_L_CTGRY_DSC,False,NOT_TESTED,requirement review
+CV_0362,4924,4924,Cho vay-Mã tham gia b?o hi?m,GL_CTGRY_VAL_DIM_CAT7.GL_CTGRY_VAL,False,NOT_TESTED,requirement review
+CV_0363,4925,4925,Cho vay-Tên tham gia b?o hi?m,GL_CTGRY_VAL_DIM_CAT7.G_L_CTGRY_DSC,False,NOT_TESTED,requirement review
+CV_0364,4926,4926,Cho vay-Mã kênh phân ph?i,GL_CTGRY_VAL_DIM_CAT8.GL_CTGRY_VAL,False,NOT_TESTED,requirement review
+CV_0365,4927,4927,Cho vay-Tên kênh phân ph?i,GL_CTGRY_VAL_DIM_CAT8.G_L_CTGRY_DSC,False,NOT_TESTED,requirement review
+CV_0366,4928,4928,Cho vay-Mã s?n ph?m tài chính,GL_CTGRY_VAL_DIM_CAT9.GL_CTGRY_VAL,False,NOT_TESTED,requirement review
+CV_0367,4929,4929,Cho vay-Tên s?n ph?m tài chính,GL_CTGRY_VAL_DIM_CAT9.G_L_CTGRY_DSC,False,NOT_TESTED,requirement review
+CV_0368,4930,4930,Cho vay-Mã ch?ng lo?i 10,"""GL_CTGRY_VAL_DIM_CAT10"".""GL_CTGRY_VAL""",False,NOT_TESTED,requirement review
+CV_0369,4931,4931,Cho vay-Tên ch?ng lo?i 10,"""GL_CTGRY_VAL_DIM_CAT10"".""G_L_CTGRY_DSC""",False,NOT_TESTED,requirement review
+CV_0370,4932,4932,Cho vay-Mã th?i h?n ?u ?ãi FTP,"""GL_CTGRY_VAL_DIM_CAT20"".""GL_CTGRY_VAL""",False,NOT_TESTED,requirement review
+CV_0371,4933,4933,Cho vay-Tên th?i h?n ?u ?ãi FTP,"""GL_CTGRY_VAL_DIM_CAT20"".""G_L_CTGRY_DSC""",False,NOT_TESTED,requirement review
+CV_0372,4934,4934,Cho vay-Mã bù tr? s? d? tài s?n và n? ph?i tr? (GLCAT11),"""GL_CTGRY_VAL_DIM_CAT11"".""GL_CTGRY_VAL""",False,NOT_TESTED,requirement review
+CV_0373,4935,4935,Cho vay-Tên bù tr? s? d? tài s?n và n? ph?i tr? (GLCAT11),"""GL_CTGRY_VAL_DIM_CAT11"".""G_L_CTGRY_DSC""",False,NOT_TESTED,requirement review
+CV_0374,4936,4936,Cho vay-Ch??ng trình h? tr? lãi su?t,edw_dtm.LON_ACT_DIM.SUB_PLN,False,NOT_TESTED,requirement review
+CV_0375,4937,4937,Cho vay-Mã ID phê duy?t trên h? th?ng T.O.I,edw_dtm.LON_DTLS_FACT.TOIID,True,NOT_TESTED,requirement review
+CV_0376,4938,4938,Cho vay-Mã nhóm tài kho?n GL,GL_GRP_DIM.GL_GRP_CD,False,NOT_TESTED,requirement review
+CV_0377,4939,4939,Cho vay-Tên nhóm tài kho?n GL,GL_GRP_DIM.GRP_DSC,False,NOT_TESTED,requirement review
+CV_0378,4940,4940,Cho vay-TKGL - G?c ti?n vay,GL_GRP_DIM.LGL1,False,NOT_TESTED,requirement review
+CV_0379,4941,4941,Cho vay-TKGL - Lãi d? thu,GL_GRP_DIM.LGL2,False,NOT_TESTED,requirement review
+CV_0380,4942,4942,Cho vay-TKGL - Lãi ph?t d? thu,GL_GRP_DIM.LGL3,False,NOT_TESTED,requirement review
+CV_0381,4943,4943,Cho vay-TKGL - Thu nh?p t? lãi,GL_GRP_DIM.LGLI,False,NOT_TESTED,requirement review
+CV_0382,4944,4944,Cho vay-TKGL - Thu nh?p lãi ph?t,GL_GRP_DIM.LGLL,False,NOT_TESTED,requirement review
+CV_0383,4945,4945,Cho vay-TKGL - G?c quá h?n,GL_GRP_DIM.ZLGLDUE,False,NOT_TESTED,requirement review
+CV_0384,4946,4946,Cho vay-TKGL - G?c trong h?n,GL_GRP_DIM.ZLGLDUEC,False,NOT_TESTED,requirement review
+CV_0385,4947,4947,Cho vay-TKGL - Tr? n? tr??c h?n,GL_GRP_DIM.ZLGLPREINT,False,NOT_TESTED,requirement review
+CV_0386,4948,4948,Cho vay-D? n? ngày quy ??i,sum(edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0387,4949,4949,Cho vay-D? n? ngày nguyên t?,sum(edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0388,4950,4950,Cho vay-D? n? có TSB? quy ??i,sum(edw_dtm.LON_DTLS_FACT.SECRD_OSTD_BAL_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0389,4951,4951,Cho vay-D? n? có TSB? nguyên t?,sum(edw_dtm.LON_DTLS_FACT.SECRD_OSTD_BAL_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0390,4952,4952,Cho vay-D? n? không TSB? quy ??i,sum(edw_dtm.LON_DTLS_FACT.UNSECRD_OSTD_BAL_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0391,4953,4953,Cho vay-D? n? không TSB? nguyên t?,sum(edw_dtm.LON_DTLS_FACT.UNSECRD_OSTD_BAL_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0392,4954,4954,Cho vay-D? n? hôm tr??c quy ??i,sum(edw_dtm.LON_DTLS_FACT.PREV_DAY_END_OSTD_BAL_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0393,4955,4955,Cho vay-D? n? tu?n tr??c quy ??i,sum(edw_dtm.LON_DTLS_FACT.PREV_WK_END_OSTD_BAL_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0394,4956,4956,Cho vay-D? n? tu?n tr??c nguyên t?,sum(edw_dtm.LON_DTLS_FACT.PREV_WK_END_OSTD_BAL_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0395,4957,4957,Cho vay-D? n? hôm tr??c nguyên t?,sum(edw_dtm.LON_DTLS_FACT.PREV_DAY_END_OSTD_BAL_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0396,4958,4958,Cho vay-D? n? cu?i tháng tr??c quy ??i,sum(edw_dtm.LON_DTLS_FACT.PREV_MTH_END_OSTD_BAL_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0397,4959,4959,Cho vay-D? n? cu?i tháng tr??c nguyên t?,sum(edw_dtm.LON_DTLS_FACT.PREV_MTH_END_OSTD_BAL_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0398,4960,4960,Cho vay-D? n? cu?i quý tr??c quy ??i,sum(edw_dtm.LON_DTLS_FACT.PREV_QTR_END_OSTD_BAL_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0399,4961,4961,Cho vay-D? n? cu?i quý tr??c nguyên t?,sum(edw_dtm.LON_DTLS_FACT.PREV_QTR_END_OSTD_BAL_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0400,4962,4962,Cho vay-D? n? cu?i n?m tr??c quy ??i,sum(edw_dtm.LON_DTLS_FACT.PREV_YR_END_OSTD_BAL_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0401,4963,4963,Cho vay-D? n? cu?i n?m tr??c nguyên t?,sum(edw_dtm.LON_DTLS_FACT.PREV_YR_END_OSTD_BAL_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0402,4964,4964,Cho vay-D? n? BQ tháng quy ??i,sum(edw_dtm.LON_DTLS_FACT.MTD_AVG_BAL_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0403,4965,4965,Cho vay-D? n? BQ tháng nguyên t?,sum(edw_dtm.LON_DTLS_FACT.MTD_AVG_BAL_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0404,4966,4966,Cho vay-D? n? BQ quý quy ??i,sum(edw_dtm.LON_DTLS_FACT.QTD_AVG_BAL_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0405,4967,4967,Cho vay-D? n? BQ quý nguyên t?,sum(edw_dtm.LON_DTLS_FACT.QTD_AVG_BAL_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0406,4968,4968,Cho vay-D? n? BQ n?m quy ??i,sum(edw_dtm.LON_DTLS_FACT.YTD_AVG_BAL_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0407,4969,4969,Cho vay-D? n? BQ n?m nguyên t?,sum(edw_dtm.LON_DTLS_FACT.YTD_AVG_BAL_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0408,4970,4970,Cho vay-S? l??ng tài kho?n,count(distinct edw_dtm.LON_DTLS_FACT.LON_ACT_NBR),True,NOT_TESTED,requirement review
+CV_0409,4971,4971,Cho vay-S? l??ng khách hàng,count(distinct edw_dtm.LON_DTLS_FACT.CUS_CIF_NBR),True,NOT_TESTED,requirement review
+CV_0410,4972,4972,Cho vay-D? n? BQ tháng tr??c quy ??i,sum(edw_dtm.LON_DTLS_FACT.PREV_MTH_END_AVG_BAL_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0411,4973,4973,Cho vay-D? n? BQ n?m tr??c quy ??i,sum(edw_dtm.LON_DTLS_FACT.PREV_YR_END_AVG_LDGR_BAL_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0412,4974,4974,Cho vay-D? n? BQ n?m cùng k? n?m tr??c quy ??i,sum(edw_dtm.LON_DTLS_FACT.PREV_YR_MTH_AVG_BAL_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0413,4975,4975,Cho vay-D? n? cùng k? n?m tr??c quy ??i,sum(edw_dtm.LON_DTLS_FACT.PREV_YR_MTH_OSTD_BAL_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0414,4976,4976,Cho vay-D? n? BQ tu?n tr??c quy ??i,sum(edw_dtm.LON_DTLS_FACT.PREV_WK_AVG_OSTD_BAL_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0415,4977,4977,Cho vay-D? n? ??n h?n (RRTK) nguyên t? ngày T,sum(edw_dtm.LON_DTLS_FACT.RPAY_PRIN_TC),True,NOT_TESTED,requirement review
+CV_0416,4978,4978,Cho vay-D? n? x?u ngày quy ??i,"sum(case when edw_dtm.LON_DTLS_FACT.LON_GRP_ACT_LVL_SR_KEY in  ( 3,4,5)  then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC else 0 end)",True,NOT_TESTED,requirement review
+CV_0417,4979,4979,Cho vay-D? n? x?u ngày nguyên t?,"sum(case when edw_dtm.LON_DTLS_FACT.LON_GRP_ACT_LVL_SR_KEY in  ( 3,4,5)  then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_TC else 0 end)",True,NOT_TESTED,requirement review
+CV_0418,4980,4980,Cho vay-D? n? nhóm 1 quy ??i,sum(case when  edw_dtm.LON_DTLS_FACT.LON_GRP_ACT_LVL_SR_KEY = 1  then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0419,4981,4981,Cho vay-D? n? nhóm 1 nguyên t?,sum(case when  edw_dtm.LON_DTLS_FACT.LON_GRP_ACT_LVL_SR_KEY = 1  then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_TC else 0 end),True,NOT_TESTED,requirement review
+CV_0420,4982,4982,Cho vay-D? n? nhóm 2 quy ??i,sum(case when  edw_dtm.LON_DTLS_FACT.LON_GRP_ACT_LVL_SR_KEY = 2  then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0421,4983,4983,Cho vay-D? n? nhóm 2 nguyên t?,sum(case when  edw_dtm.LON_DTLS_FACT.LON_GRP_ACT_LVL_SR_KEY = 2  then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_TC else 0 end),True,NOT_TESTED,requirement review
+CV_0422,4984,4984,Cho vay-D? n? nhóm 3 quy ??i,sum(case when   edw_dtm.LON_DTLS_FACT.LON_GRP_ACT_LVL_SR_KEY = 3  then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0423,4985,4985,Cho vay-D? n? nhóm 3 nguyên t?,sum(case when   edw_dtm.LON_DTLS_FACT.LON_GRP_ACT_LVL_SR_KEY = 3  then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_TC else 0 end),True,NOT_TESTED,requirement review
+CV_0424,4986,4986,Cho vay-D? n? nhóm 4 quy ??i,sum(case when  edw_dtm.LON_DTLS_FACT.LON_GRP_ACT_LVL_SR_KEY = 4  then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0425,4987,4987,Cho vay-D? n? nhóm 4 nguyên t?,sum(case when edw_dtm.LON_DTLS_FACT.LON_GRP_ACT_LVL_SR_KEY = 4  then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_TC else 0 end),True,NOT_TESTED,requirement review
+CV_0426,4988,4988,Cho vay-D? n? nhóm 5 quy ??i,sum(case when  edw_dtm.LON_DTLS_FACT.LON_GRP_ACT_LVL_SR_KEY = 5  then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0427,4989,4989,Cho vay-D? n? nhóm 5 nguyên t?,sum(case when  edw_dtm.LON_DTLS_FACT.LON_GRP_ACT_LVL_SR_KEY = 5  then edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_TC else 0 end),True,NOT_TESTED,requirement review
+CV_0428,4990,4990,Cho vay-Gi?i ngân ngày quy ??i,sum(edw_dtm.LON_DTLS_FACT.DLY_RLSE_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0429,4991,4991,Cho vay-Gi?i ngân ngày nguyên t?,sum(edw_dtm.LON_DTLS_FACT.DLY_RLSE_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0430,4992,4992,Cho vay-Gi?i ngân tháng quy ??i,sum(edw_dtm.LON_DTLS_FACT.MTD_RLSE_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0431,4993,4993,Cho vay-Gi?i ngân tháng nguyên t?,sum(edw_dtm.LON_DTLS_FACT.MTD_RLSE_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0432,4994,4994,Cho vay-Gi?i ngân quý quy ??i,sum(edw_dtm.LON_DTLS_FACT.QTD_RLSE_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0433,4995,4995,Cho vay-Gi?i ngân quý nguyên t?,sum(edw_dtm.LON_DTLS_FACT.QTD_RLSE_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0434,4996,4996,Cho vay-Gi?i ngân n?m quy ??i,sum(edw_dtm.LON_DTLS_FACT.YTD_RLSE_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0435,4997,4997,Cho vay-Gi?i ngân n?m nguyên t?,sum(edw_dtm.LON_DTLS_FACT.YTD_RLSE_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0436,4998,4998,Cho vay-T?ng s? ti?n ?ã gi?i ngân quy ??i,sum(edw_dtm.LON_DTLS_FACT.LTD_RLSE_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0437,4999,4999,Cho vay-T?ng s? ti?n ?ã gi?i ngân nguyên t?,sum(edw_dtm.LON_DTLS_FACT.LTD_RLSE_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0438,5000,5000,Cho vay-G?c ??n h?n quy ??i,sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_0_IN_LC),True,NOT_TESTED,requirement review
+CV_0439,5001,5001,Cho vay-G?c ??n h?n nguyên t?,sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_0_IN_TC),True,NOT_TESTED,requirement review
+CV_0440,5002,5002,Cho vay-Lãi ??n h?n quy ??i,sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_0_IN_LC),True,NOT_TESTED,requirement review
+CV_0441,5003,5003,Cho vay-Lãi ??n h?n nguyên t?,sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_0_IN_TC),True,NOT_TESTED,requirement review
+CV_0442,5004,5004,Cho vay-Lãi c?ng d?n ??n ngày BC quy ??i,sum(edw_dtm.LON_DTLS_FACT.ACCR_INTRST_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0443,5005,5005,Cho vay-Lãi c?ng d?n ??n ngày BC nguyên t?,sum(edw_dtm.LON_DTLS_FACT.ACCR_INTRST_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0444,5006,5006,Cho vay-Lãi ch?a thu quy ??i,sum(edw_dtm.LON_DTLS_FACT.OSTD_UNCLCTD_INTRST_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0445,5007,5007,Cho vay-Lãi ch?a thu nguyên t?,sum(edw_dtm.LON_DTLS_FACT.OSTD_UNCLCTD_INTRST_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0446,5008,5008,Cho vay-Lãi ch?a thu quy ??i (n?i b?ng),sum(case when edw_dtm.LON_DTLS_FACT.LON_GRP_ACT_LVL_SR_KEY =1 then edw_dtm.LON_DTLS_FACT.OSTD_UNCLCTD_INTRST_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0447,5009,5009,Cho vay-Lãi ch?a thu nguyên t? (n?i b?ng),sum(case when edw_dtm.LON_DTLS_FACT.LON_GRP_ACT_LVL_SR_KEY =1 then edw_dtm.LON_DTLS_FACT.OSTD_UNCLCTD_INTRST_AMT_IN_TC else 0 end),True,NOT_TESTED,requirement review
+CV_0448,5010,5010,Cho vay-Lãi ch?a thu quy ??i (ngo?i b?ng),sum(case when edw_dtm.LON_DTLS_FACT.LON_GRP_ACT_LVL_SR_KEY <> 1 then edw_dtm.LON_DTLS_FACT.OSTD_UNCLCTD_INTRST_AMT_IN_LC else 0 end),True,NOT_TESTED,requirement review
+CV_0449,5011,5011,Cho vay-Lãi ch?a thu nguyên t? (ngo?i b?ng),sum(case when edw_dtm.LON_DTLS_FACT.LON_GRP_ACT_LVL_SR_KEY <> 1 then edw_dtm.LON_DTLS_FACT.OSTD_UNCLCTD_INTRST_AMT_IN_TC else 0 end),True,NOT_TESTED,requirement review
+CV_0450,5012,5012,Cho vay-S? ti?n lãi BQ n?m nguyên t?,sum(edw_dtm.LON_DTLS_FACT.YTD_AVG_INTRST_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0451,5013,5013,Cho vay-S? ti?n lãi BQ n?m quy ??i,sum(edw_dtm.LON_DTLS_FACT.YTD_AVG_INTRST_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0452,5014,5014,Cho vay-S? ti?n lãi BQ quý nguyên t?,sum(edw_dtm.LON_DTLS_FACT.QTD_AVG_INTRST_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0453,5015,5015,Cho vay-S? ti?n lãi BQ quý quy ??i,sum(edw_dtm.LON_DTLS_FACT.QTD_AVG_INTRST_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0454,5016,5016,Cho vay-S? ti?n lãi BQ tháng nguyên t?,sum(edw_dtm.LON_DTLS_FACT.MTD_AVG_INTRST_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0455,5017,5017,Cho vay-S? ti?n lãi BQ tháng quy ??i,sum(edw_dtm.LON_DTLS_FACT.MTD_AVG_INTRST_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0456,5018,5018,Cho vay-S? ti?n lãi c?ng d?n n?m nguyên t?,sum(edw_dtm.LON_DTLS_FACT.YTD_ACCR_INTRST_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0457,5019,5019,Cho vay-S? ti?n lãi c?ng d?n n?m quy ??i,sum(edw_dtm.LON_DTLS_FACT.YTD_ACCR_INTRST_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0458,5020,5020,Cho vay-S? ti?n lãi c?ng d?n quý nguyên t?,sum(edw_dtm.LON_DTLS_FACT.QTD_ACCR_INTRST_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0459,5021,5021,Cho vay-S? ti?n lãi c?ng d?n quý quy ??i,sum(edw_dtm.LON_DTLS_FACT.QTD_ACCR_INTRST_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0460,5022,5022,Cho vay-S? ti?n lãi c?ng d?n tháng nguyên t?,sum(edw_dtm.LON_DTLS_FACT.MTD_ACCR_INTRST_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0461,5023,5023,Cho vay-S? ti?n lãi c?ng d?n tháng quy ??i,sum(edw_dtm.LON_DTLS_FACT.MTD_ACCR_INTRST_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0462,5024,5024,Cho vay-Lãi su?t BQ tháng,sum(edw_dtm.LON_DTLS_FACT.MTD_AVG_INTRST_RTE),True,NOT_TESTED,requirement review
+CV_0463,5025,5025,Cho vay-Lãi su?t BQ quý,"(sum(edw_dtm.LON_DTLS_FACT.QTD_AVG_INTRST_AMT_IN_TC)/SUM(NULLIF(edw_dtm.LON_DTLS_FACT.QTD_OSTD_BAL_AMT_IN_TC,0)))*360*100",True,NOT_TESTED,requirement review
+CV_0464,5026,5026,Cho vay-Lãi su?t BQ n?m,"  (sum(edw_dtm.LON_DTLS_FACT.YTD_AVG_INTRST_AMT_IN_TC)/SUM(NULLIF(edw_dtm.LON_DTLS_FACT.YTD_OSTD_BAL_AMT_IN_TC,0)))*360*100",True,NOT_TESTED,requirement review
+CV_0465,5027,5027,Cho vay-T?ng g?c ?ã tr? quy ??i,sum(edw_dtm.LON_DTLS_FACT.LTD_PRNCPL_PD_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0466,5028,5028,Cho vay-T?ng g?c ?ã tr? nguyên t?,sum(edw_dtm.LON_DTLS_FACT.LTD_PRNCPL_PD_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0467,5029,5029,Cho vay-T?ng lãi ?ã tr? quy ??i,sum(edw_dtm.LON_DTLS_FACT.LTD_INTRST_PD_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0468,5030,5030,Cho vay-T?ng lãi ?ã tr? nguyên t?,sum(edw_dtm.LON_DTLS_FACT.LTD_INTRST_PD_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0469,5031,5031,Cho vay-T?ng lãi ph?t ?ã tr? quy ??i,sum(edw_dtm.LON_DTLS_FACT.LTD_LTCHRG_PD_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0470,5032,5032,Cho vay-T?ng lãi ph?t ?ã tr? nguyên t?,sum(edw_dtm.LON_DTLS_FACT.LTD_LTCHRG_PD_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0471,5033,5033,Cho vay-S? ti?n tr? n? g?c trong ngày quy ??i,sum(edw_dtm.LON_DTLS_FACT.DLY_PRNCPL_PD_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0472,5034,5034,Cho vay-S? ti?n tr? n? g?c trong ngày nguyên t?,sum(edw_dtm.LON_DTLS_FACT.DLY_PRNCPL_PD_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0473,5035,5035,Cho vay-S? ti?n tr? n? g?c trong tháng quy ??i,sum(edw_dtm.LON_DTLS_FACT.MTD_PRNCPL_PD_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0474,5036,5036,Cho vay-S? ti?n tr? n? g?c trong tháng nguyên t?,sum(edw_dtm.LON_DTLS_FACT.MTD_PRNCPL_PD_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0475,5037,5037,Cho vay-S? ti?n tr? n? g?c trong quý quy ??i,sum(edw_dtm.LON_DTLS_FACT.QTD_PRNCPL_PD_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0476,5038,5038,Cho vay-S? ti?n tr? n? g?c trong quý nguyên t?,sum(edw_dtm.LON_DTLS_FACT.QTD_PRNCPL_PD_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0477,5039,5039,Cho vay-S? ti?n tr? n? g?c trong n?m quy ??i,sum(edw_dtm.LON_DTLS_FACT.YTD_PRNCPL_PD_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0478,5040,5040,Cho vay-S? ti?n tr? n? g?c trong n?m nguyên t?,sum(edw_dtm.LON_DTLS_FACT.YTD_PRNCPL_PD_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0479,5041,5041,Cho vay-S? ti?n tr? lãi trong ngày quy ??i,sum(edw_dtm.LON_DTLS_FACT.DLY_INTRST_PD_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0480,5042,5042,Cho vay-S? ti?n tr? lãi trong tháng quy ??i,sum(edw_dtm.LON_DTLS_FACT.MTD_INTRST_PD_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0481,5043,5043,Cho vay-S? ti?n tr? lãi trong tháng nguyên t?,sum(edw_dtm.LON_DTLS_FACT.MTD_INTRST_PD_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0482,5044,5044,Cho vay-S? ti?n tr? lãi trong quý quy ??i,sum(edw_dtm.LON_DTLS_FACT.QTD_INTRST_PD_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0483,5045,5045,Cho vay-S? ti?n tr? lãi trong quý nguyên t?,sum(edw_dtm.LON_DTLS_FACT.QTD_INTRST_PD_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0484,5046,5046,Cho vay-S? ti?n tr? n? g?n nh?t quy ??i,sum(edw_dtm.LON_DTLS_FACT.LAST_PD_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0485,5047,5047,Cho vay-S? ti?n tr? n? g?n nh?t nguyên t?,sum(edw_dtm.LON_DTLS_FACT.LAST_PD_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0486,5048,5048,Cho vay-S? ti?n tr? n? theo l?ch quy ??i,sum(edw_dtm.LON_DTLS_FACT.SCH_PMT_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0487,5049,5049,Cho vay-S? ti?n tr? n? theo l?ch nguyên t?,sum(edw_dtm.LON_DTLS_FACT.SCH_PMT_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0488,5050,5050,Cho vay-S? ti?n tr? n? toàn b? tr??c h?n nguyên t?,sum(edw_dtm.LON_DTLS_FACT.PRNCPL_PREPMT_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0489,5051,5051,Cho vay-S? ti?n tr? n? toàn b? tr??c h?n quy ??i,sum(edw_dtm.LON_DTLS_FACT.PRNCPL_PREPMT_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0490,5052,5052,Cho vay-FTP_NIM (Lãi su?t c?n biên FTP),sum(edw_dtm.LON_DTLS_FACT.DLY_NET_INTRST_MRGN_PCT),True,NOT_TESTED,requirement review
+CV_0491,5053,5053,Cho vay-Thu nh?p t? lãi ngày nguyên t?,sum(edw_dtm.LON_DTLS_FACT.DLY_INTRST_INCM_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0492,5054,5054,Cho vay-Thu nh?p t? lãi ngày quy ??i,sum(edw_dtm.LON_DTLS_FACT.DLY_INTRST_INCM_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0493,5055,5055,Cho vay-Chi phí FTP ngày nguyên t?,sum(edw_dtm.LON_DTLS_FACT.DLY_CST_FUND_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0494,5056,5056,Cho vay-Chi phí FTP ngày quy ??i,sum(edw_dtm.LON_DTLS_FACT.DLY_CST_FUND_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0495,5057,5057,Cho vay-Chi phí FTP ?i?u ch?nh (T? ??ng)  Nguyên t?,sum(edw_dtm.LON_DTLS_FACT.FTP_CST_ADJ_TC),True,NOT_TESTED,requirement review
+CV_0496,5058,5058,Cho vay-Chi phí FTP ?i?u ch?nh (T? ??ng)  Quy ??i,sum(edw_dtm.LON_DTLS_FACT.FTP_CST_ADJ_LC),True,NOT_TESTED,requirement review
+CV_0497,5059,5059,Cho vay-Chi phí FTP ?i?u ch?nh (Th? công),sum(edw_dtm.LON_DTLS_FACT.FTP_CST_ADJ_M),True,NOT_TESTED,requirement review
+CV_0498,5060,5060,Cho vay-Thu nh?p thu?n ngày (NII) quy ??i,sum(edw_dtm.LON_DTLS_FACT.DLY_NII_ALCO_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0499,5061,5061,Cho vay-Thu nh?p thu?n ngày (NII) nguyên t?,sum(edw_dtm.LON_DTLS_FACT.DLY_NII_ALCO_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0500,5062,5062,Cho vay-FTP_NIM (Lãi su?t c?n biên FTP STD),sum(edw_dtm.LON_DTLS_FACT.DLY_NET_INTRST_MRGN_STNDR_PCT),True,NOT_TESTED,requirement review
+CV_0501,5063,5063,Cho vay-Chi phí FTP ngày nguyên t? (STD),sum(edw_dtm.LON_DTLS_FACT.DLY_CST_FUND_STNDR_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0502,5064,5064,Cho vay-Chi phí FTP ngày quy ??i (STD),sum(edw_dtm.LON_DTLS_FACT.DLY_CST_FUND_STNDR_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0503,5065,5065,Cho vay-NII - Thu nh?p lãi ròng ngày nguyên t? (STD),sum(edw_dtm.LON_DTLS_FACT.DLY_NII_ALCO_STNDR_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0504,5066,5066,Cho vay-NII - Thu nh?p lãi ròng ngày quy ??i (STD),sum(edw_dtm.LON_DTLS_FACT.DLY_NII_ALCO_STNDR_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0505,5067,5067,Cho vay-NII - Thu nh?p lãi ròng c?ng d?n nguyên t? (STD),sum(edw_dtm.LON_DTLS_FACT.FTP_NII_INC_STNDR_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0506,5068,5068,Cho vay-NII - Thu nh?p lãi ròng c?ng d?n quy ??i (STD),sum(edw_dtm.LON_DTLS_FACT.FTP_NII_INC_STNDR_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0507,5069,5069,Cho vay-S? l??ng tài kho?n vay quá h?n,count(distinct case when edw_dtm.LON_DTLS_FACT.LON_NO_OF_DPD > 0 then edw_dtm.LON_DTLS_FACT.LON_ACT_NBR else null end),True,NOT_TESTED,requirement review
+CV_0508,5070,5070,Cho vay-T?ng n? quá h?n quy ??i,sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_1_9_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_10_90_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_91_180_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_181_360_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_GRE_361_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_1_9_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_10_90_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_91_180_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_181_360_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_GRE_361_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_1_9_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_10_90_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_91_180_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_181_360_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_GRE_361_IN_LC),True,NOT_TESTED,requirement review
+CV_0509,5071,5071,Cho vay-T?ng n? quá h?n nguyên t?,sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_1_9_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_10_90_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_91_180_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_181_360_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_GRE_361_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_1_9_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_10_90_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_91_180_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_181_360_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_GRE_361_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_1_9_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_10_90_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_91_180_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_181_360_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_GRE_361_IN_TC),True,NOT_TESTED,requirement review
+CV_0510,5072,5072,Cho vay-T?ng g?c quá h?n quy ??i,sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_1_9_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_10_90_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_91_180_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_181_360_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_GRE_361_IN_LC),True,NOT_TESTED,requirement review
+CV_0511,5073,5073,Cho vay-T?ng g?c quá h?n nguyên t?,sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_1_9_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_10_90_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_91_180_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_181_360_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_GRE_361_IN_TC),True,NOT_TESTED,requirement review
+CV_0512,5074,5074,Cho vay-G?c quá h?n quy ??i (1-9),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_1_9_IN_LC),True,NOT_TESTED,requirement review
+CV_0513,5075,5075,Cho vay-G?c quá h?n nguyên t? (1-9),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_1_9_IN_TC),True,NOT_TESTED,requirement review
+CV_0514,5076,5076,Cho vay-G?c quá h?n quy ??i (10-90),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_10_90_IN_LC),True,NOT_TESTED,requirement review
+CV_0515,5077,5077,Cho vay-G?c quá h?n nguyên t? (10-90),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_10_90_IN_TC),True,NOT_TESTED,requirement review
+CV_0516,5078,5078,Cho vay-G?c quá h?n quy ??i (91-180),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_91_180_IN_LC),True,NOT_TESTED,requirement review
+CV_0517,5079,5079,Cho vay-G?c quá h?n nguyên t? (91-180),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_91_180_IN_TC),True,NOT_TESTED,requirement review
+CV_0518,5080,5080,Cho vay-G?c quá h?n quy ??i (181-360),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_181_360_IN_LC),True,NOT_TESTED,requirement review
+CV_0519,5081,5081,Cho vay-G?c quá h?n nguyên t? (181-360),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_181_360_IN_TC),True,NOT_TESTED,requirement review
+CV_0520,5082,5082,Cho vay-G?c quá h?n quy ??i (>360),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_GRE_361_IN_LC),True,NOT_TESTED,requirement review
+CV_0521,5083,5083,Cho vay-G?c quá h?n nguyên t? (>360),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLPRNL_AMT_GRE_361_IN_TC),True,NOT_TESTED,requirement review
+CV_0522,5084,5084,Cho vay-T?ng lãi quá h?n nguyên t?,sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_1_9_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_10_90_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_91_180_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_181_360_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_GRE_361_IN_TC),True,NOT_TESTED,requirement review
+CV_0523,5085,5085,Cho vay-T?ng lãi quá h?n quy ??i,sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_1_9_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_10_90_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_91_180_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_181_360_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_GRE_361_IN_LC),True,NOT_TESTED,requirement review
+CV_0524,5086,5086,Cho vay-Lãi quá h?n quy ??i (1-9),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_1_9_IN_LC),True,NOT_TESTED,requirement review
+CV_0525,5087,5087,Cho vay-Lãi quá h?n nguyên t? (1-9),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_1_9_IN_TC),True,NOT_TESTED,requirement review
+CV_0526,5088,5088,Cho vay-Lãi quá h?n quy ??i (10-90),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_10_90_IN_LC),True,NOT_TESTED,requirement review
+CV_0527,5089,5089,Cho vay-Lãi quá h?n nguyên t? (10-90),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_10_90_IN_TC),True,NOT_TESTED,requirement review
+CV_0528,5090,5090,Cho vay-Lãi quá h?n quy ??i (91-180),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_91_180_IN_LC),True,NOT_TESTED,requirement review
+CV_0529,5091,5091,Cho vay-Lãi quá h?n nguyên t? (91-180),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_91_180_IN_TC),True,NOT_TESTED,requirement review
+CV_0530,5092,5092,Cho vay-Lãi quá h?n quy ??i (181-360),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_181_360_IN_LC),True,NOT_TESTED,requirement review
+CV_0531,5093,5093,Cho vay-Lãi quá h?n nguyên t? (181-360),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_181_360_IN_TC),True,NOT_TESTED,requirement review
+CV_0532,5094,5094,Cho vay-Lãi quá h?n quy ??i (>360),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_GRE_361_IN_LC),True,NOT_TESTED,requirement review
+CV_0533,5095,5095,Cho vay-Lãi quá h?n nguyên t? (>360),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLINTRST_AMT_GRE_361_IN_TC),True,NOT_TESTED,requirement review
+CV_0534,5096,5096,Cho vay-T?ng lãi ph?t quá h?n quy ??i,sum(edw_dtm.LON_DTLS_FACT. ACCR_LTCH_TOL_AMT_IN_LC ),True,NOT_TESTED,requirement review
+CV_0535,5097,5097,Cho vay-T?ng lãi ph?t quá h?n nguyên t?,sum(edw_dtm.LON_DTLS_FACT. ACCR_LTCH_TOL_AMT_IN_TC ),True,NOT_TESTED,requirement review
+CV_0536,5098,5098,Cho vay-Lãi ph?t quá h?n quy ??i (n? n?i b?ng),sum(edw_dtm.LON_DTLS_FACT.ACCR_LTCHRG_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0537,5099,5099,Cho vay-Lãi ph?t quá h?n nguyên t? (n? n?i b?ng),sum(edw_dtm.LON_DTLS_FACT.ACCR_LTCHRG_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0538,5100,5100,Cho vay-Lãi ph?t quá h?n quy ??i (n? XLRR),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_1_9_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_10_90_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_91_180_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_181_360_IN_LC+edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_GRE_361_IN_LC),True,NOT_TESTED,requirement review
+CV_0539,5101,5101,Cho vay-Lãi ph?t quá h?n nguyên t? (n? XLRR),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_1_9_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_10_90_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_91_180_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_181_360_IN_TC+edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_GRE_361_IN_TC),True,NOT_TESTED,requirement review
+CV_0540,5102,5102,Cho vay-Lãi ph?t quá h?n quy ??i (1-9),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_1_9_IN_LC),True,NOT_TESTED,requirement review
+CV_0541,5103,5103,Cho vay-Lãi ph?t quá h?n nguyên t? (1-9),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_1_9_IN_TC),True,NOT_TESTED,requirement review
+CV_0542,5104,5104,Cho vay-Lãi ph?t quá h?n quy ??i (10-90),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_10_90_IN_LC),True,NOT_TESTED,requirement review
+CV_0543,5105,5105,Cho vay-Lãi ph?t quá h?n nguyên t? (10-90),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_10_90_IN_TC),True,NOT_TESTED,requirement review
+CV_0544,5106,5106,Cho vay-Lãi ph?t quá h?n quy ??i (91-180),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_91_180_IN_LC),True,NOT_TESTED,requirement review
+CV_0545,5107,5107,Cho vay-Lãi ph?t quá h?n nguyên t? (91-180),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_91_180_IN_TC),True,NOT_TESTED,requirement review
+CV_0546,5108,5108,Cho vay-Lãi ph?t quá h?n quy ??i (181-360),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_181_360_IN_LC),True,NOT_TESTED,requirement review
+CV_0547,5109,5109,Cho vay-Lãi ph?t quá h?n nguyên t? (181-360),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_181_360_IN_TC),True,NOT_TESTED,requirement review
+CV_0548,5110,5110,Cho vay-Lãi ph?t quá h?n quy ??i (>360),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_GRE_361_IN_LC),True,NOT_TESTED,requirement review
+CV_0549,5111,5111,Cho vay-Lãi ph?t quá h?n nguyên t? (>360),sum(edw_dtm.LON_DTLS_FACT.ODUE_BLLLATECHRG_AMT_GRE_361_IN_TC),True,NOT_TESTED,requirement review
+CV_0550,5112,5112,Cho vay-H?n m?c h?p ??ng quy ??i,sum(edw_dtm.LON_DTLS_FACT.DRWNG_LMT_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0551,5113,5113,Cho vay-H?n m?c h?p ??ng nguyên t?,sum(edw_dtm.LON_DTLS_FACT.DRWNG_LMT_AMT_IN_TC),True,NOT_TESTED,requirement review
+CV_0552,5114,5114,Cho vay-H?n m?c còn l?i c?a h?p ??ng qui ??i,sum(edw_dtm.LON_DTLS_FACT.UNDRWN_LMT_AMT_IN_LC),True,NOT_TESTED,requirement review
+CV_0553,5115,5115,Cho vay-H?n m?c còn l?i c?a h?p ??ng nguyên t?,edw_dtm.LON_DTLS_FACT.UNDRWN_LMT_AMT_IN_TC,True,NOT_TESTED,requirement review
+CV_0554,5116,5116,Cho vay-Ngày cho vay 1 (BC c? h?i KD), ,False,NOT_TESTED,requirement review
+CV_0562,5117,5117,Cho vay-D? n? ngày quy ??i (max date),SUM(CASE WHEN edw_dtm.LON_DTLS_FACT.COB_DT IN @Execute(MAX_NGAY) THEN edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC ELSE 0 END),True,NOT_TESTED,requirement review
+CV_0563,5118,5118,Cho vay-D? n? hôm tr??c quy ??i (max date),SUM(CASE WHEN edw_dtm.LON_DTLS_FACT.COB_DT IN @Execute(PREV_D) THEN edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC ELSE 0 END),True,NOT_TESTED,requirement review
+CV_0564,5119,5119,Cho vay-D? n? tu?n tr??c quy ??i (max date),SUM(CASE WHEN edw_dtm.LON_DTLS_FACT.COB_DT IN @Execute(PREV_WK) THEN edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC ELSE 0 END),True,NOT_TESTED,requirement review
+CV_0565,5120,5120,Cho vay-D? n? cu?i tháng tr??c quy ??i (max date),SUM(CASE WHEN edw_dtm.LON_DTLS_FACT.COB_DT IN @Execute(PREV_MTH) THEN edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC ELSE 0 END),True,NOT_TESTED,requirement review
+CV_0566,5121,5121,Cho vay-D? n? cu?i n?m tr??c quy ??i (max date),SUM(CASE WHEN edw_dtm.LON_DTLS_FACT.COB_DT IN @Execute(PREV_YR) THEN edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC ELSE 0 END),True,NOT_TESTED,requirement review
+CV_0568,5122,5122,Cho vay-D? n? ngày quy ??i (max date),SUM(CASE WHEN edw_dtm.LON_DTLS_FACT.COB_DT IN @Execute(MAX_NGAY_M) THEN edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC ELSE 0 END),True,NOT_TESTED,requirement review
+CV_0569,5123,5123,Cho vay-D? n? hôm tr??c quy ??i (max date),SUM(CASE WHEN edw_dtm.LON_DTLS_FACT.COB_DT IN @Execute(PREV_D_M) THEN edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC ELSE 0 END),True,NOT_TESTED,requirement review
+CV_0570,5124,5124,Cho vay-D? n? tu?n tr??c quy ??i (max date),SUM(CASE WHEN edw_dtm.LON_DTLS_FACT.COB_DT IN @Execute(PREV_WK_M) THEN edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC ELSE 0 END),True,NOT_TESTED,requirement review
+CV_0571,5125,5125,Cho vay-D? n? cu?i tháng tr??c quy ??i (max date),SUM(CASE WHEN edw_dtm.LON_DTLS_FACT.COB_DT IN @Execute(PREV_MTH_M) THEN edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC ELSE 0 END),True,NOT_TESTED,requirement review
+CV_0572,5126,5126,Cho vay-D? n? cu?i n?m tr??c quy ??i (max date),SUM(CASE WHEN edw_dtm.LON_DTLS_FACT.COB_DT IN @Execute(PREV_YR_M) THEN edw_dtm.LON_DTLS_FACT.DLY_OSTD_BAL_AMT_IN_LC ELSE 0 END),True,NOT_TESTED,requirement review

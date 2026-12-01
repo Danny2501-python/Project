@@ -1,0 +1,12 @@
+role,task,status,dependency
+A07,Record owner crosswalk,DONE,BR01-BR03
+A15,Review lineage gates and local evidence,DONE,A07 and A00 local source check
+A18,Assess daily balance pairs,DONE,A07/A15
+A10,Assess shared computation and SQL gates,DONE,A07/A15
+A10,Implement reporting SQL,BLOCKED,approved grain and source population plus date and currency semantics
+A17,Reconciliation requirements,WAITING_USER,approved legacy report and snapshot plus cutoff grouping tolerance and test access
+A17,Execute reconciliation,NOT_TESTED,requirements and approved working logic
+A23,Benchmark,NOT_TESTED,equivalent executable implementations and approved environment
+A24,Independent SQL review,PENDING,working SQL
+Owner,Approve reporting results,PENDING,reconciliation and independent review
+A07,DATA_SRC_DIM and product-code catalog,DEFERRED,owner instruction

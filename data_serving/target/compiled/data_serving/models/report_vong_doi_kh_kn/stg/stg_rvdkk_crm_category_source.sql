@@ -1,0 +1,1 @@
+select * from "new_product"."public"."crm_category_source" where brand_etl = 1

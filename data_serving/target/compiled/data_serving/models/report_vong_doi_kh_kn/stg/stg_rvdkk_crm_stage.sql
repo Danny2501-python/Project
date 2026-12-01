@@ -1,0 +1,1 @@
+select * from "new_product"."public"."crm_stage" where brand_etl = 1

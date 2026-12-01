@@ -1,0 +1,10 @@
+{
+  "revision": 1,
+  "edges": [
+    {
+      "prerequisite": "ORCH-SMOKE-01",
+      "dependent": "ORCH-SMOKE-02"
+    }
+  ],
+  "write_ownership": []
+}
