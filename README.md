@@ -1,6 +1,9 @@
 # Data Project Workspace
 
-![3D project folders beside an analytics data model](assets/project-cover.webp)
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/project-cover-motion.webp">
+  <img src="assets/project-cover.webp" alt="3D project folders beside an analytics data model">
+</picture>
 
 A collection of banking data studies and analytics engineering workspaces.
 
